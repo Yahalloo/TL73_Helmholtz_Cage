@@ -1083,7 +1083,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "EasyEDA:K7805-1000R3_C2992391"
+		(symbol "TL73_Local:TSR_1-4850WI"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -1099,7 +1099,7 @@
 					)
 				)
 			)
-			(property "Value" "K7805-1000R3_C2992391"
+			(property "Value" "TSR_1-4850WI"
 				(at 0 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1109,7 +1109,7 @@
 					)
 				)
 			)
-			(property "Footprint" "EasyEDA:PWRM-TH_YLPTEC_K78XX-1000R3"
+			(property "Footprint" ""
 				(at 0 -10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1120,7 +1120,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.lcsc.com/datasheet/C2992391.pdf"
+			(property "Datasheet" "https://www.tracopower.com/sites/default/files/products/datasheets/tsr1wi_datasheet.pdf"
 				(at 0 -12.7 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1131,7 +1131,7 @@
 					)
 				)
 			)
-			(property "Description" ""
+			(property "Description" "Non-isolated step-down converter module, 9 to 72 V in, 5 V 1 A out, SIP-3, TRACO POWER TSR 1-4850WI"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1142,7 +1142,7 @@
 					)
 				)
 			)
-			(property "Manufacturer" "YLPTEC(易川)"
+			(property "Manufacturer" "TRACO POWER"
 				(at 0 -15.24 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1153,7 +1153,7 @@
 					)
 				)
 			)
-			(property "MPN" "K7805-1000R3"
+			(property "MPN" "TSR 1-4850WI"
 				(at 0 -17.78 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1164,7 +1164,7 @@
 					)
 				)
 			)
-			(property "LCSC Part" "C2992391"
+			(property "LCSC Part" "C6561272"
 				(at 0 -20.32 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1175,7 +1175,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "Power Modules"
+			(property "ki_keywords" "DC DC converter POL SIP-3"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1186,7 +1186,7 @@
 					)
 				)
 			)
-			(symbol "K7805-1000R3_C2992391_0_1"
+			(symbol "TSR_1-4850WI_0_1"
 				(rectangle
 					(start -2.54 5.08)
 					(end 5.08 -5.08)
@@ -1212,7 +1212,7 @@
 				(pin unspecified line
 					(at -5.08 2.54 0)
 					(length 2.54)
-					(name "VIN"
+					(name "+Vin"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1248,7 +1248,7 @@
 				(pin unspecified line
 					(at -5.08 -2.54 0)
 					(length 2.54)
-					(name "+VO"
+					(name "+Vout"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2115,7 +2115,7 @@
 		)
 		(uuid "66cfa04d-4237-41ab-9b0b-42fc87cdf816")
 	)
-	(text "U101: K7805-1000R3\n8 to 36 V in, 5 V / 1 A out\nE5V feeds the Nucleo E5V pin (JP5 = E5V)"
+	(text "U101: TRACO TSR 1-4850WI\n9 to 72 V in, 5 V / 1 A out\nMax load capacitance 1580 uF\nHand-solder, buy from DigiKey\nE5V feeds the Nucleo E5V pin\n(JP5 = E5V)"
 		(exclude_from_sim no)
 		(at 165.1 76.835 0)
 		(effects
@@ -4586,7 +4586,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder"
 			(at 181.3052 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -4608,7 +4608,7 @@
 				)
 			)
 		)
-		(property "Description" "Ceramic capacitor (MLCC), 10 µF, 50 V, X5R, ±10 %, 1206, Samsung CL31A106KBHNNNE. Buck module input capacitor"
+		(property "Description" "Ceramic capacitor (MLCC), 10 µF, 100 V, X7S, ±10 %, 1210, Murata GRM32EC72A106KE05L. Buck module input capacitor on the 48 V rail"
 			(at 180.34 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -4619,7 +4619,7 @@
 				)
 			)
 		)
-		(property "Rating" "50V X5R"
+		(property "Rating" "100V X7S"
 			(at 170.09 56.91 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4630,7 +4630,7 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C13585"
+		(property "LCSC" "C576517"
 			(at 184.15 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -5033,7 +5033,7 @@
 		)
 	)
 	(symbol
-		(lib_id "EasyEDA:K7805-1000R3_C2992391")
+		(lib_id "TL73_Local:TSR_1-4850WI")
 		(at 200.66 60.96 0)
 		(unit 1)
 		(body_style 1)
@@ -5055,7 +5055,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "K7805-1000R3_C2992391"
+		(property "Value" "TSR 1-4850WI"
 			(at 207.01 62.2299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5066,7 +5066,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "EasyEDA:PWRM-TH_YLPTEC_K78XX-1000R3"
+		(property "Footprint" ""
 			(at 200.66 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -5077,7 +5077,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C2992391.pdf"
+		(property "Datasheet" "https://www.tracopower.com/sites/default/files/products/datasheets/tsr1wi_datasheet.pdf"
 			(at 200.66 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -5088,7 +5088,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Non-isolated step-down converter module, 9 to 72 V in, 5 V 1 A out, 87 % efficiency, max capacitive load 1580 uF, SIP-3 12.1 x 8.6 x 17.5 mm, TRACO POWER TSR 1-4850WI. Hand-solder, buy from DigiKey. Footprint not assigned yet: import from the TRACO CAD download or LCSC C6561272"
 			(at 200.66 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -5099,7 +5099,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YLPTEC(易川)"
+		(property "Manufacturer" "TRACO POWER"
 			(at 200.66 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -5110,7 +5110,7 @@
 				)
 			)
 		)
-		(property "MPN" "K7805-1000R3"
+		(property "MPN" "TSR 1-4850WI"
 			(at 200.66 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -5121,7 +5121,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2992391"
+		(property "LCSC Part" "C6561272"
 			(at 200.66 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -6972,5 +6972,191 @@
 				)
 			)
 		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 205.74 77.47 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fede71f7-a491-402e-b90b-f7248b2407e6")
+		(property "Reference" "C103"
+			(at 209.55 75.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10uF"
+			(at 209.55 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+			(at 205.74 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 205.74 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Ceramic capacitor (MLCC), 10 µF, 50 V, X7R, ±10 %, 1206, Samsung CL31B106KBHNNNE. Buck module output capacitor (TRACO test condition)"
+			(at 205.74 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rating" "50V X7R"
+			(at 209.55 79.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "LCSC" "C89632"
+			(at 205.74 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f93f8919-cae3-41ed-a107-5666b7353049")
+		)
+		(pin "2"
+			(uuid "d2b9314a-5294-47e3-901e-d8ab4fb1ea38")
+		)
+		(instances
+			(project "TL_73_Helmholtz_Cage_PCB"
+				(path "/da5a1e6a-2605-436b-a30c-1027586d5c0a/40fc9f2b-fbf6-44a0-a232-eaa46ab64621"
+					(reference "C103")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 205.74 81.28 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c27dfd99-0147-4fa6-b15d-c1597be23b69")
+		(property "Reference" "#PWR0110"
+			(at 205.74 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 205.74 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 205.74 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 205.74 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 205.74 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "658f12dd-13db-4d96-abf6-a5c49da65c45")
+		)
+		(instances
+			(project "TL_73_Helmholtz_Cage_PCB"
+				(path "/da5a1e6a-2605-436b-a30c-1027586d5c0a/40fc9f2b-fbf6-44a0-a232-eaa46ab64621"
+					(reference "#PWR0110")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(junction
+		(at 205.74 73.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f6a5513d-9bc4-4a6f-9d6e-025b813353f9")
 	)
 )
