@@ -4325,7 +4325,7 @@
 				)
 			)
 		)
-		(property "Value" "SMDJ36A"
+		(property "Value" "5.0SMDJ51A"
 			(at 246.38 158.75 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4357,7 +4357,7 @@
 				)
 			)
 		)
-		(property "Description" "TVS diode, unidirectional, 36 V stand-off, 40 to 44.2 V breakdown, 58.1 V clamp at 51.6 A, 3 kW (10/1000 us), DO-214AB (SMC), Littelfuse SMDJ36A. Coil Z- output clamp to GND. Optional, not fitted by default: the DRV8873 body diodes and the supply TVS D1201 already clamp the outputs; fit only if surges or ESD on the coil leads are a problem, because it adds capacitance on a switching output"
+		(property "Description" "TVS diode, unidirectional, 51 V stand-off, 56.7 to 62.7 V breakdown, 82.4 V clamp at 60.7 A, 5 kW (10/1000 us), DO-214AB (SMC), 5.0SMDJ51A. Coil Z- output clamp to GND. Optional, not fitted by default: the DRV8873 body diodes and the supply TVS D1201 already clamp the outputs; fit only if surges or ESD on the coil leads are a problem, because it adds capacitance on a switching output"
 			(at 246.38 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -4368,7 +4368,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C108363"
+		(property "LCSC" "C49009620"
 			(at 246.38 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -4379,7 +4379,7 @@
 				)
 			)
 		)
-		(property "Rating" "36V standoff, 3kW"
+		(property "Rating" "51V standoff, 5kW"
 			(at 246.38 160.655 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4792,7 +4792,7 @@
 				)
 			)
 		)
-		(property "Value" "SMDJ36A"
+		(property "Value" "5.0SMDJ51A"
 			(at 78.74 158.75 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4824,7 +4824,7 @@
 				)
 			)
 		)
-		(property "Description" "TVS diode, unidirectional, 36 V stand-off, 40 to 44.2 V breakdown, 58.1 V clamp at 51.6 A, 3 kW (10/1000 us), DO-214AB (SMC), Littelfuse SMDJ36A. Coil X- output clamp to GND. Optional, not fitted by default: the DRV8873 body diodes and the supply TVS D1201 already clamp the outputs; fit only if surges or ESD on the coil leads are a problem, because it adds capacitance on a switching output"
+		(property "Description" "TVS diode, unidirectional, 51 V stand-off, 56.7 to 62.7 V breakdown, 82.4 V clamp at 60.7 A, 5 kW (10/1000 us), DO-214AB (SMC), 5.0SMDJ51A. Coil X- output clamp to GND. Optional, not fitted by default: the DRV8873 body diodes and the supply TVS D1201 already clamp the outputs; fit only if surges or ESD on the coil leads are a problem, because it adds capacitance on a switching output"
 			(at 78.74 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -4835,7 +4835,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C108363"
+		(property "LCSC" "C49009620"
 			(at 78.74 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -4846,7 +4846,7 @@
 				)
 			)
 		)
-		(property "Rating" "36V standoff, 3kW"
+		(property "Rating" "51V standoff, 5kW"
 			(at 78.74 160.655 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5360,7 +5360,7 @@
 				)
 			)
 		)
-		(property "Value" "SMDJ36A"
+		(property "Value" "5.0SMDJ51A"
 			(at 162.56 158.75 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5392,7 +5392,7 @@
 				)
 			)
 		)
-		(property "Description" "TVS diode, unidirectional, 36 V stand-off, 40 to 44.2 V breakdown, 58.1 V clamp at 51.6 A, 3 kW (10/1000 us), DO-214AB (SMC), Littelfuse SMDJ36A. Coil Y- output clamp to GND. Optional, not fitted by default: the DRV8873 body diodes and the supply TVS D1201 already clamp the outputs; fit only if surges or ESD on the coil leads are a problem, because it adds capacitance on a switching output"
+		(property "Description" "TVS diode, unidirectional, 51 V stand-off, 56.7 to 62.7 V breakdown, 82.4 V clamp at 60.7 A, 5 kW (10/1000 us), DO-214AB (SMC), 5.0SMDJ51A. Coil Y- output clamp to GND. Optional, not fitted by default: the DRV8873 body diodes and the supply TVS D1201 already clamp the outputs; fit only if surges or ESD on the coil leads are a problem, because it adds capacitance on a switching output"
 			(at 162.56 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -5403,7 +5403,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C108363"
+		(property "LCSC" "C49009620"
 			(at 162.56 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -5414,7 +5414,7 @@
 				)
 			)
 		)
-		(property "Rating" "36V standoff, 3kW"
+		(property "Rating" "51V standoff, 5kW"
 			(at 162.56 160.655 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5573,7 +5573,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SMDJ36A"
+		(property "Value" "5.0SMDJ51A"
 			(at 57.785 55.88 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5606,7 +5606,7 @@
 				)
 			)
 		)
-		(property "Description" "TVS diode, unidirectional, 36 V stand-off, 40 to 44.2 V breakdown, 58.1 V clamp at 51.6 A, 3 kW (10/1000 us), DO-214AB (SMC), Littelfuse SMDJ36A. Supply input clamp, place at the input terminals"
+		(property "Description" "TVS diode, unidirectional, 51 V stand-off, 56.7 to 62.7 V breakdown, 82.4 V clamp at 60.7 A, 5 kW (10/1000 us), DO-214AB (SMC), 5.0SMDJ51A. Supply input clamp, place at the input terminals"
 			(at 55.88 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -5617,7 +5617,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C108363"
+		(property "LCSC" "C49009620"
 			(at 55.88 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -5628,7 +5628,7 @@
 				)
 			)
 		)
-		(property "Rating" "36V standoff, 3kW"
+		(property "Rating" "51V standoff, 5kW"
 			(at 57.785 58.166 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6190,7 +6190,7 @@
 				)
 			)
 		)
-		(property "Value" "SMDJ36A"
+		(property "Value" "5.0SMDJ51A"
 			(at 55.88 158.75 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6222,7 +6222,7 @@
 				)
 			)
 		)
-		(property "Description" "TVS diode, unidirectional, 36 V stand-off, 40 to 44.2 V breakdown, 58.1 V clamp at 51.6 A, 3 kW (10/1000 us), DO-214AB (SMC), Littelfuse SMDJ36A. Coil X+ output clamp to GND. Optional, not fitted by default: the DRV8873 body diodes and the supply TVS D1201 already clamp the outputs; fit only if surges or ESD on the coil leads are a problem, because it adds capacitance on a switching output"
+		(property "Description" "TVS diode, unidirectional, 51 V stand-off, 56.7 to 62.7 V breakdown, 82.4 V clamp at 60.7 A, 5 kW (10/1000 us), DO-214AB (SMC), 5.0SMDJ51A. Coil X+ output clamp to GND. Optional, not fitted by default: the DRV8873 body diodes and the supply TVS D1201 already clamp the outputs; fit only if surges or ESD on the coil leads are a problem, because it adds capacitance on a switching output"
 			(at 55.88 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -6233,7 +6233,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C108363"
+		(property "LCSC" "C49009620"
 			(at 55.88 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -6244,7 +6244,7 @@
 				)
 			)
 		)
-		(property "Rating" "36V standoff, 3kW"
+		(property "Rating" "51V standoff, 5kW"
 			(at 55.88 160.655 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6567,7 +6567,7 @@
 				)
 			)
 		)
-		(property "Value" "SMDJ36A"
+		(property "Value" "5.0SMDJ51A"
 			(at 139.7 158.75 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6599,7 +6599,7 @@
 				)
 			)
 		)
-		(property "Description" "TVS diode, unidirectional, 36 V stand-off, 40 to 44.2 V breakdown, 58.1 V clamp at 51.6 A, 3 kW (10/1000 us), DO-214AB (SMC), Littelfuse SMDJ36A. Coil Y+ output clamp to GND. Optional, not fitted by default: the DRV8873 body diodes and the supply TVS D1201 already clamp the outputs; fit only if surges or ESD on the coil leads are a problem, because it adds capacitance on a switching output"
+		(property "Description" "TVS diode, unidirectional, 51 V stand-off, 56.7 to 62.7 V breakdown, 82.4 V clamp at 60.7 A, 5 kW (10/1000 us), DO-214AB (SMC), 5.0SMDJ51A. Coil Y+ output clamp to GND. Optional, not fitted by default: the DRV8873 body diodes and the supply TVS D1201 already clamp the outputs; fit only if surges or ESD on the coil leads are a problem, because it adds capacitance on a switching output"
 			(at 139.7 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -6610,7 +6610,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C108363"
+		(property "LCSC" "C49009620"
 			(at 139.7 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -6621,7 +6621,7 @@
 				)
 			)
 		)
-		(property "Rating" "36V standoff, 3kW"
+		(property "Rating" "51V standoff, 5kW"
 			(at 139.7 160.655 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7059,7 +7059,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "470uF"
+		(property "Value" "330uF"
 			(at 77.47 54.61 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7092,7 +7092,7 @@
 				)
 			)
 		)
-		(property "Description" "Aluminium electrolytic capacitor, 470 µF, 50 V, ±20 %, 105 °C, low impedance, radial 10 x 20 mm, 5 mm pitch, Rubycon 50ZLJ470M10X20. Supply input bulk capacitor, place at the supply jacks"
+		(property "Description" "Aluminium electrolytic capacitor, 330 µF, 63 V, ±20 %, 10000 h at 105 °C, low impedance, radial 10 x 23 mm, 5 mm pitch, Rubycon 63ZLH330MEFC10X23. Supply input bulk capacitor, place at the supply jacks"
 			(at 73.66 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -7103,7 +7103,7 @@
 				)
 			)
 		)
-		(property "Rating" "50V"
+		(property "Rating" "63V"
 			(at 77.47 56.91 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7114,7 +7114,7 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C2902875"
+		(property "LCSC" "C338235"
 			(at 77.47 52.4509 0)
 			(hide yes)
 			(show_name no)
@@ -8051,7 +8051,7 @@
 				)
 			)
 		)
-		(property "Value" "SMDJ36A"
+		(property "Value" "5.0SMDJ51A"
 			(at 223.52 158.75 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8083,7 +8083,7 @@
 				)
 			)
 		)
-		(property "Description" "TVS diode, unidirectional, 36 V stand-off, 40 to 44.2 V breakdown, 58.1 V clamp at 51.6 A, 3 kW (10/1000 us), DO-214AB (SMC), Littelfuse SMDJ36A. Coil Z+ output clamp to GND. Optional, not fitted by default: the DRV8873 body diodes and the supply TVS D1201 already clamp the outputs; fit only if surges or ESD on the coil leads are a problem, because it adds capacitance on a switching output"
+		(property "Description" "TVS diode, unidirectional, 51 V stand-off, 56.7 to 62.7 V breakdown, 82.4 V clamp at 60.7 A, 5 kW (10/1000 us), DO-214AB (SMC), 5.0SMDJ51A. Coil Z+ output clamp to GND. Optional, not fitted by default: the DRV8873 body diodes and the supply TVS D1201 already clamp the outputs; fit only if surges or ESD on the coil leads are a problem, because it adds capacitance on a switching output"
 			(at 223.52 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -8094,7 +8094,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C108363"
+		(property "LCSC" "C49009620"
 			(at 223.52 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -8105,7 +8105,7 @@
 				)
 			)
 		)
-		(property "Rating" "36V standoff, 3kW"
+		(property "Rating" "51V standoff, 5kW"
 			(at 223.52 160.655 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8185,7 +8185,7 @@
 				)
 			)
 		)
-		(property "Description" "Ceramic capacitor (MLCC), 100 nF, 50 V, X7R, ±5 %, 0603, Samsung CL10B104JB8NNNC. 34 V input HF decoupling, place at the supply jacks"
+		(property "Description" "Ceramic capacitor (MLCC), 100 nF, 100 V, X7R, ±10 %, 0603, CCTC TCC0603X7R104K101CT. 48 V input HF decoupling, place at the supply jacks"
 			(at 86.36 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -8196,7 +8196,7 @@
 				)
 			)
 		)
-		(property "Rating" "50V X7R"
+		(property "Rating" "100V X7R"
 			(at 90.17 56.91 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8207,7 +8207,7 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C24452"
+		(property "LCSC" "C696916"
 			(at 90.17 53.3399 0)
 			(hide yes)
 			(show_name no)
