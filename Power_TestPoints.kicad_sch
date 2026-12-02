@@ -5124,7 +5124,7 @@
 				)
 			)
 		)
-		(property "Description" "Non-isolated step-down converter module, 9 to 72 V in, 5 V 1 A out, 87 % efficiency, max capacitive load 1580 uF, SIP-3 12.1 x 8.6 x 17.5 mm, TRACO POWER TSR 1-4850WI. Hand-solder, buy from DigiKey. Footprint not assigned yet: import from the TRACO CAD download or LCSC C6561272"
+		(property "Description" "Non-isolated step-down converter module, 9 to 72 V in, 5 V 1 A out, 87 % efficiency, max capacitive load 1580 uF, SIP-3 12.1 x 8.6 x 17.5 mm, TRACO POWER TSR 1-4850WI. Hand-solder. Reference source LCSC C6561272, DigiKey as the alternative. Footprint not assigned yet: import from the TRACO CAD download or LCSC C6561272"
 			(at 200.66 60.96 0)
 			(hide yes)
 			(show_name no)
