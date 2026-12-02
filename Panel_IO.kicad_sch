@@ -7,7 +7,7 @@
 	(title_block
 		(title "Front Panel I/O")
 		(company "TL-73 Helmholtz Cage")
-		(comment 1 "Status LEDs, stop switch and DISABLE logic, spare I/O header")
+		(comment 1 "Status LEDs, stop switch and run enable, spare I/O header")
 	)
 	(lib_symbols
 		(symbol "Connector_Generic:Conn_01x02"
@@ -1741,172 +1741,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:D_Schottky"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "D_Schottky"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Schottky diode"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "diode Schottky"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "D_Schottky_0_1"
-				(polyline
-					(pts
-						(xy -1.905 0.635) (xy -1.905 1.27) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -0.635 -1.27) (xy -0.635 -0.635)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0) (xy -1.27 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "D_Schottky_1_1"
-				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 0 180)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:D_Zener"
 			(pin_numbers
 				(hide yes)
@@ -2897,7 +2731,7 @@
 		)
 		(uuid "9cb1c3a9-f730-4e41-bc17-03b9693a11a6")
 	)
-	(text "STOP SWITCH AND DRIVER DISABLE"
+	(text "STOP SWITCH AND RUN ENABLE"
 		(exclude_from_sim no)
 		(at 16.51 97.79 0)
 		(effects
@@ -2910,7 +2744,7 @@
 		)
 		(uuid "1023bc09-c1f2-4401-9b66-275027cbf52b")
 	)
-	(text "Firmware: keep PB5 as an input and read it (1 = bridges off, stop switch used).\nSet PB5 to output HIGH to stop from the GUI. Output LOW never enables anything."
+	(text "Firmware: keep PB5 as an input. 1 = stop switch closed, 0 = stopped (opposite sense to V1.0).\nStop or enable an axis with DRV_EN (PC10 = X, PC11 = Y, PC12 = Z). Wake-up takes about 1 ms:\nwait that long after ~{SLEEP} goes high before starting PWM.\nTo clear a latched fault without sleeping, pulse DRV_EN low for 20 to 40 us.\nA low time above 120 us puts the driver to sleep."
 		(exclude_from_sim no)
 		(at 146.05 140.335 0)
 		(effects
@@ -2934,7 +2768,7 @@
 		)
 		(uuid "5149196e-5956-406e-8c15-ab8337bf8680")
 	)
-	(text "J204: JST XH, 2 pin\n1 GND   2 switch\n\nStop switch:\nEAO 51-256.025, NC\ncontact, terminals 1, 2.\nClosed = run.\nPressed or unplugged:\nall bridges off (Hi-Z).\n\nNo stop switch: fit a\njumper plug on J204.\n\nDRV_OFF = PB5"
+	(text "J204: JST XH, 2 pin\n1 RUN_EN (return)\n2 +3V3 through R205\n\nStop switch:\nEAO 51-256.025, NC\ncontact, terminals 1, 2.\nClosed = run.\nPressed or unplugged:\nall bridges off (Hi-Z).\n\nNo stop switch: fit a\njumper plug on J204.\n\nRUN_SENSE = PB5"
 		(exclude_from_sim no)
 		(at 115.57 104.14 0)
 		(effects
@@ -2969,7 +2803,7 @@
 		)
 		(uuid "83e501fd-2140-4e2f-add9-e5e34bf01b44")
 	)
-	(text "DISABLE = 1 switches all three DRV8873S bridges off (Hi-Z). R204 pulls it up,\nthe closed stop switch holds it low through R205.\nThe MCU pin PB5 (DRV_OFF) can only add an OFF: D202 lets it push DISABLE high,\nand R104 is too weak to pull it low."
+	(text "~{SLEEP} of each DRV8262 = RUN_EN AND DRV_EN (one SN74LVC1G08 per driver, on the HBridge sheets).\nRUN_EN is high only through the closed stop switch (3V3, R205, J204). R204 pulls it low when the\nswitch is pressed or unplugged. PB5 (RUN_SENSE) only reads RUN_EN through R104 and cannot move it.\nR305 pulls each DRV_EN low while the STM32 is in reset, so the bridges stay off until firmware runs."
 		(exclude_from_sim no)
 		(at 146.05 102.87 0)
 		(effects
@@ -2993,7 +2827,7 @@
 		)
 		(uuid "c5e5510c-c92f-4046-a548-ed61cccf1a23")
 	)
-	(text "DISABLE TRUTH TABLE (the stop switch always wins)"
+	(text "STOP TRUTH TABLE (the stop switch always wins)"
 		(exclude_from_sim no)
 		(at 146.05 97.79 0)
 		(effects
@@ -3017,59 +2851,9 @@
 		)
 		(uuid "d4444a1f-8355-47b3-96dd-e55ebf1b44b1")
 	)
-	(junction
-		(at 46.99 129.54)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "05c1aabe-9a1f-4aa2-a933-bf484bff0927")
-	)
-	(junction
-		(at 46.99 137.16)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1ded2299-e72c-4b65-8f0d-221dda73bf70")
-	)
-	(junction
-		(at 77.47 119.38)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "42ab13a0-6f40-4133-9e95-a5d0e4741b9c")
-	)
-	(junction
-		(at 57.15 119.38)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6ff601f3-5b78-4dfb-86f5-889f0756100f")
-	)
-	(junction
-		(at 46.99 119.38)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d0d5aa63-c9eb-4005-9145-8f7121e28a1c")
-	)
 	(no_connect
 		(at 171.45 59.69)
 		(uuid "68918f7d-cbf3-4878-8faf-1c6354a79e96")
-	)
-	(wire
-		(pts
-			(xy 57.15 119.38) (xy 62.23 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0a8c9e59-ec8d-4feb-a2b0-122013b1b889")
-	)
-	(wire
-		(pts
-			(xy 36.83 137.16) (xy 46.99 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "240c922a-46ab-4b96-82c2-87b63ae7c544")
 	)
 	(wire
 		(pts
@@ -3103,36 +2887,6 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 119.38) (xy 95.25 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "37a896fe-42f6-47b7-be08-b80833926a46")
-	)
-	(wire
-		(pts
-			(xy 69.85 119.38) (xy 77.47 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3ba7bca4-138a-4f1d-9587-8648f4fb95ae")
-	)
-	(wire
-		(pts
-			(xy 46.99 119.38) (xy 46.99 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3f6e62bd-a943-45eb-a0ae-7445b4ade290")
-	)
-	(wire
-		(pts
 			(xy 41.91 59.69) (xy 48.26 59.69)
 		)
 		(stroke
@@ -3143,16 +2897,6 @@
 	)
 	(wire
 		(pts
-			(xy 46.99 119.38) (xy 57.15 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "63b4e0b7-2ca4-4ecb-8fcc-23faafc6e4c2")
-	)
-	(wire
-		(pts
 			(xy 41.91 64.77) (xy 48.26 64.77)
 		)
 		(stroke
@@ -3160,16 +2904,6 @@
 			(type default)
 		)
 		(uuid "6694f726-32b6-4088-ab33-607061b7084a")
-	)
-	(wire
-		(pts
-			(xy 77.47 127) (xy 77.47 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6b94fa02-df88-4d70-9257-003ac981105e")
 	)
 	(wire
 		(pts
@@ -3203,26 +2937,6 @@
 	)
 	(wire
 		(pts
-			(xy 57.15 109.22) (xy 57.15 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "aaa0f678-f42f-4376-b6b5-937d8894c598")
-	)
-	(wire
-		(pts
-			(xy 41.91 119.38) (xy 46.99 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ab4b1298-46dc-4d3c-bb38-bd00da217761")
-	)
-	(wire
-		(pts
 			(xy 77.47 57.15) (xy 72.39 57.15)
 		)
 		(stroke
@@ -3230,26 +2944,6 @@
 			(type default)
 		)
 		(uuid "ab624caf-5ba9-4b66-86ba-8032efe6dce8")
-	)
-	(wire
-		(pts
-			(xy 95.25 121.92) (xy 91.44 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b1b36914-50c2-4d20-8d5a-4f155f68e6c6")
-	)
-	(wire
-		(pts
-			(xy 46.99 142.24) (xy 41.91 142.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b7a51ef9-87f2-4509-9c2f-1ef10ea27a8e")
 	)
 	(wire
 		(pts
@@ -3293,36 +2987,6 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 129.54) (xy 46.99 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d53184a7-5e0f-4c27-8965-2fd8b17bbea3")
-	)
-	(wire
-		(pts
-			(xy 46.99 137.16) (xy 46.99 142.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ecfd5855-ea7c-4958-bdee-776d6511752d")
-	)
-	(wire
-		(pts
-			(xy 91.44 121.92) (xy 91.44 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f2f41170-bfad-4905-b1d7-ccc61486b717")
-	)
-	(wire
-		(pts
 			(xy 55.88 59.69) (xy 77.47 59.69)
 		)
 		(stroke
@@ -3349,14 +3013,14 @@
 				(type default)
 			)
 		)
-		(column_widths 30.48 25.4 17.78 17.78 45.72)
+		(column_widths 27.94 25.4 22.86 17.78 40.64)
 		(row_heights 3.048 3.048 3.048 3.048 3.048 3.048 3.048)
 		(uuid "8d0cc4e1-419a-49ee-b0d7-3122f1d4e574")
 		(cells
-			(table_cell "PB5 (DRV_OFF)"
+			(table_cell "Stop switch (J204)"
 				(exclude_from_sim no)
 				(at 146.05 115.57 0)
-				(size 30.48 3.048)
+				(size 27.94 3.048)
 				(margins 0.635 0.508 0.635 0.508)
 				(span 1 1)
 				(fill
@@ -3370,11 +3034,11 @@
 					)
 					(justify left top)
 				)
-				(uuid "04571992-535b-495e-a355-88cded564c96")
+				(uuid "f24947d6-c47d-4d00-a59f-262235183b9b")
 			)
-			(table_cell "Stop switch"
+			(table_cell "PB5 (RUN_SENSE)"
 				(exclude_from_sim no)
-				(at 176.53 115.57 0)
+				(at 173.99 115.57 0)
 				(size 25.4 3.048)
 				(margins 0.635 0.508 0.635 0.508)
 				(span 1 1)
@@ -3389,11 +3053,30 @@
 					)
 					(justify left top)
 				)
-				(uuid "59e015f6-0221-4c54-a790-37e3c85701f7")
+				(uuid "2fa9a0ca-ea34-4cf4-88d4-2e1080f0f76d")
 			)
-			(table_cell "DISABLE"
+			(table_cell "DRV_EN (PC10-12)"
 				(exclude_from_sim no)
-				(at 201.93 115.57 0)
+				(at 199.39 115.57 0)
+				(size 22.86 3.048)
+				(margins 0.635 0.508 0.635 0.508)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(thickness 0.254)
+						(bold yes)
+					)
+					(justify left top)
+				)
+				(uuid "a634510d-a5db-4fc2-8661-be66bc5d4352")
+			)
+			(table_cell "~{SLEEP}, bridge"
+				(exclude_from_sim no)
+				(at 222.25 115.57 0)
 				(size 17.78 3.048)
 				(margins 0.635 0.508 0.635 0.508)
 				(span 1 1)
@@ -3408,31 +3091,12 @@
 					)
 					(justify left top)
 				)
-				(uuid "6bd0a556-19a7-41a3-a66f-0b3492595ba6")
-			)
-			(table_cell "Bridges"
-				(exclude_from_sim no)
-				(at 219.71 115.57 0)
-				(size 17.78 3.048)
-				(margins 0.635 0.508 0.635 0.508)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(thickness 0.254)
-						(bold yes)
-					)
-					(justify left top)
-				)
-				(uuid "2f61c13b-e797-4493-b862-c7ed1c77592e")
+				(uuid "9407c6c8-60a4-4058-b117-7d62e007c114")
 			)
 			(table_cell "Note"
 				(exclude_from_sim no)
-				(at 237.49 115.57 0)
-				(size 45.72 3.048)
+				(at 240.03 115.57 0)
+				(size 40.64 3.048)
 				(margins 0.635 0.508 0.635 0.508)
 				(span 1 1)
 				(fill
@@ -3446,12 +3110,12 @@
 					)
 					(justify left top)
 				)
-				(uuid "8a5bf468-a322-430d-aa30-2f0da21d5a08")
+				(uuid "354f97ef-44c3-48c6-94b6-65c97f7784e1")
 			)
-			(table_cell "input"
+			(table_cell "closed"
 				(exclude_from_sim no)
 				(at 146.05 118.618 0)
-				(size 30.48 3.048)
+				(size 27.94 3.048)
 				(margins 0.635 0.508 0.635 0.508)
 				(span 1 1)
 				(fill
@@ -3463,11 +3127,11 @@
 					)
 					(justify left top)
 				)
-				(uuid "18bce9b7-b9de-4b2a-bdb9-4ea01b06381a")
+				(uuid "b65c021e-1eec-4a72-ad2a-88556b903dd2")
 			)
-			(table_cell "closed"
+			(table_cell "input, reads 1"
 				(exclude_from_sim no)
-				(at 176.53 118.618 0)
+				(at 173.99 118.618 0)
 				(size 25.4 3.048)
 				(margins 0.635 0.508 0.635 0.508)
 				(span 1 1)
@@ -3480,11 +3144,28 @@
 					)
 					(justify left top)
 				)
-				(uuid "55018a99-e5d6-4847-85e2-7a00e77a496c")
+				(uuid "7954ac64-af04-491d-98d7-cb98f2a69419")
 			)
-			(table_cell "0"
+			(table_cell "1"
 				(exclude_from_sim no)
-				(at 201.93 118.618 0)
+				(at 199.39 118.618 0)
+				(size 22.86 3.048)
+				(margins 0.635 0.508 0.635 0.508)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "fd6e221d-4e31-46de-8653-79211f53b834")
+			)
+			(table_cell "1, ON"
+				(exclude_from_sim no)
+				(at 222.25 118.618 0)
 				(size 17.78 3.048)
 				(margins 0.635 0.508 0.635 0.508)
 				(span 1 1)
@@ -3497,12 +3178,12 @@
 					)
 					(justify left top)
 				)
-				(uuid "c961dd10-2ced-43f2-bbfe-9b40dd85aa62")
+				(uuid "ee826df4-edd2-428c-a0b6-699f9d60a2a9")
 			)
-			(table_cell "ON"
+			(table_cell "Normal run"
 				(exclude_from_sim no)
-				(at 219.71 118.618 0)
-				(size 17.78 3.048)
+				(at 240.03 118.618 0)
+				(size 40.64 3.048)
 				(margins 0.635 0.508 0.635 0.508)
 				(span 1 1)
 				(fill
@@ -3514,29 +3195,12 @@
 					)
 					(justify left top)
 				)
-				(uuid "f1b99ebd-7660-4e7f-958d-21ea05e5a28b")
+				(uuid "d1ff9c03-cba7-4bca-a6d8-24c628c6db10")
 			)
-			(table_cell "PB5 reads 0"
-				(exclude_from_sim no)
-				(at 237.49 118.618 0)
-				(size 45.72 3.048)
-				(margins 0.635 0.508 0.635 0.508)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-				(uuid "905e77cd-9348-4664-9c69-28935377729c")
-			)
-			(table_cell "input"
+			(table_cell "closed"
 				(exclude_from_sim no)
 				(at 146.05 121.666 0)
-				(size 30.48 3.048)
+				(size 27.94 3.048)
 				(margins 0.635 0.508 0.635 0.508)
 				(span 1 1)
 				(fill
@@ -3548,11 +3212,11 @@
 					)
 					(justify left top)
 				)
-				(uuid "5d8a791e-13e7-42a3-8b8f-9c322792b81a")
+				(uuid "73297d62-7c83-4b40-99f6-929108d96a02")
 			)
-			(table_cell "pressed"
+			(table_cell "input, reads 1"
 				(exclude_from_sim no)
-				(at 176.53 121.666 0)
+				(at 173.99 121.666 0)
 				(size 25.4 3.048)
 				(margins 0.635 0.508 0.635 0.508)
 				(span 1 1)
@@ -3565,266 +3229,28 @@
 					)
 					(justify left top)
 				)
-				(uuid "fb21c5cc-9b13-48b0-9b0a-81fa305d339d")
-			)
-			(table_cell "1"
-				(exclude_from_sim no)
-				(at 201.93 121.666 0)
-				(size 17.78 3.048)
-				(margins 0.635 0.508 0.635 0.508)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-				(uuid "1edabae9-0fb2-48a8-a230-42eb20dc28a9")
-			)
-			(table_cell "OFF"
-				(exclude_from_sim no)
-				(at 219.71 121.666 0)
-				(size 17.78 3.048)
-				(margins 0.635 0.508 0.635 0.508)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-				(uuid "34e835cb-32cb-42b2-8db1-3724dc5eb3aa")
-			)
-			(table_cell "PB5 reads 1"
-				(exclude_from_sim no)
-				(at 237.49 121.666 0)
-				(size 45.72 3.048)
-				(margins 0.635 0.508 0.635 0.508)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-				(uuid "28ac35ad-8cc6-4b4c-852a-0c81a8e1169e")
-			)
-			(table_cell "output HIGH"
-				(exclude_from_sim no)
-				(at 146.05 124.714 0)
-				(size 30.48 3.048)
-				(margins 0.635 0.508 0.635 0.508)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-				(uuid "0ad5860d-b582-421b-96c5-e34f7c851b31")
-			)
-			(table_cell "closed"
-				(exclude_from_sim no)
-				(at 176.53 124.714 0)
-				(size 25.4 3.048)
-				(margins 0.635 0.508 0.635 0.508)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-				(uuid "c738e616-4856-4444-833a-6561c0b5e447")
-			)
-			(table_cell "1"
-				(exclude_from_sim no)
-				(at 201.93 124.714 0)
-				(size 17.78 3.048)
-				(margins 0.635 0.508 0.635 0.508)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-				(uuid "c112f059-311b-40bc-a3f1-5ed6b6ee5850")
-			)
-			(table_cell "OFF"
-				(exclude_from_sim no)
-				(at 219.71 124.714 0)
-				(size 17.78 3.048)
-				(margins 0.635 0.508 0.635 0.508)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-				(uuid "c023b83f-7990-449f-9050-84d324c37843")
-			)
-			(table_cell "MCU stop (through D202)"
-				(exclude_from_sim no)
-				(at 237.49 124.714 0)
-				(size 45.72 3.048)
-				(margins 0.635 0.508 0.635 0.508)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-				(uuid "5ecc981c-a5e4-499a-ac38-82d2244efa66")
-			)
-			(table_cell "output HIGH"
-				(exclude_from_sim no)
-				(at 146.05 127.762 0)
-				(size 30.48 3.048)
-				(margins 0.635 0.508 0.635 0.508)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-				(uuid "af1565ac-fe35-4aa9-8778-83df92347475")
-			)
-			(table_cell "pressed"
-				(exclude_from_sim no)
-				(at 176.53 127.762 0)
-				(size 25.4 3.048)
-				(margins 0.635 0.508 0.635 0.508)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-				(uuid "92e40610-3641-4db0-8be9-086d1dc05473")
-			)
-			(table_cell "1"
-				(exclude_from_sim no)
-				(at 201.93 127.762 0)
-				(size 17.78 3.048)
-				(margins 0.635 0.508 0.635 0.508)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-				(uuid "4a28e6d8-dc0c-4bcb-85c1-2facea43b39f")
-			)
-			(table_cell "OFF"
-				(exclude_from_sim no)
-				(at 219.71 127.762 0)
-				(size 17.78 3.048)
-				(margins 0.635 0.508 0.635 0.508)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-				(uuid "b90ffa31-71a5-4ba5-a8d5-3d013dd146de")
-			)
-			(table_cell ""
-				(exclude_from_sim no)
-				(at 237.49 127.762 0)
-				(size 45.72 3.048)
-				(margins 0.635 0.508 0.635 0.508)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-				(uuid "5abfdedc-a2a7-47d8-bcb3-b741c8f5ce9c")
-			)
-			(table_cell "output LOW"
-				(exclude_from_sim no)
-				(at 146.05 130.81 0)
-				(size 30.48 3.048)
-				(margins 0.635 0.508 0.635 0.508)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-				(uuid "7ef2058f-bf5d-41a2-a7d4-d462ef1d7f1d")
-			)
-			(table_cell "closed"
-				(exclude_from_sim no)
-				(at 176.53 130.81 0)
-				(size 25.4 3.048)
-				(margins 0.635 0.508 0.635 0.508)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-				(uuid "aed0508d-660c-4f4f-9b4a-7e85c2dc3ad4")
+				(uuid "a9b842db-5c87-4da8-86b4-af1ae1a887d7")
 			)
 			(table_cell "0"
 				(exclude_from_sim no)
-				(at 201.93 130.81 0)
+				(at 199.39 121.666 0)
+				(size 22.86 3.048)
+				(margins 0.635 0.508 0.635 0.508)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "10aa1ded-b33e-4d08-930d-74754769d60a")
+			)
+			(table_cell "0, OFF"
+				(exclude_from_sim no)
+				(at 222.25 121.666 0)
 				(size 17.78 3.048)
 				(margins 0.635 0.508 0.635 0.508)
 				(span 1 1)
@@ -3837,12 +3263,12 @@
 					)
 					(justify left top)
 				)
-				(uuid "4a14beab-d3c1-4d8f-80cf-30ac429b5922")
+				(uuid "5054fbcc-18f4-4485-8693-b2d272ba6623")
 			)
-			(table_cell "ON"
+			(table_cell "MCU stop, one axis at a time"
 				(exclude_from_sim no)
-				(at 219.71 130.81 0)
-				(size 17.78 3.048)
+				(at 240.03 121.666 0)
+				(size 40.64 3.048)
 				(margins 0.635 0.508 0.635 0.508)
 				(span 1 1)
 				(fill
@@ -3854,12 +3280,12 @@
 					)
 					(justify left top)
 				)
-				(uuid "c4d3f5ba-1ce1-485c-b616-0bc18156efff")
+				(uuid "9b347c3b-460d-4b22-90a6-f9b4cc2df435")
 			)
-			(table_cell "same as input"
+			(table_cell "closed"
 				(exclude_from_sim no)
-				(at 237.49 130.81 0)
-				(size 45.72 3.048)
+				(at 146.05 124.714 0)
+				(size 27.94 3.048)
 				(margins 0.635 0.508 0.635 0.508)
 				(span 1 1)
 				(fill
@@ -3871,28 +3297,11 @@
 					)
 					(justify left top)
 				)
-				(uuid "fb3a2d2c-e4ab-45b6-ae5a-4d9460e9ba58")
+				(uuid "bff62b92-4e80-413d-9d03-2d7e6c80a624")
 			)
-			(table_cell "output LOW"
+			(table_cell "input, reads 1"
 				(exclude_from_sim no)
-				(at 146.05 133.858 0)
-				(size 30.48 3.048)
-				(margins 0.635 0.508 0.635 0.508)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-				(uuid "2245115f-3086-4685-b341-ba10e453f5b6")
-			)
-			(table_cell "pressed"
-				(exclude_from_sim no)
-				(at 176.53 133.858 0)
+				(at 173.99 124.714 0)
 				(size 25.4 3.048)
 				(margins 0.635 0.508 0.635 0.508)
 				(span 1 1)
@@ -3905,11 +3314,198 @@
 					)
 					(justify left top)
 				)
-				(uuid "f1157583-139d-4c67-88aa-4fe98e99c326")
+				(uuid "c6f4d31b-4f77-4cfd-a3f6-59f2898f7ade")
+			)
+			(table_cell "Hi-Z (reset, boot)"
+				(exclude_from_sim no)
+				(at 199.39 124.714 0)
+				(size 22.86 3.048)
+				(margins 0.635 0.508 0.635 0.508)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "28cb2e2b-52d0-4fa2-bfbc-c21d009ea9c1")
+			)
+			(table_cell "0, OFF"
+				(exclude_from_sim no)
+				(at 222.25 124.714 0)
+				(size 17.78 3.048)
+				(margins 0.635 0.508 0.635 0.508)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "e4145888-330c-4bd1-8663-08003fe306e6")
+			)
+			(table_cell "R305 holds DRV_EN low"
+				(exclude_from_sim no)
+				(at 240.03 124.714 0)
+				(size 40.64 3.048)
+				(margins 0.635 0.508 0.635 0.508)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "ef6bb125-d5da-4706-85a7-1992324c2516")
+			)
+			(table_cell "pressed or unplugged"
+				(exclude_from_sim no)
+				(at 146.05 127.762 0)
+				(size 27.94 3.048)
+				(margins 0.635 0.508 0.635 0.508)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "b2f16807-615d-4589-893c-dbf8bc9d687f")
+			)
+			(table_cell "input, reads 0"
+				(exclude_from_sim no)
+				(at 173.99 127.762 0)
+				(size 25.4 3.048)
+				(margins 0.635 0.508 0.635 0.508)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "6b6f8f05-981b-4575-b829-3314b0ccf7f6")
+			)
+			(table_cell "any"
+				(exclude_from_sim no)
+				(at 199.39 127.762 0)
+				(size 22.86 3.048)
+				(margins 0.635 0.508 0.635 0.508)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "ad00d0e0-e45b-42b8-9caa-616cb95507de")
+			)
+			(table_cell "0, OFF"
+				(exclude_from_sim no)
+				(at 222.25 127.762 0)
+				(size 17.78 3.048)
+				(margins 0.635 0.508 0.635 0.508)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "5c8cf6e8-a4ab-4b3e-bb6e-f70b385eb47b")
+			)
+			(table_cell "Hardware stop, all three axes"
+				(exclude_from_sim no)
+				(at 240.03 127.762 0)
+				(size 40.64 3.048)
+				(margins 0.635 0.508 0.635 0.508)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "9858cd9b-acd1-4ec5-a8eb-795af76b4c51")
+			)
+			(table_cell "closed"
+				(exclude_from_sim no)
+				(at 146.05 130.81 0)
+				(size 27.94 3.048)
+				(margins 0.635 0.508 0.635 0.508)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "bae49ac5-058b-4bf8-93bc-ed2b0c6e2743")
+			)
+			(table_cell "output LOW (bug)"
+				(exclude_from_sim no)
+				(at 173.99 130.81 0)
+				(size 25.4 3.048)
+				(margins 0.635 0.508 0.635 0.508)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "d65476e0-910a-4bdf-9b03-663a86db0042")
 			)
 			(table_cell "1"
 				(exclude_from_sim no)
-				(at 201.93 133.858 0)
+				(at 199.39 130.81 0)
+				(size 22.86 3.048)
+				(margins 0.635 0.508 0.635 0.508)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "ad376e39-c515-40b2-ac87-34f823ecf842")
+			)
+			(table_cell "1, ON"
+				(exclude_from_sim no)
+				(at 222.25 130.81 0)
 				(size 17.78 3.048)
 				(margins 0.635 0.508 0.635 0.508)
 				(span 1 1)
@@ -3922,11 +3518,79 @@
 					)
 					(justify left top)
 				)
-				(uuid "16fc3756-3795-472f-b895-0927c1736fe0")
+				(uuid "939bc743-5b11-45b4-99b4-cd42ac29bd43")
 			)
-			(table_cell "OFF"
+			(table_cell "PB5 cannot stop: RUN_EN stays 3.19 V"
 				(exclude_from_sim no)
-				(at 219.71 133.858 0)
+				(at 240.03 130.81 0)
+				(size 40.64 3.048)
+				(margins 0.635 0.508 0.635 0.508)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "56472b23-897d-4fd5-86a4-eab6ec9e480c")
+			)
+			(table_cell "pressed or unplugged"
+				(exclude_from_sim no)
+				(at 146.05 133.858 0)
+				(size 27.94 3.048)
+				(margins 0.635 0.508 0.635 0.508)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "77e8dc53-45d1-47ac-9ae6-f4e2739be704")
+			)
+			(table_cell "output HIGH (bug)"
+				(exclude_from_sim no)
+				(at 173.99 133.858 0)
+				(size 25.4 3.048)
+				(margins 0.635 0.508 0.635 0.508)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "cf547048-2e7e-4676-8377-0a1f57898266")
+			)
+			(table_cell "1"
+				(exclude_from_sim no)
+				(at 199.39 133.858 0)
+				(size 22.86 3.048)
+				(margins 0.635 0.508 0.635 0.508)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "22fe4b84-3965-4058-bc57-44a1ce8698f6")
+			)
+			(table_cell "0, OFF"
+				(exclude_from_sim no)
+				(at 222.25 133.858 0)
 				(size 17.78 3.048)
 				(margins 0.635 0.508 0.635 0.508)
 				(span 1 1)
@@ -3939,12 +3603,12 @@
 					)
 					(justify left top)
 				)
-				(uuid "a622d3b5-973d-438c-9dd6-2a062677226d")
+				(uuid "8b610521-938f-477a-bb6c-27a0b6cf87e3")
 			)
-			(table_cell "R104 cannot pull it low"
+			(table_cell "PB5 cannot run: RUN_EN only 0.30 V"
 				(exclude_from_sim no)
-				(at 237.49 133.858 0)
-				(size 45.72 3.048)
+				(at 240.03 133.858 0)
+				(size 40.64 3.048)
 				(margins 0.635 0.508 0.635 0.508)
 				(span 1 1)
 				(fill
@@ -3956,7 +3620,7 @@
 					)
 					(justify left top)
 				)
-				(uuid "f294b15e-7dd2-4cd5-a79d-13d13aa17c3f")
+				(uuid "b40baec6-900b-48e8-b2ec-de4b02c4addc")
 			)
 		)
 	)
@@ -3970,28 +3634,6 @@
 			(justify right)
 		)
 		(uuid "14c24916-fc2a-4da8-a588-1e306edb4a3a")
-	)
-	(hierarchical_label "DRV_OFF"
-		(shape passive)
-		(at 41.91 142.24 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "464bc348-442a-4483-b2ff-0b4006105682")
-	)
-	(hierarchical_label "DRV_DISABLE"
-		(shape passive)
-		(at 41.91 119.38 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "4fb42a8e-3045-425a-bd33-67eb25dfeafa")
 	)
 	(hierarchical_label "SPARE_PB4"
 		(shape passive)
@@ -4389,7 +4031,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 91.44 129.54 0)
+		(at 62.23 129.54 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4399,7 +4041,7 @@
 		(dnp no)
 		(uuid "2c08442c-8337-4a7c-987a-97fe49031dd8")
 		(property "Reference" "#PWR0215"
-			(at 91.44 135.89 0)
+			(at 62.23 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4410,7 +4052,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 91.44 133.604 0)
+			(at 62.23 133.604 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4420,7 +4062,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 91.44 129.54 0)
+			(at 62.23 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4431,7 +4073,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 91.44 129.54 0)
+			(at 62.23 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4442,7 +4084,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 91.44 129.54 0)
+			(at 62.23 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4725,7 +4367,7 @@
 				)
 			)
 		)
-		(property "Description" "Thick-film chip resistor, 100 kΩ, ±1 %, 0.1 W, 0603, UNI-ROYAL 0603WAF1003T5E. Lets PB5 read DISABLE when it is an input (high = bridges off). 10 times weaker than the pull-up, so PB5 driven low cannot switch the bridges back on"
+		(property "Description" "Thick film resistor, 100 kΩ, 1 %, 0603. PB5 reads RUN_EN through it. If firmware drives PB5 by mistake it moves RUN_EN by 0.3 V at most"
 			(at 46.99 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -4876,109 +4518,6 @@
 			(project "TL_73_Helmholtz_Cage_PCB"
 				(path "/da5a1e6a-2605-436b-a30c-1027586d5c0a/fca239fd-3240-414d-b3da-ca7c3fa44f7d"
 					(reference "J205")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:D_Schottky")
-		(at 36.83 133.35 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "5710bb81-3f87-446a-9212-44ea59b79429")
-		(property "Reference" "D202"
-			(at 34.29 132.08 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "RB521S30T1G"
-			(at 34.29 134.62 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-523"
-			(at 36.83 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 36.83 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Schottky diode, 30 V, 200 mA, SOD-523, onsemi RB521S30T1G. Lets PB5 drive DISABLE high (bridges off) but never low, so firmware cannot override the stop switch"
-			(at 36.83 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C145179"
-			(at 36.83 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Rating" "30V 200mA"
-			(at 36.83 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e5d4a481-8f21-4cb0-b1da-4c52658620c9")
-		)
-		(pin "2"
-			(uuid "3bd865d9-9da9-448c-aada-3b2b0475cdcf")
-		)
-		(instances
-			(project "TL_73_Helmholtz_Cage_PCB"
-				(path "/da5a1e6a-2605-436b-a30c-1027586d5c0a/fca239fd-3240-414d-b3da-ca7c3fa44f7d"
-					(reference "D202")
 					(unit 1)
 				)
 			)
@@ -5167,7 +4706,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 57.15 109.22 0)
+		(at 85.09 107.95 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5177,7 +4716,7 @@
 		(dnp no)
 		(uuid "6e0a53c6-360f-4dab-9755-db17e25fa0d8")
 		(property "Reference" "#PWR0213"
-			(at 57.15 113.03 0)
+			(at 85.09 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5188,7 +4727,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 57.15 104.14 0)
+			(at 85.09 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5198,7 +4737,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 57.15 109.22 0)
+			(at 85.09 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5209,7 +4748,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 57.15 109.22 0)
+			(at 85.09 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5220,7 +4759,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 57.15 109.22 0)
+			(at 85.09 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5244,7 +4783,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 66.04 119.38 90)
+		(at 85.09 114.3 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5254,7 +4793,7 @@
 		(dnp no)
 		(uuid "794e92bf-aa51-4415-b04a-2d65eb376ad4")
 		(property "Reference" "R205"
-			(at 66.94 121.68 90)
+			(at 90.17 113.03 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5265,7 +4804,7 @@
 			)
 		)
 		(property "Value" "330Ω"
-			(at 65.14 121.68 90)
+			(at 90.17 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5276,7 +4815,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 66.04 121.158 90)
+			(at 85.09 116.078 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5287,7 +4826,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 66.04 119.38 0)
+			(at 85.09 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5297,8 +4836,8 @@
 				)
 			)
 		)
-		(property "Description" "Thick-film chip resistor, 330 Ω, ±1 %, 0.1 W, 75 V, 0603, UNI-ROYAL 0603WAF3300T5E. In series with the stop switch: the closed switch still holds DISABLE at about 0.15 V, but the MCU can push DISABLE high through D202 (about 8 mA) to switch the bridges off"
-			(at 66.04 119.38 0)
+		(property "Description" "Thick film resistor, 330 Ω, 1 %, 0603. Feeds 3.3 V to the stop switch (J204 pin 2); limits the current to 10 mA if the switch cable shorts to ground"
+			(at 85.09 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5309,7 +4848,7 @@
 			)
 		)
 		(property "Rating" "1%"
-			(at 66.04 121.285 90)
+			(at 85.09 116.205 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5320,7 +4859,7 @@
 			)
 		)
 		(property "LCSC" "C23138"
-			(at 66.04 119.38 0)
+			(at 85.09 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5424,7 +4963,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 57.15 115.57 0)
+		(at 62.23 125.73 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5434,7 +4973,7 @@
 		(dnp no)
 		(uuid "99609353-c230-4f05-a703-b33b84e7ecdc")
 		(property "Reference" "R204"
-			(at 54.61 113.27 0)
+			(at 59.69 123.43 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5445,7 +4984,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 54.61 115.57 0)
+			(at 59.69 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5456,7 +4995,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 55.372 115.57 90)
+			(at 60.452 125.73 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5467,7 +5006,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 57.15 115.57 0)
+			(at 62.23 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5477,8 +5016,8 @@
 				)
 			)
 		)
-		(property "Description" "Thin-film chip resistor, 10 kΩ, ±0.1 %, 0.1 W, 75 V, 25 ppm/°C, 0603, Yageo RT0603BRD0710KL. Pull-up on DRV8873S DISABLE: with the stop switch open (pressed or unplugged) the three bridges go Hi-Z"
-			(at 57.15 115.57 0)
+		(property "Description" "Thick film resistor, 10 kΩ, 0.1 %, 0603. RUN_EN pull-down: stop switch open or unplugged gives RUN_EN = 0 and all three bridges asleep"
+			(at 62.23 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5489,7 +5028,7 @@
 			)
 		)
 		(property "Rating" "0.1%"
-			(at 54.61 117.87 0)
+			(at 59.69 128.03 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5500,7 +5039,7 @@
 			)
 		)
 		(property "LCSC" "C95204"
-			(at 57.15 115.57 0)
+			(at 62.23 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5708,7 +5247,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 77.47 123.19 0)
+		(at 77.47 125.73 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5718,7 +5257,7 @@
 		(dnp no)
 		(uuid "e69f8979-9094-404e-8315-eae706cb469d")
 		(property "Reference" "C202"
-			(at 80.01 120.89 0)
+			(at 80.01 123.43 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5729,7 +5268,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 80.01 123.19 0)
+			(at 80.01 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5740,7 +5279,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 75.692 123.19 90)
+			(at 75.692 125.73 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5751,7 +5290,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 77.47 123.19 0)
+			(at 77.47 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5761,8 +5300,8 @@
 				)
 			)
 		)
-		(property "Description" "Ceramic capacitor (MLCC), 100 nF, 50 V, X7R, ±5 %, 0603, Samsung CL10B104JB8NNNC. Noise filter on the stop switch cable"
-			(at 77.47 123.19 0)
+		(property "Description" "Ceramic capacitor (MLCC), 100 nF, 50 V, X7R, 0603. Filters the stop switch line (RUN_EN) against cable pick-up"
+			(at 77.47 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5773,7 +5312,7 @@
 			)
 		)
 		(property "Rating" "50V X7R"
-			(at 80.01 125.49 0)
+			(at 80.01 128.03 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5784,7 +5323,7 @@
 			)
 		)
 		(property "LCSC" "C24452"
-			(at 77.47 123.19 0)
+			(at 77.47 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5988,5 +5527,156 @@
 				)
 			)
 		)
+	)
+	(hierarchical_label "RUN_EN"
+		(shape passive)
+		(at 41.91 121.92 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d4012dce-1374-46d1-8bcc-6d739115b592")
+	)
+	(hierarchical_label "RUN_SENSE"
+		(shape passive)
+		(at 41.91 142.24 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "379312dc-f629-4c12-b178-f299ed27a0cb")
+	)
+	(wire
+		(pts
+			(xy 41.91 121.92) (xy 46.99 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f25c2d52-07e7-446a-b397-14ec86119187")
+	)
+	(wire
+		(pts
+			(xy 46.99 121.92) (xy 62.23 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "45e943de-19dd-42d6-ab43-394266b80f7c")
+	)
+	(wire
+		(pts
+			(xy 62.23 121.92) (xy 77.47 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e85b2556-4b36-4913-ae36-b70a903a24e3")
+	)
+	(wire
+		(pts
+			(xy 77.47 121.92) (xy 95.25 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "22716dc5-60b7-4c80-a88d-001019c7ea35")
+	)
+	(junction
+		(at 46.99 121.92)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cc1eb4b0-236e-4459-a074-82d2b1cd7d13")
+	)
+	(junction
+		(at 62.23 121.92)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "aca14a44-f80a-40a4-aaf7-509228428be1")
+	)
+	(junction
+		(at 77.47 121.92)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3d107c12-98da-4d2d-a272-a9716784880d")
+	)
+	(wire
+		(pts
+			(xy 46.99 121.92) (xy 46.99 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1d10467e-13bb-4981-b44b-54398c7a247b")
+	)
+	(wire
+		(pts
+			(xy 46.99 137.16) (xy 46.99 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "279cc798-5d28-4ae4-895d-c27a2ef9ebf6")
+	)
+	(wire
+		(pts
+			(xy 46.99 142.24) (xy 41.91 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7257ca4f-8298-483c-9a31-6c674ab873bf")
+	)
+	(wire
+		(pts
+			(xy 85.09 107.95) (xy 85.09 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0684fd2d-6e62-4b4c-a900-fe48dd0d5b55")
+	)
+	(wire
+		(pts
+			(xy 85.09 118.11) (xy 85.09 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "31a7887c-1763-4928-83ae-a86956e5771c")
+	)
+	(wire
+		(pts
+			(xy 85.09 119.38) (xy 95.25 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e0ad4608-065c-4279-a4d1-9f9ca6a2d71e")
+	)
+	(text "RUN_EN: 3.19 V closed,\n0 V open or unplugged"
+		(exclude_from_sim no)
+		(at 52.07 118.11 0)
+		(effects
+			(font
+				(size 1.0 1.0)
+			)
+			(justify left bottom)
+		)
+		(uuid "9f6e7a58-2d7e-4fdb-9e2d-ae62ed522bb2")
 	)
 )

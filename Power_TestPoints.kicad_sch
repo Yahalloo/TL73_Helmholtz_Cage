@@ -1263,6 +1263,42 @@
 						)
 					)
 				)
+				(pin no_connect line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 2.54 -7.62 90)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
 			)
 			(embedded_fonts no)
 		)
@@ -2115,7 +2151,7 @@
 		)
 		(uuid "66cfa04d-4237-41ab-9b0b-42fc87cdf816")
 	)
-	(text "U101: TRACO TSR 1-4850WI\n9 to 72 V in, 5 V / 1 A out\nMax load capacitance 1580 uF\nHand-solder, buy from DigiKey\nE5V feeds the Nucleo E5V pin\n(JP5 = E5V)"
+	(text "U101: TRACO TSR 1-4850WI\n9 to 72 V in, 5 V / 1 A out\nMax load capacitance 1580 uF\nHand-solder, buy from DigiKey\nPins 4, 5: case pins, mechanical only\nE5V feeds the Nucleo (JP5 = E5V)"
 		(exclude_from_sim no)
 		(at 165.1 76.835 0)
 		(effects
@@ -5140,6 +5176,12 @@
 		)
 		(pin "3"
 			(uuid "6088dc74-3606-456a-b7a4-f07fb47c56aa")
+		)
+		(pin "4"
+			(uuid "bb9db8e2-346d-4d80-9b4c-621ce6223ec0")
+		)
+		(pin "5"
+			(uuid "03dc1f4f-fd2a-411a-8824-3436f972aaaf")
 		)
 		(instances
 			(project "TL_73_Helmholtz_Cage_PCB"
