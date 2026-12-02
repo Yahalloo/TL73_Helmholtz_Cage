@@ -4357,7 +4357,7 @@
 				)
 			)
 		)
-		(property "Description" "TVS diode, unidirectional, 51 V stand-off, 56.7 to 62.7 V breakdown, 82.4 V clamp at 60.7 A, 5 kW (10/1000 us), DO-214AB (SMC), 5.0SMDJ51A. Coil Z- output clamp to GND. Optional, not fitted by default: the DRV8873 body diodes and the supply TVS D1201 already clamp the outputs; fit only if surges or ESD on the coil leads are a problem, because it adds capacitance on a switching output"
+		(property "Description" "TVS diode, unidirectional, 51 V stand-off, 56.7 to 62.7 V breakdown, 82.4 V clamp at 60.7 A, 5 kW (10/1000 us), DO-214AB (SMC), 5.0SMDJ51A. Coil Z- output clamp to GND. Optional, not fitted by default: the DRV8262 body diodes and the supply TVS D1201 already clamp the outputs; fit only if surges or ESD on the coil leads are a problem, because it adds capacitance on a switching output"
 			(at 246.38 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -4824,7 +4824,7 @@
 				)
 			)
 		)
-		(property "Description" "TVS diode, unidirectional, 51 V stand-off, 56.7 to 62.7 V breakdown, 82.4 V clamp at 60.7 A, 5 kW (10/1000 us), DO-214AB (SMC), 5.0SMDJ51A. Coil X- output clamp to GND. Optional, not fitted by default: the DRV8873 body diodes and the supply TVS D1201 already clamp the outputs; fit only if surges or ESD on the coil leads are a problem, because it adds capacitance on a switching output"
+		(property "Description" "TVS diode, unidirectional, 51 V stand-off, 56.7 to 62.7 V breakdown, 82.4 V clamp at 60.7 A, 5 kW (10/1000 us), DO-214AB (SMC), 5.0SMDJ51A. Coil X- output clamp to GND. Optional, not fitted by default: the DRV8262 body diodes and the supply TVS D1201 already clamp the outputs; fit only if surges or ESD on the coil leads are a problem, because it adds capacitance on a switching output"
 			(at 78.74 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -5392,7 +5392,7 @@
 				)
 			)
 		)
-		(property "Description" "TVS diode, unidirectional, 51 V stand-off, 56.7 to 62.7 V breakdown, 82.4 V clamp at 60.7 A, 5 kW (10/1000 us), DO-214AB (SMC), 5.0SMDJ51A. Coil Y- output clamp to GND. Optional, not fitted by default: the DRV8873 body diodes and the supply TVS D1201 already clamp the outputs; fit only if surges or ESD on the coil leads are a problem, because it adds capacitance on a switching output"
+		(property "Description" "TVS diode, unidirectional, 51 V stand-off, 56.7 to 62.7 V breakdown, 82.4 V clamp at 60.7 A, 5 kW (10/1000 us), DO-214AB (SMC), 5.0SMDJ51A. Coil Y- output clamp to GND. Optional, not fitted by default: the DRV8262 body diodes and the supply TVS D1201 already clamp the outputs; fit only if surges or ESD on the coil leads are a problem, because it adds capacitance on a switching output"
 			(at 162.56 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -6222,7 +6222,7 @@
 				)
 			)
 		)
-		(property "Description" "TVS diode, unidirectional, 51 V stand-off, 56.7 to 62.7 V breakdown, 82.4 V clamp at 60.7 A, 5 kW (10/1000 us), DO-214AB (SMC), 5.0SMDJ51A. Coil X+ output clamp to GND. Optional, not fitted by default: the DRV8873 body diodes and the supply TVS D1201 already clamp the outputs; fit only if surges or ESD on the coil leads are a problem, because it adds capacitance on a switching output"
+		(property "Description" "TVS diode, unidirectional, 51 V stand-off, 56.7 to 62.7 V breakdown, 82.4 V clamp at 60.7 A, 5 kW (10/1000 us), DO-214AB (SMC), 5.0SMDJ51A. Coil X+ output clamp to GND. Optional, not fitted by default: the DRV8262 body diodes and the supply TVS D1201 already clamp the outputs; fit only if surges or ESD on the coil leads are a problem, because it adds capacitance on a switching output"
 			(at 55.88 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -6599,7 +6599,7 @@
 				)
 			)
 		)
-		(property "Description" "TVS diode, unidirectional, 51 V stand-off, 56.7 to 62.7 V breakdown, 82.4 V clamp at 60.7 A, 5 kW (10/1000 us), DO-214AB (SMC), 5.0SMDJ51A. Coil Y+ output clamp to GND. Optional, not fitted by default: the DRV8873 body diodes and the supply TVS D1201 already clamp the outputs; fit only if surges or ESD on the coil leads are a problem, because it adds capacitance on a switching output"
+		(property "Description" "TVS diode, unidirectional, 51 V stand-off, 56.7 to 62.7 V breakdown, 82.4 V clamp at 60.7 A, 5 kW (10/1000 us), DO-214AB (SMC), 5.0SMDJ51A. Coil Y+ output clamp to GND. Optional, not fitted by default: the DRV8262 body diodes and the supply TVS D1201 already clamp the outputs; fit only if surges or ESD on the coil leads are a problem, because it adds capacitance on a switching output"
 			(at 139.7 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -8083,7 +8083,7 @@
 				)
 			)
 		)
-		(property "Description" "TVS diode, unidirectional, 51 V stand-off, 56.7 to 62.7 V breakdown, 82.4 V clamp at 60.7 A, 5 kW (10/1000 us), DO-214AB (SMC), 5.0SMDJ51A. Coil Z+ output clamp to GND. Optional, not fitted by default: the DRV8873 body diodes and the supply TVS D1201 already clamp the outputs; fit only if surges or ESD on the coil leads are a problem, because it adds capacitance on a switching output"
+		(property "Description" "TVS diode, unidirectional, 51 V stand-off, 56.7 to 62.7 V breakdown, 82.4 V clamp at 60.7 A, 5 kW (10/1000 us), DO-214AB (SMC), 5.0SMDJ51A. Coil Z+ output clamp to GND. Optional, not fitted by default: the DRV8262 body diodes and the supply TVS D1201 already clamp the outputs; fit only if surges or ESD on the coil leads are a problem, because it adds capacitance on a switching output"
 			(at 223.52 156.21 0)
 			(hide yes)
 			(show_name no)

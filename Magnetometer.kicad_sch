@@ -852,7 +852,7 @@
 		)
 		(uuid "3aba7c2e-1180-41a4-b06a-84cbd7ea7a04")
 	)
-	(text "J1302 (SPI): 1 GND, 2 VCC, 3 CS, 4 MISO, 5 MOSI, 6 SCK\nShares SPI1 with the drivers (they use mode 1, the RM3100 mode 0 or 3). CS = PD2.\nUse J1301 or J1302, not both."
+	(text "J1302 (SPI): 1 GND, 2 VCC, 3 CS, 4 MISO, 5 MOSI, 6 SCK\nSPI1 serves only the RM3100 in V2.0 (mode 0 or 3). CS = PD2.\nUse J1301 or J1302, not both."
 		(exclude_from_sim no)
 		(at 39.37 127 0)
 		(effects

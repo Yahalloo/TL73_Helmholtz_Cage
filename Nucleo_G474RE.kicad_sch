@@ -2143,7 +2143,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "PC9 = LED_IDLE, PC8 = LED_RUN, PB9 = LED_FAULT (outputs, 1 = LED on)\nPB5 = DRV_OFF (input reads 1 = bridges off, output high forces them off)\nPB6 = FAN_EN, PB3 = BUZZER (outputs, 1 = on)\nPB4 = spare I/O header J205\n(Panel_IO and Panel_Drivers sheets)\n\nAnalog inputs:\nTemp_DrvX = PC5 (CN10-6), Temp_DrvY = PB13 (CN10-30), Temp_DrvZ = PB1 (CN10-24)\nIPROPI_X = PC3 (CN7-37), IPROPI_Y = PB2 (CN10-22), IPROPI_Z = PC4 (CN10-34)"
+	(text "PC9 = LED_IDLE, PC8 = LED_RUN, PB9 = LED_FAULT (outputs, 1 = LED on)\nPB5 = RUN_SENSE (input only: 1 = stop switch closed, 0 = stopped)\nPB6 = FAN_EN, PB3 = BUZZER (outputs, 1 = on)\nPB4 = spare I/O header J205\n(Panel_IO and Panel_Drivers sheets)\n\nAnalog inputs:\nTemp_DrvX = PC5 (CN10-6), Temp_DrvY = PB13 (CN10-30), Temp_DrvZ = PB1 (CN10-24)\nIPROPI_X = PC3 (CN7-37), IPROPI_Y = PB2 (CN10-22), IPROPI_Z = PC4 (CN10-34)"
 		(exclude_from_sim no)
 		(at 186.69 93.98 0)
 		(effects
@@ -15649,7 +15649,7 @@
 				)
 				(uuid "29c49aa7-9128-413d-b581-de4ee3523371")
 			)
-			(table_cell "~{SLEEP}_CoilX"
+			(table_cell "DRV_EN_CoilX"
 				(exclude_from_sim no)
 				(at 13.97 111.252 0)
 				(size 30.48 2.794)
@@ -15717,7 +15717,7 @@
 				)
 				(uuid "2c320b74-884c-4106-9e25-10fbac8fda55")
 			)
-			(table_cell "GPIO out (low = driver asleep, 10k pull-down)"
+			(table_cell "GPIO out, 1 = run (10k pull-down on board)"
 				(exclude_from_sim no)
 				(at 120.65 111.252 0)
 				(size 54.61 2.794)
@@ -15819,7 +15819,7 @@
 				)
 				(uuid "5d12f688-f4e0-48cd-a0b1-febe201ca568")
 			)
-			(table_cell "~{SCS}_CoilX"
+			(table_cell "free (V2.0)"
 				(exclude_from_sim no)
 				(at 13.97 116.84 0)
 				(size 30.48 2.794)
@@ -15887,7 +15887,7 @@
 				)
 				(uuid "6dc5f7c4-1790-496d-81ab-f04dc7b5f14e")
 			)
-			(table_cell "GPIO out, SPI chip select (idle high)"
+			(table_cell "Not connected (was the DRV8873S chip select)"
 				(exclude_from_sim no)
 				(at 120.65 116.84 0)
 				(size 54.61 2.794)
@@ -16244,7 +16244,7 @@
 				)
 				(uuid "d65ee43b-aae9-4ba9-8f80-dadf870e74fa")
 			)
-			(table_cell "~{SLEEP}_CoilY"
+			(table_cell "DRV_EN_CoilY"
 				(exclude_from_sim no)
 				(at 13.97 130.81 0)
 				(size 30.48 2.794)
@@ -16312,7 +16312,7 @@
 				)
 				(uuid "5d840b87-3ca4-41a3-a33b-3120c771520b")
 			)
-			(table_cell "GPIO out (low = driver asleep, 10k pull-down)"
+			(table_cell "GPIO out, 1 = run (10k pull-down on board)"
 				(exclude_from_sim no)
 				(at 120.65 130.81 0)
 				(size 54.61 2.794)
@@ -16414,7 +16414,7 @@
 				)
 				(uuid "c84d307c-acfb-482a-a3c9-193acaa5f5be")
 			)
-			(table_cell "~{SCS}_CoilY"
+			(table_cell "free (V2.0)"
 				(exclude_from_sim no)
 				(at 13.97 136.398 0)
 				(size 30.48 2.794)
@@ -16482,7 +16482,7 @@
 				)
 				(uuid "a275c028-0238-4e90-8cfe-766af4a02236")
 			)
-			(table_cell "GPIO out, SPI chip select (idle high)"
+			(table_cell "Not connected (was the DRV8873S chip select)"
 				(exclude_from_sim no)
 				(at 120.65 136.398 0)
 				(size 54.61 2.794)
@@ -16839,7 +16839,7 @@
 				)
 				(uuid "27cb5101-7dec-4819-a4b5-88229f8a1c4b")
 			)
-			(table_cell "~{SLEEP}_CoilZ"
+			(table_cell "DRV_EN_CoilZ"
 				(exclude_from_sim no)
 				(at 13.97 150.368 0)
 				(size 30.48 2.794)
@@ -16907,7 +16907,7 @@
 				)
 				(uuid "99df99b0-dcd1-4fa6-b3cc-5ddd521cc806")
 			)
-			(table_cell "GPIO out (low = driver asleep, 10k pull-down)"
+			(table_cell "GPIO out, 1 = run (10k pull-down on board)"
 				(exclude_from_sim no)
 				(at 120.65 150.368 0)
 				(size 54.61 2.794)
@@ -17009,7 +17009,7 @@
 				)
 				(uuid "e87c1a63-d52e-46ce-b324-990cf4264acc")
 			)
-			(table_cell "~{SCS}_CoilZ"
+			(table_cell "free (V2.0)"
 				(exclude_from_sim no)
 				(at 13.97 155.956 0)
 				(size 30.48 2.794)
@@ -17077,7 +17077,7 @@
 				)
 				(uuid "bd1c4b82-f4fe-4205-bb1c-c9e3ba8557c0")
 			)
-			(table_cell "GPIO out, SPI chip select (idle high)"
+			(table_cell "Not connected (was the DRV8873S chip select)"
 				(exclude_from_sim no)
 				(at 120.65 155.956 0)
 				(size 54.61 2.794)
@@ -17332,7 +17332,7 @@
 				)
 				(uuid "09cd2542-b21c-40ae-b162-968e21163e81")
 			)
-			(table_cell "SPI1_SCK (shared with LED LD2; also RM3100 on J1302)"
+			(table_cell "SPI1_SCK (RM3100 on J1302; also LED LD2)"
 				(exclude_from_sim no)
 				(at 120.65 164.338 0)
 				(size 54.61 2.794)
@@ -17417,7 +17417,7 @@
 				)
 				(uuid "14eb222f-6843-4428-b44a-d2f39119b378")
 			)
-			(table_cell "SPI1_MISO (DRV8873S SDO, X/Y/Z)"
+			(table_cell "SPI1_MISO (RM3100 on J1302 only)"
 				(exclude_from_sim no)
 				(at 120.65 167.132 0)
 				(size 54.61 2.794)
@@ -17502,7 +17502,7 @@
 				)
 				(uuid "91d111cd-7c21-489a-8a53-0fde56799987")
 			)
-			(table_cell "SPI1_MOSI (DRV8873S SDI, X/Y/Z)"
+			(table_cell "SPI1_MOSI (RM3100 on J1302 only)"
 				(exclude_from_sim no)
 				(at 120.65 169.926 0)
 				(size 54.61 2.794)
