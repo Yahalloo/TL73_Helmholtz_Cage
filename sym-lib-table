@@ -1,5 +1,4 @@
 (sym_lib_table
 	(version 7)
 	(lib (name "lcsc_imported") (type "KiCad") (uri "${KIPRJMOD}/libs/lcsc/symbols/lcsc_imported.kicad_sym") (options "") (descr "LCSC Manager imported components"))
-	(lib (name "TL73_Local") (type "KiCad") (uri "${KIPRJMOD}/TL73_Local.kicad_sym") (options "") (descr "Board-specific symbols drawn for PCB V2.0"))
 )
