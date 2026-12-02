@@ -2126,7 +2126,7 @@
 		)
 		(uuid "7b69c339-1beb-401b-9b1b-d556b84982f5")
 	)
-	(text "POWER BLOCK: 34 V to 5 V buck"
+	(text "POWER BLOCK: 48 V to 5 V buck"
 		(exclude_from_sim no)
 		(at 165.1 36.83 0)
 		(effects
@@ -3752,7 +3752,7 @@
 				)
 				(uuid "2ffb0b80-330b-446a-9939-a9e100c26ac2")
 			)
-			(table_cell "Probe ground, by the 34 V cap"
+			(table_cell "Probe ground, by the 48 V cap"
 				(exclude_from_sim no)
 				(at 116.84 153.162 0)
 				(size 35.56 2.794)
@@ -6918,7 +6918,7 @@
 				)
 			)
 		)
-		(property "Value" "+34V"
+		(property "Value" "+48V"
 			(at 171.45 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6950,7 +6950,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+34V\""
+		(property "Description" "Power symbol creates a global label with name \"+48V\""
 			(at 171.45 50.8 0)
 			(hide yes)
 			(show_name no)

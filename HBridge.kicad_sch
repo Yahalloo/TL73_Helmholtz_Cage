@@ -2781,7 +2781,7 @@
 				)
 			)
 		)
-		(property "Value" "+34V"
+		(property "Value" "+48V"
 			(at 259.08 24.13 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2813,7 +2813,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+34V\""
+		(property "Description" "Power symbol creates a global label with name \"+48V\""
 			(at 259.08 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -4356,7 +4356,7 @@
 				)
 			)
 		)
-		(property "Value" "+34V"
+		(property "Value" "+48V"
 			(at 181.61 100.33 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4388,7 +4388,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+34V\""
+		(property "Description" "Power symbol creates a global label with name \"+48V\""
 			(at 181.61 105.41 0)
 			(hide yes)
 			(show_name no)

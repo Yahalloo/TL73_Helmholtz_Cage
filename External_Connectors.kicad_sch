@@ -7,7 +7,7 @@
 	(title_block
 		(title "External Connectors")
 		(company "TL-73 Helmholtz Cage")
-		(comment 1 "Supply input (36 V max), power-rail test terminals, coil X / Y / Z outputs")
+		(comment 1 "Supply input (48 V nominal, 51 V max), power-rail test terminals, coil X / Y / Z outputs")
 	)
 	(lib_symbols
 		(symbol "Device:C"
@@ -2377,7 +2377,7 @@
 		)
 		(uuid "4744e2b8-3f38-4b7c-ba1c-61bbfe869301")
 	)
-	(text "34 V coil supply\n(parallel with CN1201/CN1202)"
+	(text "48 V coil supply\n(parallel with CN1201/CN1202)"
 		(exclude_from_sim no)
 		(at 110.49 69.85 0)
 		(effects
@@ -2419,7 +2419,7 @@
 		)
 		(uuid "721d6d7b-a87d-4f37-bac8-ab4026fb8093")
 	)
-	(text "Shrouded 4 mm banana jacks (Amass 24.245).\nSupply 36 V max (U101 input, D1201 clamp)."
+	(text "Shrouded 4 mm banana jacks (Amass 24.245).\nSupply 48 V nominal, 51 V max (D1201 stand-off).\nDRV8262 VM: 60 V operating, 70 V absolute max."
 		(exclude_from_sim no)
 		(at 22.86 80.01 0)
 		(effects
@@ -2466,7 +2466,7 @@
 		)
 		(uuid "a65862ba-afc4-44c9-a6c1-e8f80f042c89")
 	)
-	(text "+34 V in"
+	(text "+48 V in"
 		(exclude_from_sim no)
 		(at 22.86 45.72 0)
 		(effects
@@ -2487,7 +2487,7 @@
 		)
 		(uuid "ba4c943c-d428-4657-9df0-241a11d3fa6b")
 	)
-	(text "34 V SUPPLY INPUT (36 V MAX)"
+	(text "48 V SUPPLY INPUT (51 V MAX)"
 		(exclude_from_sim no)
 		(at 22.86 31.75 0)
 		(effects
@@ -3980,7 +3980,7 @@
 				)
 			)
 		)
-		(property "Description" "Optional RC snubber capacitor, not fitted: across coil X. Ceramic capacitor (MLCC), 470 pF, 100 V, C0G/NP0, ±5 %, 1206, Yageo CC1206JRNPO0BN471. Sized for 0.12 W in the resistor at 36 V and 200 kHz PWM"
+		(property "Description" "Optional RC snubber capacitor, not fitted: across coil X. Ceramic capacitor (MLCC), 470 pF, 100 V, C0G/NP0, ±5 %, 1206, Yageo CC1206JRNPO0BN471. Loss in the resistor is C x V^2 x f: 0.02 W at 48 V and 20 kHz PWM"
 			(at 74.93 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -4157,7 +4157,7 @@
 				)
 			)
 		)
-		(property "Description" "Optional RC snubber capacitor, not fitted: coil Y- output to GND. Ceramic capacitor (MLCC), 470 pF, 100 V, C0G/NP0, ±5 %, 1206, Yageo CC1206JRNPO0BN471. Sized for 0.12 W in the resistor at 36 V and 200 kHz PWM"
+		(property "Description" "Optional RC snubber capacitor, not fitted: coil Y- output to GND. Ceramic capacitor (MLCC), 470 pF, 100 V, C0G/NP0, ±5 %, 1206, Yageo CC1206JRNPO0BN471. Loss in the resistor is C x V^2 x f: 0.02 W at 48 V and 20 kHz PWM"
 			(at 157.48 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -4993,7 +4993,7 @@
 				)
 			)
 		)
-		(property "Value" "+34V"
+		(property "Value" "+48V"
 			(at 118.11 44.45 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5025,7 +5025,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+34V\""
+		(property "Description" "Power symbol creates a global label with name \"+48V\""
 			(at 118.11 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -6699,7 +6699,7 @@
 				)
 			)
 		)
-		(property "Description" "Optional RC snubber capacitor, not fitted: coil Z+ output to GND. Ceramic capacitor (MLCC), 470 pF, 100 V, C0G/NP0, ±5 %, 1206, Yageo CC1206JRNPO0BN471. Sized for 0.12 W in the resistor at 36 V and 200 kHz PWM"
+		(property "Description" "Optional RC snubber capacitor, not fitted: coil Z+ output to GND. Ceramic capacitor (MLCC), 470 pF, 100 V, C0G/NP0, ±5 %, 1206, Yageo CC1206JRNPO0BN471. Loss in the resistor is C x V^2 x f: 0.02 W at 48 V and 20 kHz PWM"
 			(at 228.6 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -6768,7 +6768,7 @@
 				)
 			)
 		)
-		(property "Value" "+34V"
+		(property "Value" "+48V"
 			(at 63.5 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6800,7 +6800,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+34V\""
+		(property "Description" "Power symbol creates a global label with name \"+48V\""
 			(at 63.5 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -6990,7 +6990,7 @@
 				)
 			)
 		)
-		(property "Description" "Optional RC snubber capacitor, not fitted: across coil Y. Ceramic capacitor (MLCC), 470 pF, 100 V, C0G/NP0, ±5 %, 1206, Yageo CC1206JRNPO0BN471. Sized for 0.12 W in the resistor at 36 V and 200 kHz PWM"
+		(property "Description" "Optional RC snubber capacitor, not fitted: across coil Y. Ceramic capacitor (MLCC), 470 pF, 100 V, C0G/NP0, ±5 %, 1206, Yageo CC1206JRNPO0BN471. Loss in the resistor is C x V^2 x f: 0.02 W at 48 V and 20 kHz PWM"
 			(at 158.75 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -7193,7 +7193,7 @@
 				)
 			)
 		)
-		(property "Description" "Optional RC snubber capacitor, not fitted: across coil Z. Ceramic capacitor (MLCC), 470 pF, 100 V, C0G/NP0, ±5 %, 1206, Yageo CC1206JRNPO0BN471. Sized for 0.12 W in the resistor at 36 V and 200 kHz PWM"
+		(property "Description" "Optional RC snubber capacitor, not fitted: across coil Z. Ceramic capacitor (MLCC), 470 pF, 100 V, C0G/NP0, ±5 %, 1206, Yageo CC1206JRNPO0BN471. Loss in the resistor is C x V^2 x f: 0.02 W at 48 V and 20 kHz PWM"
 			(at 242.57 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -7370,7 +7370,7 @@
 				)
 			)
 		)
-		(property "Description" "Optional RC snubber capacitor, not fitted: coil Y+ output to GND. Ceramic capacitor (MLCC), 470 pF, 100 V, C0G/NP0, ±5 %, 1206, Yageo CC1206JRNPO0BN471. Sized for 0.12 W in the resistor at 36 V and 200 kHz PWM"
+		(property "Description" "Optional RC snubber capacitor, not fitted: coil Y+ output to GND. Ceramic capacitor (MLCC), 470 pF, 100 V, C0G/NP0, ±5 %, 1206, Yageo CC1206JRNPO0BN471. Loss in the resistor is C x V^2 x f: 0.02 W at 48 V and 20 kHz PWM"
 			(at 144.78 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -7570,7 +7570,7 @@
 				)
 			)
 		)
-		(property "Description" "Optional RC snubber capacitor, not fitted: coil X- output to GND. Ceramic capacitor (MLCC), 470 pF, 100 V, C0G/NP0, ±5 %, 1206, Yageo CC1206JRNPO0BN471. Sized for 0.12 W in the resistor at 36 V and 200 kHz PWM"
+		(property "Description" "Optional RC snubber capacitor, not fitted: coil X- output to GND. Ceramic capacitor (MLCC), 470 pF, 100 V, C0G/NP0, ±5 %, 1206, Yageo CC1206JRNPO0BN471. Loss in the resistor is C x V^2 x f: 0.02 W at 48 V and 20 kHz PWM"
 			(at 73.66 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -7670,7 +7670,7 @@
 				)
 			)
 		)
-		(property "Description" "Optional RC snubber capacitor, not fitted: coil X+ output to GND. Ceramic capacitor (MLCC), 470 pF, 100 V, C0G/NP0, ±5 %, 1206, Yageo CC1206JRNPO0BN471. Sized for 0.12 W in the resistor at 36 V and 200 kHz PWM"
+		(property "Description" "Optional RC snubber capacitor, not fitted: coil X+ output to GND. Ceramic capacitor (MLCC), 470 pF, 100 V, C0G/NP0, ±5 %, 1206, Yageo CC1206JRNPO0BN471. Loss in the resistor is C x V^2 x f: 0.02 W at 48 V and 20 kHz PWM"
 			(at 60.96 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -7770,7 +7770,7 @@
 				)
 			)
 		)
-		(property "Description" "Optional RC snubber capacitor, not fitted: coil Z- output to GND. Ceramic capacitor (MLCC), 470 pF, 100 V, C0G/NP0, ±5 %, 1206, Yageo CC1206JRNPO0BN471. Sized for 0.12 W in the resistor at 36 V and 200 kHz PWM"
+		(property "Description" "Optional RC snubber capacitor, not fitted: coil Z- output to GND. Ceramic capacitor (MLCC), 470 pF, 100 V, C0G/NP0, ±5 %, 1206, Yageo CC1206JRNPO0BN471. Loss in the resistor is C x V^2 x f: 0.02 W at 48 V and 20 kHz PWM"
 			(at 241.3 147.32 0)
 			(hide yes)
 			(show_name no)
