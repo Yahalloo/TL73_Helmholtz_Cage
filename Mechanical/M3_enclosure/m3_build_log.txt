@@ -65,7 +65,7 @@ ok    Nucleo STEP import: x -35.0..35.0  y -8.0..75.7  z 8.8..27.5
 ok    sizes and clearances
 ok    STL and STEP of the two printed parts
 ok    assembly STEP and f3d
-ok    pictures: 13 pictures in D:\GoogleDrive_Personal\Documents\Uni Courses\Final Year\T1\ELEC 491\Project_Design_Files\Repositry\PCB_V2.0\TL73_Helmholtz_Cage\Mechanical\M3_enclosure\views
+ok    pictures: 13 pictures in Mechanical\M3_enclosure\views
 ok    interference check, printed parts against the board and Nucleo: 809 results in total, 0 involve a printed part (checked: TL73_M3_Base_Plate, TL73_M3_Console, TL73_Shield_PCB_V2.0:1, NUCLEO_G474RE_MB1367:1)
 
 summary: 23 steps ok, 0 failed
