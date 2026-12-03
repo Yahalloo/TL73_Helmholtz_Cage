@@ -3797,7 +3797,7 @@
 				)
 			)
 		)
-		(property "Description" "Aluminium electrolytic capacitor, 330 µF, 63 V, ±20 %, 10000 h at 105 °C, low impedance, radial 10 x 23 mm, 5 mm pitch, Rubycon 63ZLH330MEFC10X23. VM bulk capacitor. Footprint from the EasyEDA import of LCSC C338235 (its 3D model is only 16 mm tall, the real can is 23 mm)"
+		(property "Description" "Aluminium electrolytic capacitor, 330 µF, 63 V, ±20 %, 10000 h at 105 °C, low impedance, radial 10 x 20 mm, 5 mm pitch, Rubycon 63ZLJ330M10X20. VM bulk capacitor. Footprint from the EasyEDA import of LCSC C437643 (its 3D model is only 16 mm tall, the real can is 20 mm)"
 			(at 256.54 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -3819,7 +3819,7 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C338235"
+		(property "LCSC" "C437643"
 			(at 256.54 34.29 0)
 			(hide yes)
 			(show_name no)

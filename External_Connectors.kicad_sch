@@ -7117,7 +7117,7 @@
 				)
 			)
 		)
-		(property "Description" "Aluminium electrolytic capacitor, 330 µF, 63 V, ±20 %, 10000 h at 105 °C, low impedance, radial 10 x 23 mm, 5 mm pitch, Rubycon 63ZLH330MEFC10X23. Supply input bulk capacitor, place at the supply jacks"
+		(property "Description" "Aluminium electrolytic capacitor, 330 µF, 63 V, ±20 %, 10000 h at 105 °C, low impedance, radial 10 x 20 mm, 5 mm pitch, Rubycon 63ZLJ330M10X20. Supply input bulk capacitor, place at the supply jacks"
 			(at 73.66 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -7139,7 +7139,7 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C338235"
+		(property "LCSC" "C437643"
 			(at 77.47 52.4509 0)
 			(hide yes)
 			(show_name no)
