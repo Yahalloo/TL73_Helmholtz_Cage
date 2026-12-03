@@ -6,6 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "Coil Current Sense (INA240A1)")
+		(date "2026-12-03")
+		(rev "V2.0")
 		(company "TL-73 Helmholtz Cage")
 		(comment 1 "One instance per coil axis (X / Y / Z); output to Nucleo 12-bit ADC")
 	)

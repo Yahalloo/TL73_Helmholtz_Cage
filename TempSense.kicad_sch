@@ -6,6 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "Coil Temperature Sense (NTC)")
+		(date "2026-12-03")
+		(rev "V2.0")
 		(company "TL-73 Helmholtz Cage")
 		(comment 1 "One instance per coil axis (X / Y / Z); 10k NTC on the coil, read by the Nucleo ADC")
 	)

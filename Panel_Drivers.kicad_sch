@@ -6,6 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "Panel Drivers")
+		(date "2026-12-03")
+		(rev "V2.0")
 		(company "TL-73 Helmholtz Cage")
 		(comment 1 "5 V low-side MOSFET drivers for the fan and the buzzer")
 	)

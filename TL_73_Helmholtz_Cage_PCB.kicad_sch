@@ -6,6 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "Top Level")
+		(date "2026-12-03")
+		(rev "V2.0")
 		(company "TL-73 Helmholtz Cage")
 		(comment 1 "Nucleo-G474RE + 3x H-bridge coil drivers + current sense")
 	)
@@ -1308,7 +1310,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "power:+24V"
+		(symbol "power:+48V"
 			(power global)
 			(pin_numbers
 				(hide yes)
@@ -1333,7 +1335,7 @@
 					)
 				)
 			)
-			(property "Value" "+24V"
+			(property "Value" "+48V"
 				(at 0 3.556 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1365,7 +1367,7 @@
 					)
 				)
 			)
-			(property "Description" "Power symbol creates a global label with name \"+24V\""
+			(property "Description" "Power symbol creates a global label with name \"+48V\""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1387,7 +1389,7 @@
 					)
 				)
 			)
-			(symbol "+24V_0_1"
+			(symbol "+48V_0_1"
 				(polyline
 					(pts
 						(xy -0.762 1.27) (xy 0 2.54)
@@ -1425,7 +1427,7 @@
 					)
 				)
 			)
-			(symbol "+24V_1_1"
+			(symbol "+48V_1_1"
 				(pin power_in line
 					(at 0 0 90)
 					(length 0)

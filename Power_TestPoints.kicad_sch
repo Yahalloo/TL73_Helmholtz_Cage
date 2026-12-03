@@ -6,6 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "Power, Mounting Holes, Test Points")
+		(date "2026-12-03")
+		(rev "V2.0")
 		(company "TL-73 Helmholtz Cage")
 		(comment 1 "5 V buck for the Nucleo, plated mounting holes, oscilloscope test points")
 	)
@@ -1663,7 +1665,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "power:+24V"
+		(symbol "power:+48V"
 			(power global)
 			(pin_numbers
 				(hide yes)
@@ -1688,7 +1690,7 @@
 					)
 				)
 			)
-			(property "Value" "+24V"
+			(property "Value" "+48V"
 				(at 0 3.556 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1720,7 +1722,7 @@
 					)
 				)
 			)
-			(property "Description" "Power symbol creates a global label with name \"+24V\""
+			(property "Description" "Power symbol creates a global label with name \"+48V\""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1742,7 +1744,7 @@
 					)
 				)
 			)
-			(symbol "+24V_0_1"
+			(symbol "+48V_0_1"
 				(polyline
 					(pts
 						(xy -0.762 1.27) (xy 0 2.54)
@@ -1780,7 +1782,7 @@
 					)
 				)
 			)
-			(symbol "+24V_1_1"
+			(symbol "+48V_1_1"
 				(pin power_in line
 					(at 0 0 90)
 					(length 0)
@@ -7221,7 +7223,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+24V")
+		(lib_id "power:+48V")
 		(at 171.45 50.8 0)
 		(unit 1)
 		(body_style 1)
@@ -7639,7 +7641,7 @@
 		(uuid "005840c9-44ad-4571-8a58-52390656a595")
 	)
 	(symbol
-		(lib_id "power:+24V")
+		(lib_id "power:+48V")
 		(at 264.16 45.72 0)
 		(unit 1)
 		(body_style 1)

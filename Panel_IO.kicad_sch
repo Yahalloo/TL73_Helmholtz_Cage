@@ -6,6 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "Front Panel I/O")
+		(date "2026-12-03")
+		(rev "V2.0")
 		(company "TL-73 Helmholtz Cage")
 		(comment 1 "Status LEDs, stop switch and run enable, spare I/O header")
 	)
@@ -5209,7 +5211,7 @@
 				)
 			)
 		)
-		(property "Description" "JST XH 2-pin header for the enclosure stop switch (normally closed contact between pin 1 = GND and pin 2 = DISABLE: EAO 51-256.025, NC terminals 1 and 2, gold contacts). Closed = run. Open = DRV8873S DISABLE high = all coil outputs Hi-Z"
+		(property "Description" "JST XH 2-pin header for the enclosure stop switch (EAO 51-256.025, NC contact on terminals 1 and 2, gold contacts). Pin 1 = RUN_EN, pin 2 = +3V3 through R205. Switch closed = RUN_EN high = run. Pressed or unplugged: R204 pulls RUN_EN low, so nSLEEP of all three DRV8262 goes low and the coil outputs are off (Hi-Z). PB5 reads the state as RUN_SENSE (RUN_EN through R104)."
 			(at 100.33 121.92 0)
 			(hide yes)
 			(show_name no)

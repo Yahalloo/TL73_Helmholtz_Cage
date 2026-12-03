@@ -6,6 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "Magnetometer")
+		(date "2026-12-03")
+		(rev "V2.0")
 		(company "TL-73 Helmholtz Cage")
 		(comment 1 "RM3100 breakout connectors (I2C J1301, SPI J1302), pull-ups, supply select")
 	)

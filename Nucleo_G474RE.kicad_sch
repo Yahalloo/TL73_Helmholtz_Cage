@@ -6,6 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "Nucleo-G474RE Morpho Connectors")
+		(date "2026-12-03")
+		(rev "V2.0")
 		(company "TL-73 Helmholtz Cage")
 		(comment 1 "CN7 (J1) / CN10 (J2) - all signal pins brought out as hierarchical labels")
 	)
