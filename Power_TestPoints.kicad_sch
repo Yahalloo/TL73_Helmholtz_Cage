@@ -2221,7 +2221,7 @@
 		)
 		(uuid "073fc169-386f-4d1f-be3b-03bd9fdbea7e")
 	)
-	(text "All test points are Keystone 5015 SMD loops (C2906768, top side). TP13 to TP15 are ground."
+	(text "All test points are Keystone 5015 SMD loops (C2906768, top side). TP13 to TP16 are ground."
 		(exclude_from_sim no)
 		(at 53.34 48.26 0)
 		(effects
@@ -2295,7 +2295,7 @@
 	)
 	(text "Current sense scale: INA240A1 (gain 20) on the 10 mOhm shunt."
 		(exclude_from_sim no)
-		(at 50.038 161.798 0)
+		(at 50.038 165.608 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2634,7 +2634,7 @@
 		)
 		(column_widths 8.89 13.97 27.94 20.32 35.56)
 		(row_heights 2.794 2.794 2.794 2.794 2.794 2.794 2.794 2.794 2.794 2.794
-			2.794 2.794 2.794 2.794 2.794 2.794
+			2.794 2.794 2.794 2.794 2.794 2.794 2.794
 		)
 		(uuid "7cab2e5d-b0d7-4d5a-b2c1-016b9dff24c5")
 		(cells
@@ -3821,7 +3821,7 @@
 				)
 				(uuid "7d2e4cfd-b455-49e3-a37c-194282aed8a5")
 			)
-			(table_cell "Probe ground, top left corner"
+			(table_cell "Probe ground, X driver block"
 				(exclude_from_sim no)
 				(at 116.84 150.368 0)
 				(size 35.56 2.794)
@@ -4007,6 +4007,91 @@
 					(justify left top)
 				)
 				(uuid "4c32bf49-6726-4ce1-9cdf-e9e67dab228e")
+			)
+			(table_cell "TP16"
+				(exclude_from_sim no)
+				(at 45.72 158.75 0)
+				(size 8.89 2.794)
+				(margins 0.635 0.508 0.635 0.508)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "b68781fa-c5e2-4c8e-bfad-ed47a9202ede")
+			)
+			(table_cell "GND"
+				(exclude_from_sim no)
+				(at 54.61 158.75 0)
+				(size 13.97 2.794)
+				(margins 0.635 0.508 0.635 0.508)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "daf21084-58da-4f1a-a986-eb44ee59ce9f")
+			)
+			(table_cell "GND"
+				(exclude_from_sim no)
+				(at 68.58 158.75 0)
+				(size 27.94 2.794)
+				(margins 0.635 0.508 0.635 0.508)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "b73422b2-52b8-453b-bb01-e43be68bcf27")
+			)
+			(table_cell "-"
+				(exclude_from_sim no)
+				(at 96.52 158.75 0)
+				(size 20.32 2.794)
+				(margins 0.635 0.508 0.635 0.508)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "29f05bab-72c3-4757-b758-38f77965f850")
+			)
+			(table_cell "Probe ground, right edge"
+				(exclude_from_sim no)
+				(at 116.84 158.75 0)
+				(size 35.56 2.794)
+				(margins 0.635 0.508 0.635 0.508)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "22699fe4-afa1-4450-b3a8-782b252df282")
 			)
 		)
 	)
@@ -4404,6 +4489,83 @@
 			(project "TL_73_Helmholtz_Cage_PCB"
 				(path "/da5a1e6a-2605-436b-a30c-1027586d5c0a/40fc9f2b-fbf6-44a0-a232-eaa46ab64621"
 					(reference "#PWR0115")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 132.08 99.06 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ddcc3aff-5b11-4f7c-a823-f82d8206f60d")
+		(property "Reference" "#PWR0116"
+			(at 132.08 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 132.08 103.124 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 132.08 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 132.08 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 132.08 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fed0b6d1-549e-478d-940d-fe06b98651d1")
+		)
+		(instances
+			(project "TL_73_Helmholtz_Cage_PCB"
+				(path "/da5a1e6a-2605-436b-a30c-1027586d5c0a/40fc9f2b-fbf6-44a0-a232-eaa46ab64621"
+					(reference "#PWR0116")
 					(unit 1)
 				)
 			)
@@ -6521,6 +6683,117 @@
 			(project "TL_73_Helmholtz_Cage_PCB"
 				(path "/da5a1e6a-2605-436b-a30c-1027586d5c0a/40fc9f2b-fbf6-44a0-a232-eaa46ab64621"
 					(reference "TP15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "EasyEDA:5015")
+		(at 128.27 99.06 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c6b0d04e-e13f-4821-93dc-fcfcd0b42e83")
+		(property "Reference" "TP16"
+			(at 124.46 91.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "5015"
+			(at 124.46 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "EasyEDA:TEST-SMD_L2.7-W1.0"
+			(at 127 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C2906768.pdf"
+			(at 127 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 127 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Keystone"
+			(at 127 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "5015"
+			(at 127 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C2906768"
+			(at 127 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "91760bd7-4919-40e5-a41e-1041e50bbba1")
+		)
+		(instances
+			(project "TL_73_Helmholtz_Cage_PCB"
+				(path "/da5a1e6a-2605-436b-a30c-1027586d5c0a/40fc9f2b-fbf6-44a0-a232-eaa46ab64621"
+					(reference "TP16")
 					(unit 1)
 				)
 			)

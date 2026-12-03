@@ -1,8 +1,8 @@
 ** Drc report for TL_73_Helmholtz_Cage_PCB.kicad_pcb **
-** Created on 2026-12-03T00:15:24 **
+** Created on 2026-12-03T01:31:33 **
 ** Report includes: Errors, Warnings, Exclusions **
 
-** Found 206 DRC violations **
+** Found 209 DRC violations **
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
     @(149.0000 mm, 62.0000 mm): Arc on Edge.Cuts
@@ -28,10 +28,6 @@
     @(125.1000 mm, 115.3000 mm): Footprint C407
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
-    @(111.4500 mm, 59.0200 mm): Segment of CN1202 on F.Silkscreen
-    @(108.8500 mm, 62.2400 mm): PCB text 'PC11' on F.Silkscreen
-[silk_overlap]: Silkscreen clearance
-    Rule: board setup constraints silk; warning
     @(182.4600 mm, 120.0300 mm): Segment of TP9 on F.Silkscreen
     @(183.9400 mm, 115.9300 mm): Segment of TP10 on F.Silkscreen
 [silk_overlap]: Silkscreen clearance
@@ -44,36 +40,556 @@
     @(183.9400 mm, 119.8700 mm): Segment of TP10 on F.Silkscreen
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
-    @(130.7500 mm, 91.1000 mm): Segment of U101 on F.Silkscreen
-    @(131.0500 mm, 95.4000 mm): PTH pad 4 [unconnected-(U101-Casepin-Pad4)] of U101
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(142.8500 mm, 91.1000 mm): Segment of U101 on F.Silkscreen
-    @(142.5500 mm, 95.4000 mm): PTH pad 5 [unconnected-(U101-Casepin-Pad5)] of U101
+    @(130.1000 mm, 120.3000 mm): Circle of C407 on F.Silkscreen
+    @(130.4400 mm, 120.6250 mm): Pad 1 [+3V3] of C701 on F.Cu
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
     @(97.5000 mm, 120.3000 mm): Circle of C307 on F.Silkscreen
     @(97.8400 mm, 120.6250 mm): Pad 1 [+3V3] of C601 on F.Cu
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
-    @(130.1000 mm, 120.3000 mm): Circle of C407 on F.Silkscreen
-    @(130.4400 mm, 120.6250 mm): Pad 1 [+3V3] of C701 on F.Cu
+    @(142.8500 mm, 91.1000 mm): Segment of U101 on F.Silkscreen
+    @(142.5500 mm, 95.4000 mm): PTH pad 5 [unconnected-(U101-Casepin-Pad5)] of U101
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
     @(162.7000 mm, 120.3000 mm): Circle of C507 on F.Silkscreen
     @(163.0400 mm, 120.6250 mm): Pad 1 [+3V3] of C801 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(130.7500 mm, 91.1000 mm): Segment of U101 on F.Silkscreen
+    @(131.0500 mm, 95.4000 mm): PTH pad 4 [unconnected-(U101-Casepin-Pad4)] of U101
 [silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1250 mm)
     Rule: Pad to Silkscreen; warning
-    @(94.6100 mm, 109.3700 mm): Segment of TP1 on F.Silkscreen
-    @(95.7500 mm, 107.4000 mm): Pad 1 [/ISENSE_CoilX] of TP1 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1250 mm)
-    Rule: Pad to Silkscreen; warning
-    @(96.8900 mm, 105.4300 mm): Segment of TP1 on F.Silkscreen
-    @(95.7500 mm, 107.4000 mm): Pad 1 [/ISENSE_CoilX] of TP1 on F.Cu
+    @(114.9300 mm, 125.8600 mm): Segment of TP2 on F.Silkscreen
+    @(116.9000 mm, 127.0000 mm): Pad 1 [/ISENSE_CoilY] of TP2 on F.Cu
 [silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1300 mm)
     Rule: Pad to Silkscreen; warning
-    @(96.8900 mm, 109.3700 mm): Segment of TP1 on F.Silkscreen
-    @(95.7500 mm, 107.4000 mm): Pad 1 [/ISENSE_CoilX] of TP1 on F.Cu
+    @(114.9300 mm, 128.1400 mm): Segment of TP2 on F.Silkscreen
+    @(116.9000 mm, 127.0000 mm): Pad 1 [/ISENSE_CoilY] of TP2 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1300 mm)
+    Rule: Pad to Silkscreen; warning
+    @(118.8700 mm, 125.8600 mm): Segment of TP2 on F.Silkscreen
+    @(116.9000 mm, 127.0000 mm): Pad 1 [/ISENSE_CoilY] of TP2 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1250 mm)
+    Rule: Pad to Silkscreen; warning
+    @(118.8700 mm, 128.1400 mm): Segment of TP2 on F.Silkscreen
+    @(116.9000 mm, 127.0000 mm): Pad 1 [/ISENSE_CoilY] of TP2 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1300 mm)
+    Rule: Pad to Silkscreen; warning
+    @(118.8700 mm, 128.6600 mm): Segment of TP13 on F.Silkscreen
+    @(116.9000 mm, 129.8000 mm): Pad 1 [GND] of TP13 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1250 mm)
+    Rule: Pad to Silkscreen; warning
+    @(117.8900 mm, 104.2300 mm): Segment of TP11 on F.Silkscreen
+    @(116.7500 mm, 106.2000 mm): Pad 1 [/SPI_SDO] of TP11 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1250 mm)
+    Rule: Pad to Silkscreen; warning
+    @(115.6100 mm, 108.1700 mm): Segment of TP11 on F.Silkscreen
+    @(116.7500 mm, 106.2000 mm): Pad 1 [/SPI_SDO] of TP11 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1300 mm)
+    Rule: Pad to Silkscreen; warning
+    @(117.8900 mm, 108.1700 mm): Segment of TP11 on F.Silkscreen
+    @(116.7500 mm, 106.2000 mm): Pad 1 [/SPI_SDO] of TP11 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1250 mm)
+    Rule: Pad to Silkscreen; warning
+    @(114.9300 mm, 115.7600 mm): Segment of TP6 on F.Silkscreen
+    @(116.9000 mm, 116.9000 mm): Pad 1 [/PWM_B_CoilX] of TP6 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1300 mm)
+    Rule: Pad to Silkscreen; warning
+    @(114.9300 mm, 118.0400 mm): Segment of TP6 on F.Silkscreen
+    @(116.9000 mm, 116.9000 mm): Pad 1 [/PWM_B_CoilX] of TP6 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1300 mm)
+    Rule: Pad to Silkscreen; warning
+    @(118.8700 mm, 115.7600 mm): Segment of TP6 on F.Silkscreen
+    @(116.9000 mm, 116.9000 mm): Pad 1 [/PWM_B_CoilX] of TP6 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1250 mm)
+    Rule: Pad to Silkscreen; warning
+    @(118.8700 mm, 118.0400 mm): Segment of TP6 on F.Silkscreen
+    @(116.9000 mm, 116.9000 mm): Pad 1 [/PWM_B_CoilX] of TP6 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1250 mm)
+    Rule: Pad to Silkscreen; warning
+    @(114.9300 mm, 120.0600 mm): Segment of TP5 on F.Silkscreen
+    @(116.9000 mm, 121.2000 mm): Pad 1 [/PWM_A_CoilX] of TP5 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1300 mm)
+    Rule: Pad to Silkscreen; warning
+    @(114.9300 mm, 122.3400 mm): Segment of TP5 on F.Silkscreen
+    @(116.9000 mm, 121.2000 mm): Pad 1 [/PWM_A_CoilX] of TP5 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1300 mm)
+    Rule: Pad to Silkscreen; warning
+    @(118.8700 mm, 120.0600 mm): Segment of TP5 on F.Silkscreen
+    @(116.9000 mm, 121.2000 mm): Pad 1 [/PWM_A_CoilX] of TP5 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1250 mm)
+    Rule: Pad to Silkscreen; warning
+    @(118.8700 mm, 122.3400 mm): Segment of TP5 on F.Silkscreen
+    @(116.9000 mm, 121.2000 mm): Pad 1 [/PWM_A_CoilX] of TP5 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(138.0000 mm, 109.3000 mm): Segment of U402 on F.Silkscreen
+    @(138.4000 mm, 109.7500 mm): Pad 5 [+3V3] of U402 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(138.0000 mm, 111.2000 mm): Segment of U402 on F.Silkscreen
+    @(138.4000 mm, 111.6500 mm): Pad 4 [/HBridge_CoilY/~{SLEEP}] of U402 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(138.0000 mm, 111.2000 mm): Segment of U402 on F.Silkscreen
+    @(138.4000 mm, 109.7500 mm): Pad 5 [+3V3] of U402 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(136.2000 mm, 111.2000 mm): Segment of U402 on F.Silkscreen
+    @(135.8000 mm, 110.7000 mm): Pad 2 [/DRV_EN_CoilY] of U402 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(136.2000 mm, 111.2000 mm): Segment of U402 on F.Silkscreen
+    @(135.8000 mm, 111.6500 mm): Pad 3 [GND] of U402 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(136.2000 mm, 112.2500 mm): Segment of U402 on F.Silkscreen
+    @(135.8000 mm, 111.6500 mm): Pad 3 [GND] of U402 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1250 mm)
+    Rule: Pad to Silkscreen; warning
+    @(138.0000 mm, 112.2500 mm): Segment of U402 on F.Silkscreen
+    @(136.7975 mm, 112.9000 mm): Pad 1 [/HBridge_CoilY/~{SLEEP}] of R402 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(138.0000 mm, 112.2500 mm): Segment of U402 on F.Silkscreen
+    @(138.4000 mm, 111.6500 mm): Pad 4 [/HBridge_CoilY/~{SLEEP}] of U402 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(136.2000 mm, 109.3000 mm): Segment of U402 on F.Silkscreen
+    @(135.8000 mm, 109.7500 mm): Pad 1 [/RUN_EN] of U402 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(136.2000 mm, 110.2500 mm): Segment of U402 on F.Silkscreen
+    @(135.8000 mm, 109.7500 mm): Pad 1 [/RUN_EN] of U402 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(136.2000 mm, 110.2500 mm): Segment of U402 on F.Silkscreen
+    @(135.8000 mm, 110.7000 mm): Pad 2 [/DRV_EN_CoilY] of U402 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1400 mm)
+    Rule: Pad to Silkscreen; warning
+    @(135.7000 mm, 109.2500 mm): Circle of U402 on F.Silkscreen
+    @(135.8000 mm, 109.7500 mm): Pad 1 [/RUN_EN] of U402 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1101 mm)
+    Rule: Pad to Silkscreen; warning
+    @(129.5900 mm, 128.9500 mm): Segment of R701 on F.Silkscreen
+    @(128.2100 mm, 129.9700 mm): Pad 1 [/CurrentSense_CoilY/Icoil2] of R701 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1050 mm)
+    Rule: Pad to Silkscreen; warning
+    @(129.5900 mm, 128.9500 mm): Segment of R701 on F.Silkscreen
+    @(133.8900 mm, 129.4000 mm): Pad 3 [/CurrentSense_CoilY/SENSE_P] of R701 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.0950 mm)
+    Rule: Pad to Silkscreen; warning
+    @(125.1000 mm, 119.8700 mm): Segment of C407 on F.Silkscreen
+    @(125.1000 mm, 117.8400 mm): PTH pad 1 [+48V] of C407
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.0150 mm)
+    Rule: Pad to Silkscreen; warning
+    @(128.0000 mm, 129.0000 mm): Circle of R701 on F.Silkscreen
+    @(128.2100 mm, 129.9700 mm): Pad 1 [/CurrentSense_CoilY/Icoil2] of R701 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1100 mm)
+    Rule: Pad to Silkscreen; warning
+    @(127.1500 mm, 126.4000 mm): Segment of U701 on F.Silkscreen
+    @(127.7500 mm, 127.6100 mm): Pad 1 [/CurrentSense_CoilY/SENSE_N] of U701 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1100 mm)
+    Rule: Pad to Silkscreen; warning
+    @(127.1500 mm, 126.4000 mm): Segment of U701 on F.Silkscreen
+    @(129.0200 mm, 127.6100 mm): Pad 2 [GND] of U701 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1100 mm)
+    Rule: Pad to Silkscreen; warning
+    @(127.1500 mm, 126.4000 mm): Segment of U701 on F.Silkscreen
+    @(130.2800 mm, 127.6100 mm): Pad 3 [GND] of U701 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1100 mm)
+    Rule: Pad to Silkscreen; warning
+    @(127.1500 mm, 126.4000 mm): Segment of U701 on F.Silkscreen
+    @(131.5500 mm, 127.6100 mm): Pad 4 [GND] of U701 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1460 mm)
+    Rule: Pad to Silkscreen; warning
+    @(132.9000 mm, 122.4500 mm): Circle of U401 on F.Silkscreen
+    @(133.2300 mm, 122.1500 mm): Pad 1 [Net-(U401-VCP)] of U401 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1100 mm)
+    Rule: Pad to Silkscreen; warning
+    @(127.1500 mm, 123.4000 mm): Segment of U701 on F.Silkscreen
+    @(129.0200 mm, 122.1900 mm): Pad 7 [+3V3] of U701 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1100 mm)
+    Rule: Pad to Silkscreen; warning
+    @(127.1500 mm, 123.4000 mm): Segment of U701 on F.Silkscreen
+    @(127.7500 mm, 122.1900 mm): Pad 8 [/CurrentSense_CoilY/SENSE_P] of U701 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1100 mm)
+    Rule: Pad to Silkscreen; warning
+    @(127.1500 mm, 123.4000 mm): Segment of U701 on F.Silkscreen
+    @(131.5500 mm, 122.1900 mm): Pad 5 [/ISENSE_CoilY] of U701 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1100 mm)
+    Rule: Pad to Silkscreen; warning
+    @(127.1500 mm, 123.4000 mm): Segment of U701 on F.Silkscreen
+    @(130.2800 mm, 122.1900 mm): Pad 6 [+3V3] of U701 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1050 mm)
+    Rule: Pad to Silkscreen; warning
+    @(96.9900 mm, 132.2500 mm): Segment of R601 on F.Silkscreen
+    @(95.9100 mm, 131.8000 mm): Pad 2 [/CurrentSense_CoilX/SENSE_N] of R601 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1101 mm)
+    Rule: Pad to Silkscreen; warning
+    @(96.9900 mm, 132.2500 mm): Segment of R601 on F.Silkscreen
+    @(101.5900 mm, 131.2300 mm): Pad 4 [/CurrentSense_CoilX/Icoil1] of R601 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1101 mm)
+    Rule: Pad to Silkscreen; warning
+    @(129.5900 mm, 132.2500 mm): Segment of R701 on F.Silkscreen
+    @(134.1900 mm, 131.2300 mm): Pad 4 [/CurrentSense_CoilY/Icoil1] of R701 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1050 mm)
+    Rule: Pad to Silkscreen; warning
+    @(129.5900 mm, 132.2500 mm): Segment of R701 on F.Silkscreen
+    @(128.5100 mm, 131.8000 mm): Pad 2 [/CurrentSense_CoilY/SENSE_N] of R701 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1250 mm)
+    Rule: Pad to Silkscreen; warning
+    @(114.9300 mm, 128.6600 mm): Segment of TP13 on F.Silkscreen
+    @(116.9000 mm, 129.8000 mm): Pad 1 [GND] of TP13 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1300 mm)
+    Rule: Pad to Silkscreen; warning
+    @(114.9300 mm, 130.9400 mm): Segment of TP13 on F.Silkscreen
+    @(116.9000 mm, 129.8000 mm): Pad 1 [GND] of TP13 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1250 mm)
+    Rule: Pad to Silkscreen; warning
+    @(118.8700 mm, 130.9400 mm): Segment of TP13 on F.Silkscreen
+    @(116.9000 mm, 129.8000 mm): Pad 1 [GND] of TP13 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.0950 mm)
+    Rule: Pad to Silkscreen; warning
+    @(92.5000 mm, 119.8700 mm): Segment of C307 on F.Silkscreen
+    @(92.5000 mm, 117.8400 mm): PTH pad 1 [+48V] of C307
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1100 mm)
+    Rule: Pad to Silkscreen; warning
+    @(94.5500 mm, 123.4000 mm): Segment of U601 on F.Silkscreen
+    @(95.1500 mm, 122.1900 mm): Pad 8 [/CurrentSense_CoilX/SENSE_P] of U601 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1100 mm)
+    Rule: Pad to Silkscreen; warning
+    @(94.5500 mm, 123.4000 mm): Segment of U601 on F.Silkscreen
+    @(98.9500 mm, 122.1900 mm): Pad 5 [/ISENSE_CoilX] of U601 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1100 mm)
+    Rule: Pad to Silkscreen; warning
+    @(94.5500 mm, 123.4000 mm): Segment of U601 on F.Silkscreen
+    @(97.6800 mm, 122.1900 mm): Pad 6 [+3V3] of U601 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1100 mm)
+    Rule: Pad to Silkscreen; warning
+    @(94.5500 mm, 123.4000 mm): Segment of U601 on F.Silkscreen
+    @(96.4200 mm, 122.1900 mm): Pad 7 [+3V3] of U601 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1100 mm)
+    Rule: Pad to Silkscreen; warning
+    @(94.5500 mm, 126.4000 mm): Segment of U601 on F.Silkscreen
+    @(95.1500 mm, 127.6100 mm): Pad 1 [/CurrentSense_CoilX/SENSE_N] of U601 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1100 mm)
+    Rule: Pad to Silkscreen; warning
+    @(94.5500 mm, 126.4000 mm): Segment of U601 on F.Silkscreen
+    @(96.4200 mm, 127.6100 mm): Pad 2 [GND] of U601 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1100 mm)
+    Rule: Pad to Silkscreen; warning
+    @(94.5500 mm, 126.4000 mm): Segment of U601 on F.Silkscreen
+    @(97.6800 mm, 127.6100 mm): Pad 3 [GND] of U601 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1100 mm)
+    Rule: Pad to Silkscreen; warning
+    @(94.5500 mm, 126.4000 mm): Segment of U601 on F.Silkscreen
+    @(98.9500 mm, 127.6100 mm): Pad 4 [GND] of U601 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1460 mm)
+    Rule: Pad to Silkscreen; warning
+    @(100.3000 mm, 122.4500 mm): Circle of U301 on F.Silkscreen
+    @(100.6300 mm, 122.1500 mm): Pad 1 [Net-(U301-VCP)] of U301 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1101 mm)
+    Rule: Pad to Silkscreen; warning
+    @(96.9900 mm, 128.9500 mm): Segment of R601 on F.Silkscreen
+    @(95.6100 mm, 129.9700 mm): Pad 1 [/CurrentSense_CoilX/Icoil2] of R601 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1050 mm)
+    Rule: Pad to Silkscreen; warning
+    @(96.9900 mm, 128.9500 mm): Segment of R601 on F.Silkscreen
+    @(101.2900 mm, 129.4000 mm): Pad 3 [/CurrentSense_CoilX/SENSE_P] of R601 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.0150 mm)
+    Rule: Pad to Silkscreen; warning
+    @(95.4000 mm, 129.0000 mm): Circle of R601 on F.Silkscreen
+    @(95.6100 mm, 129.9700 mm): Pad 1 [/CurrentSense_CoilX/Icoil2] of R601 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.0900 mm)
+    Rule: Pad to Silkscreen; warning
+    @(134.7700 mm, 79.7508 mm): Segment of Q204 on F.Silkscreen
+    @(136.3000 mm, 80.0208 mm): Pad 3 [Net-(D203-A)] of Q204 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.0900 mm)
+    Rule: Pad to Silkscreen; warning
+    @(135.8400 mm, 78.2908 mm): Segment of Q204 on F.Silkscreen
+    @(137.2500 mm, 78.0208 mm): Pad 1 [Net-(Q204-G)] of Q204 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.0900 mm)
+    Rule: Pad to Silkscreen; warning
+    @(135.8400 mm, 78.2908 mm): Segment of Q204 on F.Silkscreen
+    @(135.3500 mm, 78.0208 mm): Pad 2 [GND] of Q204 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.0900 mm)
+    Rule: Pad to Silkscreen; warning
+    @(137.8300 mm, 79.7508 mm): Segment of Q204 on F.Silkscreen
+    @(136.3000 mm, 80.0208 mm): Pad 3 [Net-(D203-A)] of Q204 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1150 mm)
+    Rule: Pad to Silkscreen; warning
+    @(137.7500 mm, 77.8208 mm): Circle of Q204 on F.Silkscreen
+    @(137.2500 mm, 78.0208 mm): Pad 1 [Net-(Q204-G)] of Q204 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1250 mm)
+    Rule: Pad to Silkscreen; warning
+    @(146.5300 mm, 88.8600 mm): Segment of TP14 on F.Silkscreen
+    @(148.5000 mm, 90.0000 mm): Pad 1 [GND] of TP14 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1300 mm)
+    Rule: Pad to Silkscreen; warning
+    @(146.5300 mm, 91.1400 mm): Segment of TP14 on F.Silkscreen
+    @(148.5000 mm, 90.0000 mm): Pad 1 [GND] of TP14 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1250 mm)
+    Rule: Pad to Silkscreen; warning
+    @(150.4700 mm, 91.1400 mm): Segment of TP14 on F.Silkscreen
+    @(148.5000 mm, 90.0000 mm): Pad 1 [GND] of TP14 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1300 mm)
+    Rule: Pad to Silkscreen; warning
+    @(181.6600 mm, 115.9300 mm): Segment of TP10 on F.Silkscreen
+    @(182.8000 mm, 117.9000 mm): Pad 1 [/PWM_B_CoilZ] of TP10 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1250 mm)
+    Rule: Pad to Silkscreen; warning
+    @(183.9400 mm, 115.9300 mm): Segment of TP10 on F.Silkscreen
+    @(182.8000 mm, 117.9000 mm): Pad 1 [/PWM_B_CoilZ] of TP10 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1300 mm)
+    Rule: Pad to Silkscreen; warning
+    @(182.4600 mm, 120.0300 mm): Segment of TP9 on F.Silkscreen
+    @(183.6000 mm, 122.0000 mm): Pad 1 [/PWM_A_CoilZ] of TP9 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1250 mm)
+    Rule: Pad to Silkscreen; warning
+    @(182.4600 mm, 123.9700 mm): Segment of TP9 on F.Silkscreen
+    @(183.6000 mm, 122.0000 mm): Pad 1 [/PWM_A_CoilZ] of TP9 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1250 mm)
+    Rule: Pad to Silkscreen; warning
+    @(184.7400 mm, 120.0300 mm): Segment of TP9 on F.Silkscreen
+    @(183.6000 mm, 122.0000 mm): Pad 1 [/PWM_A_CoilZ] of TP9 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1300 mm)
+    Rule: Pad to Silkscreen; warning
+    @(184.7400 mm, 123.9700 mm): Segment of TP9 on F.Silkscreen
+    @(183.6000 mm, 122.0000 mm): Pad 1 [/PWM_A_CoilZ] of TP9 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1250 mm)
+    Rule: Pad to Silkscreen; warning
+    @(181.6600 mm, 119.8700 mm): Segment of TP10 on F.Silkscreen
+    @(182.8000 mm, 117.9000 mm): Pad 1 [/PWM_B_CoilZ] of TP10 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1300 mm)
+    Rule: Pad to Silkscreen; warning
+    @(183.9400 mm, 119.8700 mm): Segment of TP10 on F.Silkscreen
+    @(182.8000 mm, 117.9000 mm): Pad 1 [/PWM_B_CoilZ] of TP10 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(168.8000 mm, 109.3000 mm): Segment of U502 on F.Silkscreen
+    @(168.4000 mm, 109.7500 mm): Pad 1 [/RUN_EN] of U502 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(168.8000 mm, 110.2500 mm): Segment of U502 on F.Silkscreen
+    @(168.4000 mm, 109.7500 mm): Pad 1 [/RUN_EN] of U502 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(168.8000 mm, 110.2500 mm): Segment of U502 on F.Silkscreen
+    @(168.4000 mm, 110.7000 mm): Pad 2 [/DRV_EN_CoilZ] of U502 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(168.8000 mm, 111.2000 mm): Segment of U502 on F.Silkscreen
+    @(168.4000 mm, 110.7000 mm): Pad 2 [/DRV_EN_CoilZ] of U502 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(168.8000 mm, 111.2000 mm): Segment of U502 on F.Silkscreen
+    @(168.4000 mm, 111.6500 mm): Pad 3 [GND] of U502 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(168.8000 mm, 112.2500 mm): Segment of U502 on F.Silkscreen
+    @(168.4000 mm, 111.6500 mm): Pad 3 [GND] of U502 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1400 mm)
+    Rule: Pad to Silkscreen; warning
+    @(168.3000 mm, 109.2500 mm): Circle of U502 on F.Silkscreen
+    @(168.4000 mm, 109.7500 mm): Pad 1 [/RUN_EN] of U502 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(170.6000 mm, 111.2000 mm): Segment of U502 on F.Silkscreen
+    @(171.0000 mm, 109.7500 mm): Pad 5 [+3V3] of U502 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(170.6000 mm, 111.2000 mm): Segment of U502 on F.Silkscreen
+    @(171.0000 mm, 111.6500 mm): Pad 4 [/HBridge_CoilZ/~{SLEEP}] of U502 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1250 mm)
+    Rule: Pad to Silkscreen; warning
+    @(170.6000 mm, 112.2500 mm): Segment of U502 on F.Silkscreen
+    @(169.3975 mm, 112.9000 mm): Pad 1 [/HBridge_CoilZ/~{SLEEP}] of R502 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(170.6000 mm, 112.2500 mm): Segment of U502 on F.Silkscreen
+    @(171.0000 mm, 111.6500 mm): Pad 4 [/HBridge_CoilZ/~{SLEEP}] of U502 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1300 mm)
+    Rule: Pad to Silkscreen; warning
+    @(151.4700 mm, 120.0600 mm): Segment of TP7 on F.Silkscreen
+    @(149.5000 mm, 121.2000 mm): Pad 1 [/PWM_A_CoilY] of TP7 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1250 mm)
+    Rule: Pad to Silkscreen; warning
+    @(147.5300 mm, 120.0600 mm): Segment of TP7 on F.Silkscreen
+    @(149.5000 mm, 121.2000 mm): Pad 1 [/PWM_A_CoilY] of TP7 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1300 mm)
+    Rule: Pad to Silkscreen; warning
+    @(147.5300 mm, 122.3400 mm): Segment of TP7 on F.Silkscreen
+    @(149.5000 mm, 121.2000 mm): Pad 1 [/PWM_A_CoilY] of TP7 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1250 mm)
+    Rule: Pad to Silkscreen; warning
+    @(151.4700 mm, 122.3400 mm): Segment of TP7 on F.Silkscreen
+    @(149.5000 mm, 121.2000 mm): Pad 1 [/PWM_A_CoilY] of TP7 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.0950 mm)
+    Rule: Pad to Silkscreen; warning
+    @(157.7000 mm, 119.8700 mm): Segment of C507 on F.Silkscreen
+    @(157.7000 mm, 117.8400 mm): PTH pad 1 [+48V] of C507
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1100 mm)
+    Rule: Pad to Silkscreen; warning
+    @(159.7500 mm, 123.4000 mm): Segment of U801 on F.Silkscreen
+    @(162.8800 mm, 122.1900 mm): Pad 6 [+3V3] of U801 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1100 mm)
+    Rule: Pad to Silkscreen; warning
+    @(159.7500 mm, 123.4000 mm): Segment of U801 on F.Silkscreen
+    @(161.6200 mm, 122.1900 mm): Pad 7 [+3V3] of U801 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1100 mm)
+    Rule: Pad to Silkscreen; warning
+    @(159.7500 mm, 123.4000 mm): Segment of U801 on F.Silkscreen
+    @(160.3500 mm, 122.1900 mm): Pad 8 [/CurrentSense_CoilZ/SENSE_P] of U801 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1100 mm)
+    Rule: Pad to Silkscreen; warning
+    @(159.7500 mm, 123.4000 mm): Segment of U801 on F.Silkscreen
+    @(164.1500 mm, 122.1900 mm): Pad 5 [/ISENSE_CoilZ] of U801 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1100 mm)
+    Rule: Pad to Silkscreen; warning
+    @(159.7500 mm, 126.4000 mm): Segment of U801 on F.Silkscreen
+    @(160.3500 mm, 127.6100 mm): Pad 1 [/CurrentSense_CoilZ/SENSE_N] of U801 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1100 mm)
+    Rule: Pad to Silkscreen; warning
+    @(159.7500 mm, 126.4000 mm): Segment of U801 on F.Silkscreen
+    @(161.6200 mm, 127.6100 mm): Pad 2 [GND] of U801 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1100 mm)
+    Rule: Pad to Silkscreen; warning
+    @(159.7500 mm, 126.4000 mm): Segment of U801 on F.Silkscreen
+    @(162.8800 mm, 127.6100 mm): Pad 3 [GND] of U801 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1100 mm)
+    Rule: Pad to Silkscreen; warning
+    @(159.7500 mm, 126.4000 mm): Segment of U801 on F.Silkscreen
+    @(164.1500 mm, 127.6100 mm): Pad 4 [GND] of U801 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1101 mm)
+    Rule: Pad to Silkscreen; warning
+    @(162.1900 mm, 128.9500 mm): Segment of R801 on F.Silkscreen
+    @(160.8100 mm, 129.9700 mm): Pad 1 [/CurrentSense_CoilZ/Icoil2] of R801 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1050 mm)
+    Rule: Pad to Silkscreen; warning
+    @(162.1900 mm, 128.9500 mm): Segment of R801 on F.Silkscreen
+    @(166.4900 mm, 129.4000 mm): Pad 3 [/CurrentSense_CoilZ/SENSE_P] of R801 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1460 mm)
+    Rule: Pad to Silkscreen; warning
+    @(165.5000 mm, 122.4500 mm): Circle of U501 on F.Silkscreen
+    @(165.8300 mm, 122.1500 mm): Pad 1 [Net-(U501-VCP)] of U501 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1101 mm)
+    Rule: Pad to Silkscreen; warning
+    @(162.1900 mm, 132.2500 mm): Segment of R801 on F.Silkscreen
+    @(166.7900 mm, 131.2300 mm): Pad 4 [/CurrentSense_CoilZ/Icoil1] of R801 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1050 mm)
+    Rule: Pad to Silkscreen; warning
+    @(162.1900 mm, 132.2500 mm): Segment of R801 on F.Silkscreen
+    @(161.1100 mm, 131.8000 mm): Pad 2 [/CurrentSense_CoilZ/SENSE_N] of R801 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1300 mm)
+    Rule: Pad to Silkscreen; warning
+    @(147.5300 mm, 128.1400 mm): Segment of TP3 on F.Silkscreen
+    @(149.5000 mm, 127.0000 mm): Pad 1 [/ISENSE_CoilZ] of TP3 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1300 mm)
+    Rule: Pad to Silkscreen; warning
+    @(147.5300 mm, 118.0400 mm): Segment of TP8 on F.Silkscreen
+    @(149.5000 mm, 116.9000 mm): Pad 1 [/PWM_B_CoilY] of TP8 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1250 mm)
+    Rule: Pad to Silkscreen; warning
+    @(147.5300 mm, 128.6600 mm): Segment of TP15 on F.Silkscreen
+    @(149.5000 mm, 129.8000 mm): Pad 1 [GND] of TP15 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1300 mm)
+    Rule: Pad to Silkscreen; warning
+    @(147.5300 mm, 130.9400 mm): Segment of TP15 on F.Silkscreen
+    @(149.5000 mm, 129.8000 mm): Pad 1 [GND] of TP15 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1300 mm)
+    Rule: Pad to Silkscreen; warning
+    @(151.4700 mm, 128.6600 mm): Segment of TP15 on F.Silkscreen
+    @(149.5000 mm, 129.8000 mm): Pad 1 [GND] of TP15 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1250 mm)
+    Rule: Pad to Silkscreen; warning
+    @(151.4700 mm, 130.9400 mm): Segment of TP15 on F.Silkscreen
+    @(149.5000 mm, 129.8000 mm): Pad 1 [GND] of TP15 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1250 mm)
+    Rule: Pad to Silkscreen; warning
+    @(147.5300 mm, 115.7600 mm): Segment of TP8 on F.Silkscreen
+    @(149.5000 mm, 116.9000 mm): Pad 1 [/PWM_B_CoilY] of TP8 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1300 mm)
+    Rule: Pad to Silkscreen; warning
+    @(151.4700 mm, 115.7600 mm): Segment of TP8 on F.Silkscreen
+    @(149.5000 mm, 116.9000 mm): Pad 1 [/PWM_B_CoilY] of TP8 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1250 mm)
+    Rule: Pad to Silkscreen; warning
+    @(151.4700 mm, 118.0400 mm): Segment of TP8 on F.Silkscreen
+    @(149.5000 mm, 116.9000 mm): Pad 1 [/PWM_B_CoilY] of TP8 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1300 mm)
+    Rule: Pad to Silkscreen; warning
+    @(156.4300 mm, 109.7400 mm): Segment of TP16 on F.Silkscreen
+    @(158.4000 mm, 108.6000 mm): Pad 1 [GND] of TP16 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1300 mm)
+    Rule: Pad to Silkscreen; warning
+    @(160.3700 mm, 107.4600 mm): Segment of TP16 on F.Silkscreen
+    @(158.4000 mm, 108.6000 mm): Pad 1 [GND] of TP16 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1250 mm)
+    Rule: Pad to Silkscreen; warning
+    @(160.3700 mm, 109.7400 mm): Segment of TP16 on F.Silkscreen
+    @(158.4000 mm, 108.6000 mm): Pad 1 [GND] of TP16 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.0150 mm)
+    Rule: Pad to Silkscreen; warning
+    @(160.6000 mm, 129.0000 mm): Circle of R801 on F.Silkscreen
+    @(160.8100 mm, 129.9700 mm): Pad 1 [/CurrentSense_CoilZ/Icoil2] of R801 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1250 mm)
+    Rule: Pad to Silkscreen; warning
+    @(147.5300 mm, 125.8600 mm): Segment of TP3 on F.Silkscreen
+    @(149.5000 mm, 127.0000 mm): Pad 1 [/ISENSE_CoilZ] of TP3 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1300 mm)
+    Rule: Pad to Silkscreen; warning
+    @(151.4700 mm, 125.8600 mm): Segment of TP3 on F.Silkscreen
+    @(149.5000 mm, 127.0000 mm): Pad 1 [/ISENSE_CoilZ] of TP3 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1250 mm)
+    Rule: Pad to Silkscreen; warning
+    @(151.4700 mm, 128.1400 mm): Segment of TP3 on F.Silkscreen
+    @(149.5000 mm, 127.0000 mm): Pad 1 [/ISENSE_CoilZ] of TP3 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1250 mm)
+    Rule: Pad to Silkscreen; warning
+    @(173.8600 mm, 106.5700 mm): Segment of TP4 on F.Silkscreen
+    @(175.0000 mm, 104.6000 mm): Pad 1 [/SPI_SCLK] of TP4 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1000 mm)
+    Rule: Pad to Silkscreen; warning
+    @(170.6000 mm, 109.3000 mm): Segment of U502 on F.Silkscreen
+    @(171.0000 mm, 109.7500 mm): Pad 5 [+3V3] of U502 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1300 mm)
+    Rule: Pad to Silkscreen; warning
+    @(178.4600 mm, 102.6300 mm): Segment of TP12 on F.Silkscreen
+    @(179.6000 mm, 104.6000 mm): Pad 1 [/SPI_SDI] of TP12 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1300 mm)
+    Rule: Pad to Silkscreen; warning
+    @(180.7400 mm, 106.5700 mm): Segment of TP12 on F.Silkscreen
+    @(179.6000 mm, 104.6000 mm): Pad 1 [/SPI_SDI] of TP12 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1250 mm)
+    Rule: Pad to Silkscreen; warning
+    @(180.7400 mm, 102.6300 mm): Segment of TP12 on F.Silkscreen
+    @(179.6000 mm, 104.6000 mm): Pad 1 [/SPI_SDI] of TP12 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1300 mm)
+    Rule: Pad to Silkscreen; warning
+    @(173.8600 mm, 102.6300 mm): Segment of TP4 on F.Silkscreen
+    @(175.0000 mm, 104.6000 mm): Pad 1 [/SPI_SCLK] of TP4 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1250 mm)
+    Rule: Pad to Silkscreen; warning
+    @(176.1400 mm, 102.6300 mm): Segment of TP4 on F.Silkscreen
+    @(175.0000 mm, 104.6000 mm): Pad 1 [/SPI_SCLK] of TP4 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1300 mm)
+    Rule: Pad to Silkscreen; warning
+    @(176.1400 mm, 106.5700 mm): Segment of TP4 on F.Silkscreen
+    @(175.0000 mm, 104.6000 mm): Pad 1 [/SPI_SCLK] of TP4 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1250 mm)
+    Rule: Pad to Silkscreen; warning
+    @(178.4600 mm, 106.5700 mm): Segment of TP12 on F.Silkscreen
+    @(179.6000 mm, 104.6000 mm): Pad 1 [/SPI_SDI] of TP12 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1300 mm)
+    Rule: Pad to Silkscreen; warning
+    @(95.6300 mm, 107.0400 mm): Segment of TP1 on F.Silkscreen
+    @(97.6000 mm, 105.9000 mm): Pad 1 [/ISENSE_CoilX] of TP1 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1300 mm)
+    Rule: Pad to Silkscreen; warning
+    @(99.5700 mm, 104.7600 mm): Segment of TP1 on F.Silkscreen
+    @(97.6000 mm, 105.9000 mm): Pad 1 [/ISENSE_CoilX] of TP1 on F.Cu
 [silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1000 mm)
     Rule: Pad to Silkscreen; warning
     @(105.4000 mm, 109.3000 mm): Segment of U302 on F.Silkscreen
@@ -113,63 +629,27 @@
 [silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1000 mm)
     Rule: Pad to Silkscreen; warning
     @(103.6000 mm, 110.2500 mm): Segment of U302 on F.Silkscreen
-    @(103.2000 mm, 109.7500 mm): Pad 1 [/RUN_EN] of U302 on F.Cu
+    @(103.2000 mm, 110.7000 mm): Pad 2 [/DRV_EN_CoilX] of U302 on F.Cu
 [silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1000 mm)
     Rule: Pad to Silkscreen; warning
     @(103.6000 mm, 110.2500 mm): Segment of U302 on F.Silkscreen
-    @(103.2000 mm, 110.7000 mm): Pad 2 [/DRV_EN_CoilX] of U302 on F.Cu
+    @(103.2000 mm, 109.7500 mm): Pad 1 [/RUN_EN] of U302 on F.Cu
 [silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1400 mm)
     Rule: Pad to Silkscreen; warning
     @(103.1000 mm, 109.2500 mm): Circle of U302 on F.Silkscreen
     @(103.2000 mm, 109.7500 mm): Pad 1 [/RUN_EN] of U302 on F.Cu
 [silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1250 mm)
     Rule: Pad to Silkscreen; warning
-    @(98.6300 mm, 58.4600 mm): Segment of TP13 on F.Silkscreen
-    @(100.6000 mm, 59.6000 mm): Pad 1 [GND] of TP13 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1300 mm)
-    Rule: Pad to Silkscreen; warning
-    @(98.6300 mm, 60.7400 mm): Segment of TP13 on F.Silkscreen
-    @(100.6000 mm, 59.6000 mm): Pad 1 [GND] of TP13 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1300 mm)
-    Rule: Pad to Silkscreen; warning
-    @(102.5700 mm, 58.4600 mm): Segment of TP13 on F.Silkscreen
-    @(100.6000 mm, 59.6000 mm): Pad 1 [GND] of TP13 on F.Cu
+    @(95.6300 mm, 104.7600 mm): Segment of TP1 on F.Silkscreen
+    @(97.6000 mm, 105.9000 mm): Pad 1 [/ISENSE_CoilX] of TP1 on F.Cu
 [silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1250 mm)
     Rule: Pad to Silkscreen; warning
-    @(102.5700 mm, 60.7400 mm): Segment of TP13 on F.Silkscreen
-    @(100.6000 mm, 59.6000 mm): Pad 1 [GND] of TP13 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1000 mm)
+    @(99.5700 mm, 107.0400 mm): Segment of TP1 on F.Silkscreen
+    @(97.6000 mm, 105.9000 mm): Pad 1 [/ISENSE_CoilX] of TP1 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1300 mm)
     Rule: Pad to Silkscreen; warning
-    @(136.2000 mm, 109.3000 mm): Segment of U402 on F.Silkscreen
-    @(135.8000 mm, 109.7500 mm): Pad 1 [/RUN_EN] of U402 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1000 mm)
-    Rule: Pad to Silkscreen; warning
-    @(138.0000 mm, 109.3000 mm): Segment of U402 on F.Silkscreen
-    @(138.4000 mm, 109.7500 mm): Pad 5 [+3V3] of U402 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1400 mm)
-    Rule: Pad to Silkscreen; warning
-    @(135.7000 mm, 109.2500 mm): Circle of U402 on F.Silkscreen
-    @(135.8000 mm, 109.7500 mm): Pad 1 [/RUN_EN] of U402 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.0900 mm)
-    Rule: Pad to Silkscreen; warning
-    @(134.7700 mm, 79.7508 mm): Segment of Q204 on F.Silkscreen
-    @(136.3000 mm, 80.0208 mm): Pad 3 [Net-(D203-A)] of Q204 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.0900 mm)
-    Rule: Pad to Silkscreen; warning
-    @(135.8400 mm, 78.2908 mm): Segment of Q204 on F.Silkscreen
-    @(135.3500 mm, 78.0208 mm): Pad 2 [GND] of Q204 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.0900 mm)
-    Rule: Pad to Silkscreen; warning
-    @(135.8400 mm, 78.2908 mm): Segment of Q204 on F.Silkscreen
-    @(137.2500 mm, 78.0208 mm): Pad 1 [Net-(Q204-G)] of Q204 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.0900 mm)
-    Rule: Pad to Silkscreen; warning
-    @(137.8300 mm, 79.7508 mm): Segment of Q204 on F.Silkscreen
-    @(136.3000 mm, 80.0208 mm): Pad 3 [Net-(D203-A)] of Q204 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1150 mm)
-    Rule: Pad to Silkscreen; warning
-    @(137.7500 mm, 77.8208 mm): Circle of Q204 on F.Silkscreen
-    @(137.2500 mm, 78.0208 mm): Pad 1 [Net-(Q204-G)] of Q204 on F.Cu
+    @(115.6100 mm, 104.2300 mm): Segment of TP11 on F.Silkscreen
+    @(116.7500 mm, 106.2000 mm): Pad 1 [/SPI_SDO] of TP11 on F.Cu
 [silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1050 mm)
     Rule: Pad to Silkscreen; warning
     @(132.8400 mm, 79.3900 mm): Segment of D203 on F.Silkscreen
@@ -178,109 +658,13 @@
     Rule: Pad to Silkscreen; warning
     @(133.6800 mm, 79.3900 mm): Segment of D203 on F.Silkscreen
     @(133.2000 mm, 79.6500 mm): Pad 1 [E5V] of D203 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1250 mm)
-    Rule: Pad to Silkscreen; warning
-    @(143.9300 mm, 95.4600 mm): Segment of TP14 on F.Silkscreen
-    @(145.9000 mm, 96.6000 mm): Pad 1 [GND] of TP14 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1300 mm)
-    Rule: Pad to Silkscreen; warning
-    @(143.9300 mm, 97.7400 mm): Segment of TP14 on F.Silkscreen
-    @(145.9000 mm, 96.6000 mm): Pad 1 [GND] of TP14 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1300 mm)
-    Rule: Pad to Silkscreen; warning
-    @(147.8700 mm, 95.4600 mm): Segment of TP14 on F.Silkscreen
-    @(145.9000 mm, 96.6000 mm): Pad 1 [GND] of TP14 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1250 mm)
-    Rule: Pad to Silkscreen; warning
-    @(147.8700 mm, 97.7400 mm): Segment of TP14 on F.Silkscreen
-    @(145.9000 mm, 96.6000 mm): Pad 1 [GND] of TP14 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.0950 mm)
-    Rule: Pad to Silkscreen; warning
-    @(155.5000 mm, 76.8300 mm): Segment of C1201 on F.Silkscreen
-    @(155.5000 mm, 78.8600 mm): PTH pad 1 [+48V] of C1201
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1300 mm)
-    Rule: Pad to Silkscreen; warning
-    @(94.6100 mm, 105.4300 mm): Segment of TP1 on F.Silkscreen
-    @(95.7500 mm, 107.4000 mm): Pad 1 [/ISENSE_CoilX] of TP1 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1300 mm)
-    Rule: Pad to Silkscreen; warning
-    @(173.8600 mm, 102.6300 mm): Segment of TP4 on F.Silkscreen
-    @(175.0000 mm, 104.6000 mm): Pad 1 [/SPI_SCLK] of TP4 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1250 mm)
-    Rule: Pad to Silkscreen; warning
-    @(173.8600 mm, 106.5700 mm): Segment of TP4 on F.Silkscreen
-    @(175.0000 mm, 104.6000 mm): Pad 1 [/SPI_SCLK] of TP4 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1250 mm)
-    Rule: Pad to Silkscreen; warning
-    @(176.1400 mm, 102.6300 mm): Segment of TP4 on F.Silkscreen
-    @(175.0000 mm, 104.6000 mm): Pad 1 [/SPI_SCLK] of TP4 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1300 mm)
-    Rule: Pad to Silkscreen; warning
-    @(176.1400 mm, 106.5700 mm): Segment of TP4 on F.Silkscreen
-    @(175.0000 mm, 104.6000 mm): Pad 1 [/SPI_SCLK] of TP4 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1300 mm)
-    Rule: Pad to Silkscreen; warning
-    @(180.7400 mm, 106.5700 mm): Segment of TP12 on F.Silkscreen
-    @(179.6000 mm, 104.6000 mm): Pad 1 [/SPI_SDI] of TP12 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1300 mm)
-    Rule: Pad to Silkscreen; warning
-    @(178.4600 mm, 102.6300 mm): Segment of TP12 on F.Silkscreen
-    @(179.6000 mm, 104.6000 mm): Pad 1 [/SPI_SDI] of TP12 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1250 mm)
-    Rule: Pad to Silkscreen; warning
-    @(178.4600 mm, 106.5700 mm): Segment of TP12 on F.Silkscreen
-    @(179.6000 mm, 104.6000 mm): Pad 1 [/SPI_SDI] of TP12 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1250 mm)
-    Rule: Pad to Silkscreen; warning
-    @(180.7400 mm, 102.6300 mm): Segment of TP12 on F.Silkscreen
-    @(179.6000 mm, 104.6000 mm): Pad 1 [/SPI_SDI] of TP12 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1000 mm)
-    Rule: Pad to Silkscreen; warning
-    @(168.8000 mm, 109.3000 mm): Segment of U502 on F.Silkscreen
-    @(168.4000 mm, 109.7500 mm): Pad 1 [/RUN_EN] of U502 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1000 mm)
-    Rule: Pad to Silkscreen; warning
-    @(170.6000 mm, 109.3000 mm): Segment of U502 on F.Silkscreen
-    @(171.0000 mm, 109.7500 mm): Pad 5 [+3V3] of U502 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1400 mm)
-    Rule: Pad to Silkscreen; warning
-    @(168.3000 mm, 109.2500 mm): Circle of U502 on F.Silkscreen
-    @(168.4000 mm, 109.7500 mm): Pad 1 [/RUN_EN] of U502 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.0900 mm)
-    Rule: Pad to Silkscreen; warning
-    @(120.1200 mm, 78.7308 mm): Segment of Q205 on F.Silkscreen
-    @(121.6500 mm, 79.0008 mm): Pad 3 [Net-(D204-A)] of Q205 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1050 mm)
-    Rule: Pad to Silkscreen; warning
-    @(121.5200 mm, 86.4100 mm): Segment of D204 on F.Silkscreen
-    @(122.0000 mm, 86.1500 mm): Pad 1 [E5V] of D204 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1050 mm)
-    Rule: Pad to Silkscreen; warning
-    @(122.3600 mm, 86.4100 mm): Segment of D204 on F.Silkscreen
-    @(122.0000 mm, 86.1500 mm): Pad 1 [E5V] of D204 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.0900 mm)
-    Rule: Pad to Silkscreen; warning
-    @(121.1900 mm, 77.2708 mm): Segment of Q205 on F.Silkscreen
-    @(120.7000 mm, 77.0008 mm): Pad 2 [GND] of Q205 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.0900 mm)
-    Rule: Pad to Silkscreen; warning
-    @(121.1900 mm, 77.2708 mm): Segment of Q205 on F.Silkscreen
-    @(122.6000 mm, 77.0008 mm): Pad 1 [Net-(Q205-G)] of Q205 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.0900 mm)
-    Rule: Pad to Silkscreen; warning
-    @(123.1800 mm, 78.7308 mm): Segment of Q205 on F.Silkscreen
-    @(121.6500 mm, 79.0008 mm): Pad 3 [Net-(D204-A)] of Q205 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1150 mm)
-    Rule: Pad to Silkscreen; warning
-    @(123.1000 mm, 76.8008 mm): Circle of Q205 on F.Silkscreen
-    @(122.6000 mm, 77.0008 mm): Pad 1 [Net-(Q205-G)] of Q205 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.0950 mm)
-    Rule: Pad to Silkscreen; warning
-    @(134.6200 mm, 81.5700 mm): Segment of D1201 on F.Silkscreen
-    @(134.9100 mm, 84.6000 mm): Pad 2 [GND] of D1201 on F.Cu
 [silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.0950 mm)
     Rule: Pad to Silkscreen; warning
     @(134.6200 mm, 87.6300 mm): Segment of D1201 on F.Silkscreen
+    @(134.9100 mm, 84.6000 mm): Pad 2 [GND] of D1201 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.0950 mm)
+    Rule: Pad to Silkscreen; warning
+    @(134.6200 mm, 81.5700 mm): Segment of D1201 on F.Silkscreen
     @(134.9100 mm, 84.6000 mm): Pad 2 [GND] of D1201 on F.Cu
 [silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1224 mm)
     Rule: Pad to Silkscreen; warning
@@ -290,418 +674,46 @@
     Rule: Pad to Silkscreen; warning
     @(142.5000 mm, 87.7024 mm): Polygon of D1201 on F.Silkscreen
     @(142.2900 mm, 84.6000 mm): Pad 1 [+48V] of D1201 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1300 mm)
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1150 mm)
     Rule: Pad to Silkscreen; warning
-    @(115.6100 mm, 104.2300 mm): Segment of TP11 on F.Silkscreen
-    @(116.7500 mm, 106.2000 mm): Pad 1 [/SPI_SDO] of TP11 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1250 mm)
+    @(123.1000 mm, 76.8008 mm): Circle of Q205 on F.Silkscreen
+    @(122.6000 mm, 77.0008 mm): Pad 1 [Net-(Q205-G)] of Q205 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.0900 mm)
     Rule: Pad to Silkscreen; warning
-    @(115.6100 mm, 108.1700 mm): Segment of TP11 on F.Silkscreen
-    @(116.7500 mm, 106.2000 mm): Pad 1 [/SPI_SDO] of TP11 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1250 mm)
+    @(120.1200 mm, 78.7308 mm): Segment of Q205 on F.Silkscreen
+    @(121.6500 mm, 79.0008 mm): Pad 3 [Net-(D204-A)] of Q205 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.0900 mm)
     Rule: Pad to Silkscreen; warning
-    @(117.8900 mm, 104.2300 mm): Segment of TP11 on F.Silkscreen
-    @(116.7500 mm, 106.2000 mm): Pad 1 [/SPI_SDO] of TP11 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1300 mm)
+    @(121.1900 mm, 77.2708 mm): Segment of Q205 on F.Silkscreen
+    @(122.6000 mm, 77.0008 mm): Pad 1 [Net-(Q205-G)] of Q205 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.0900 mm)
     Rule: Pad to Silkscreen; warning
-    @(117.8900 mm, 108.1700 mm): Segment of TP11 on F.Silkscreen
-    @(116.7500 mm, 106.2000 mm): Pad 1 [/SPI_SDO] of TP11 on F.Cu
+    @(121.1900 mm, 77.2708 mm): Segment of Q205 on F.Silkscreen
+    @(120.7000 mm, 77.0008 mm): Pad 2 [GND] of Q205 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.0900 mm)
+    Rule: Pad to Silkscreen; warning
+    @(123.1800 mm, 78.7308 mm): Segment of Q205 on F.Silkscreen
+    @(121.6500 mm, 79.0008 mm): Pad 3 [Net-(D204-A)] of Q205 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1050 mm)
+    Rule: Pad to Silkscreen; warning
+    @(121.5200 mm, 86.4100 mm): Segment of D204 on F.Silkscreen
+    @(122.0000 mm, 86.1500 mm): Pad 1 [E5V] of D204 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1050 mm)
+    Rule: Pad to Silkscreen; warning
+    @(122.3600 mm, 86.4100 mm): Segment of D204 on F.Silkscreen
+    @(122.0000 mm, 86.1500 mm): Pad 1 [E5V] of D204 on F.Cu
 [silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.0950 mm)
     Rule: Pad to Silkscreen; warning
-    @(92.5000 mm, 119.8700 mm): Segment of C307 on F.Silkscreen
-    @(92.5000 mm, 117.8400 mm): PTH pad 1 [+48V] of C307
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1460 mm)
-    Rule: Pad to Silkscreen; warning
-    @(100.3000 mm, 122.4500 mm): Circle of U301 on F.Silkscreen
-    @(100.6300 mm, 122.1500 mm): Pad 1 [Net-(U301-VCP)] of U301 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1100 mm)
-    Rule: Pad to Silkscreen; warning
-    @(94.5500 mm, 123.4000 mm): Segment of U601 on F.Silkscreen
-    @(95.1500 mm, 122.1900 mm): Pad 8 [/CurrentSense_CoilX/SENSE_P] of U601 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1100 mm)
-    Rule: Pad to Silkscreen; warning
-    @(94.5500 mm, 123.4000 mm): Segment of U601 on F.Silkscreen
-    @(98.9500 mm, 122.1900 mm): Pad 5 [/ISENSE_CoilX] of U601 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1100 mm)
-    Rule: Pad to Silkscreen; warning
-    @(94.5500 mm, 123.4000 mm): Segment of U601 on F.Silkscreen
-    @(97.6800 mm, 122.1900 mm): Pad 6 [+3V3] of U601 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1100 mm)
-    Rule: Pad to Silkscreen; warning
-    @(94.5500 mm, 123.4000 mm): Segment of U601 on F.Silkscreen
-    @(96.4200 mm, 122.1900 mm): Pad 7 [+3V3] of U601 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1100 mm)
-    Rule: Pad to Silkscreen; warning
-    @(94.5500 mm, 126.4000 mm): Segment of U601 on F.Silkscreen
-    @(95.1500 mm, 127.6100 mm): Pad 1 [/CurrentSense_CoilX/SENSE_N] of U601 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1100 mm)
-    Rule: Pad to Silkscreen; warning
-    @(94.5500 mm, 126.4000 mm): Segment of U601 on F.Silkscreen
-    @(96.4200 mm, 127.6100 mm): Pad 2 [GND] of U601 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1100 mm)
-    Rule: Pad to Silkscreen; warning
-    @(94.5500 mm, 126.4000 mm): Segment of U601 on F.Silkscreen
-    @(97.6800 mm, 127.6100 mm): Pad 3 [GND] of U601 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1100 mm)
-    Rule: Pad to Silkscreen; warning
-    @(94.5500 mm, 126.4000 mm): Segment of U601 on F.Silkscreen
-    @(98.9500 mm, 127.6100 mm): Pad 4 [GND] of U601 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1050 mm)
-    Rule: Pad to Silkscreen; warning
-    @(129.5900 mm, 132.2500 mm): Segment of R701 on F.Silkscreen
-    @(128.5100 mm, 131.8000 mm): Pad 2 [/CurrentSense_CoilY/SENSE_N] of R701 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1101 mm)
-    Rule: Pad to Silkscreen; warning
-    @(129.5900 mm, 132.2500 mm): Segment of R701 on F.Silkscreen
-    @(134.1900 mm, 131.2300 mm): Pad 4 [/CurrentSense_CoilY/Icoil1] of R701 on F.Cu
+    @(155.5000 mm, 76.8300 mm): Segment of C1201 on F.Silkscreen
+    @(155.5000 mm, 78.8600 mm): PTH pad 1 [+48V] of C1201
 [silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1250 mm)
     Rule: Pad to Silkscreen; warning
-    @(114.9300 mm, 125.8600 mm): Segment of TP2 on F.Silkscreen
-    @(116.9000 mm, 127.0000 mm): Pad 1 [/ISENSE_CoilY] of TP2 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1250 mm)
-    Rule: Pad to Silkscreen; warning
-    @(118.8700 mm, 128.1400 mm): Segment of TP2 on F.Silkscreen
-    @(116.9000 mm, 127.0000 mm): Pad 1 [/ISENSE_CoilY] of TP2 on F.Cu
+    @(156.4300 mm, 107.4600 mm): Segment of TP16 on F.Silkscreen
+    @(158.4000 mm, 108.6000 mm): Pad 1 [GND] of TP16 on F.Cu
 [silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1300 mm)
     Rule: Pad to Silkscreen; warning
-    @(147.5300 mm, 130.9400 mm): Segment of TP15 on F.Silkscreen
-    @(149.5000 mm, 129.8000 mm): Pad 1 [GND] of TP15 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1300 mm)
-    Rule: Pad to Silkscreen; warning
-    @(151.4700 mm, 128.6600 mm): Segment of TP15 on F.Silkscreen
-    @(149.5000 mm, 129.8000 mm): Pad 1 [GND] of TP15 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1250 mm)
-    Rule: Pad to Silkscreen; warning
-    @(151.4700 mm, 130.9400 mm): Segment of TP15 on F.Silkscreen
-    @(149.5000 mm, 129.8000 mm): Pad 1 [GND] of TP15 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1300 mm)
-    Rule: Pad to Silkscreen; warning
-    @(181.6600 mm, 115.9300 mm): Segment of TP10 on F.Silkscreen
-    @(182.8000 mm, 117.9000 mm): Pad 1 [/PWM_B_CoilZ] of TP10 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1250 mm)
-    Rule: Pad to Silkscreen; warning
-    @(183.9400 mm, 115.9300 mm): Segment of TP10 on F.Silkscreen
-    @(182.8000 mm, 117.9000 mm): Pad 1 [/PWM_B_CoilZ] of TP10 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1250 mm)
-    Rule: Pad to Silkscreen; warning
-    @(181.6600 mm, 119.8700 mm): Segment of TP10 on F.Silkscreen
-    @(182.8000 mm, 117.9000 mm): Pad 1 [/PWM_B_CoilZ] of TP10 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1300 mm)
-    Rule: Pad to Silkscreen; warning
-    @(183.9400 mm, 119.8700 mm): Segment of TP10 on F.Silkscreen
-    @(182.8000 mm, 117.9000 mm): Pad 1 [/PWM_B_CoilZ] of TP10 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1250 mm)
-    Rule: Pad to Silkscreen; warning
-    @(118.8700 mm, 118.0400 mm): Segment of TP6 on F.Silkscreen
-    @(116.9000 mm, 116.9000 mm): Pad 1 [/PWM_B_CoilX] of TP6 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1250 mm)
-    Rule: Pad to Silkscreen; warning
-    @(114.9300 mm, 120.0600 mm): Segment of TP5 on F.Silkscreen
-    @(116.9000 mm, 121.2000 mm): Pad 1 [/PWM_A_CoilX] of TP5 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1300 mm)
-    Rule: Pad to Silkscreen; warning
-    @(114.9300 mm, 122.3400 mm): Segment of TP5 on F.Silkscreen
-    @(116.9000 mm, 121.2000 mm): Pad 1 [/PWM_A_CoilX] of TP5 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1250 mm)
-    Rule: Pad to Silkscreen; warning
-    @(118.8700 mm, 122.3400 mm): Segment of TP5 on F.Silkscreen
-    @(116.9000 mm, 121.2000 mm): Pad 1 [/PWM_A_CoilX] of TP5 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1250 mm)
-    Rule: Pad to Silkscreen; warning
-    @(114.9300 mm, 115.7600 mm): Segment of TP6 on F.Silkscreen
-    @(116.9000 mm, 116.9000 mm): Pad 1 [/PWM_B_CoilX] of TP6 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1300 mm)
-    Rule: Pad to Silkscreen; warning
-    @(114.9300 mm, 118.0400 mm): Segment of TP6 on F.Silkscreen
-    @(116.9000 mm, 116.9000 mm): Pad 1 [/PWM_B_CoilX] of TP6 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1000 mm)
-    Rule: Pad to Silkscreen; warning
-    @(136.2000 mm, 111.2000 mm): Segment of U402 on F.Silkscreen
-    @(135.8000 mm, 111.6500 mm): Pad 3 [GND] of U402 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1000 mm)
-    Rule: Pad to Silkscreen; warning
-    @(136.2000 mm, 111.2000 mm): Segment of U402 on F.Silkscreen
-    @(135.8000 mm, 110.7000 mm): Pad 2 [/DRV_EN_CoilY] of U402 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1000 mm)
-    Rule: Pad to Silkscreen; warning
-    @(136.2000 mm, 112.2500 mm): Segment of U402 on F.Silkscreen
-    @(135.8000 mm, 111.6500 mm): Pad 3 [GND] of U402 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1460 mm)
-    Rule: Pad to Silkscreen; warning
-    @(132.9000 mm, 122.4500 mm): Circle of U401 on F.Silkscreen
-    @(133.2300 mm, 122.1500 mm): Pad 1 [Net-(U401-VCP)] of U401 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1101 mm)
-    Rule: Pad to Silkscreen; warning
-    @(129.5900 mm, 128.9500 mm): Segment of R701 on F.Silkscreen
-    @(128.2100 mm, 129.9700 mm): Pad 1 [/CurrentSense_CoilY/Icoil2] of R701 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1050 mm)
-    Rule: Pad to Silkscreen; warning
-    @(129.5900 mm, 128.9500 mm): Segment of R701 on F.Silkscreen
-    @(133.8900 mm, 129.4000 mm): Pad 3 [/CurrentSense_CoilY/SENSE_P] of R701 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.0150 mm)
-    Rule: Pad to Silkscreen; warning
-    @(128.0000 mm, 129.0000 mm): Circle of R701 on F.Silkscreen
-    @(128.2100 mm, 129.9700 mm): Pad 1 [/CurrentSense_CoilY/Icoil2] of R701 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1300 mm)
-    Rule: Pad to Silkscreen; warning
-    @(118.8700 mm, 125.8600 mm): Segment of TP2 on F.Silkscreen
-    @(116.9000 mm, 127.0000 mm): Pad 1 [/ISENSE_CoilY] of TP2 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1300 mm)
-    Rule: Pad to Silkscreen; warning
-    @(118.8700 mm, 120.0600 mm): Segment of TP5 on F.Silkscreen
-    @(116.9000 mm, 121.2000 mm): Pad 1 [/PWM_A_CoilX] of TP5 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.0950 mm)
-    Rule: Pad to Silkscreen; warning
-    @(125.1000 mm, 119.8700 mm): Segment of C407 on F.Silkscreen
-    @(125.1000 mm, 117.8400 mm): PTH pad 1 [+48V] of C407
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1100 mm)
-    Rule: Pad to Silkscreen; warning
-    @(127.1500 mm, 123.4000 mm): Segment of U701 on F.Silkscreen
-    @(131.5500 mm, 122.1900 mm): Pad 5 [/ISENSE_CoilY] of U701 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1100 mm)
-    Rule: Pad to Silkscreen; warning
-    @(127.1500 mm, 123.4000 mm): Segment of U701 on F.Silkscreen
-    @(130.2800 mm, 122.1900 mm): Pad 6 [+3V3] of U701 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1100 mm)
-    Rule: Pad to Silkscreen; warning
-    @(127.1500 mm, 123.4000 mm): Segment of U701 on F.Silkscreen
-    @(129.0200 mm, 122.1900 mm): Pad 7 [+3V3] of U701 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1100 mm)
-    Rule: Pad to Silkscreen; warning
-    @(127.1500 mm, 123.4000 mm): Segment of U701 on F.Silkscreen
-    @(127.7500 mm, 122.1900 mm): Pad 8 [/CurrentSense_CoilY/SENSE_P] of U701 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1100 mm)
-    Rule: Pad to Silkscreen; warning
-    @(127.1500 mm, 126.4000 mm): Segment of U701 on F.Silkscreen
-    @(129.0200 mm, 127.6100 mm): Pad 2 [GND] of U701 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1100 mm)
-    Rule: Pad to Silkscreen; warning
-    @(127.1500 mm, 126.4000 mm): Segment of U701 on F.Silkscreen
-    @(127.7500 mm, 127.6100 mm): Pad 1 [/CurrentSense_CoilY/SENSE_N] of U701 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1100 mm)
-    Rule: Pad to Silkscreen; warning
-    @(127.1500 mm, 126.4000 mm): Segment of U701 on F.Silkscreen
-    @(130.2800 mm, 127.6100 mm): Pad 3 [GND] of U701 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1100 mm)
-    Rule: Pad to Silkscreen; warning
-    @(127.1500 mm, 126.4000 mm): Segment of U701 on F.Silkscreen
-    @(131.5500 mm, 127.6100 mm): Pad 4 [GND] of U701 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1300 mm)
-    Rule: Pad to Silkscreen; warning
-    @(118.8700 mm, 115.7600 mm): Segment of TP6 on F.Silkscreen
-    @(116.9000 mm, 116.9000 mm): Pad 1 [/PWM_B_CoilX] of TP6 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1000 mm)
-    Rule: Pad to Silkscreen; warning
-    @(136.2000 mm, 110.2500 mm): Segment of U402 on F.Silkscreen
-    @(135.8000 mm, 109.7500 mm): Pad 1 [/RUN_EN] of U402 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1000 mm)
-    Rule: Pad to Silkscreen; warning
-    @(136.2000 mm, 110.2500 mm): Segment of U402 on F.Silkscreen
-    @(135.8000 mm, 110.7000 mm): Pad 2 [/DRV_EN_CoilY] of U402 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1000 mm)
-    Rule: Pad to Silkscreen; warning
-    @(138.0000 mm, 111.2000 mm): Segment of U402 on F.Silkscreen
-    @(138.4000 mm, 109.7500 mm): Pad 5 [+3V3] of U402 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1000 mm)
-    Rule: Pad to Silkscreen; warning
-    @(138.0000 mm, 111.2000 mm): Segment of U402 on F.Silkscreen
-    @(138.4000 mm, 111.6500 mm): Pad 4 [/HBridge_CoilY/~{SLEEP}] of U402 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1250 mm)
-    Rule: Pad to Silkscreen; warning
-    @(138.0000 mm, 112.2500 mm): Segment of U402 on F.Silkscreen
-    @(136.7975 mm, 112.9000 mm): Pad 1 [/HBridge_CoilY/~{SLEEP}] of R402 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1000 mm)
-    Rule: Pad to Silkscreen; warning
-    @(138.0000 mm, 112.2500 mm): Segment of U402 on F.Silkscreen
-    @(138.4000 mm, 111.6500 mm): Pad 4 [/HBridge_CoilY/~{SLEEP}] of U402 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1300 mm)
-    Rule: Pad to Silkscreen; warning
-    @(114.9300 mm, 128.1400 mm): Segment of TP2 on F.Silkscreen
-    @(116.9000 mm, 127.0000 mm): Pad 1 [/ISENSE_CoilY] of TP2 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1050 mm)
-    Rule: Pad to Silkscreen; warning
-    @(96.9900 mm, 128.9500 mm): Segment of R601 on F.Silkscreen
-    @(101.2900 mm, 129.4000 mm): Pad 3 [/CurrentSense_CoilX/SENSE_P] of R601 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1101 mm)
-    Rule: Pad to Silkscreen; warning
-    @(96.9900 mm, 128.9500 mm): Segment of R601 on F.Silkscreen
-    @(95.6100 mm, 129.9700 mm): Pad 1 [/CurrentSense_CoilX/Icoil2] of R601 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1101 mm)
-    Rule: Pad to Silkscreen; warning
-    @(96.9900 mm, 132.2500 mm): Segment of R601 on F.Silkscreen
-    @(101.5900 mm, 131.2300 mm): Pad 4 [/CurrentSense_CoilX/Icoil1] of R601 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1050 mm)
-    Rule: Pad to Silkscreen; warning
-    @(96.9900 mm, 132.2500 mm): Segment of R601 on F.Silkscreen
-    @(95.9100 mm, 131.8000 mm): Pad 2 [/CurrentSense_CoilX/SENSE_N] of R601 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.0150 mm)
-    Rule: Pad to Silkscreen; warning
-    @(95.4000 mm, 129.0000 mm): Circle of R601 on F.Silkscreen
-    @(95.6100 mm, 129.9700 mm): Pad 1 [/CurrentSense_CoilX/Icoil2] of R601 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1250 mm)
-    Rule: Pad to Silkscreen; warning
-    @(147.5300 mm, 120.0600 mm): Segment of TP7 on F.Silkscreen
-    @(149.5000 mm, 121.2000 mm): Pad 1 [/PWM_A_CoilY] of TP7 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1300 mm)
-    Rule: Pad to Silkscreen; warning
-    @(147.5300 mm, 122.3400 mm): Segment of TP7 on F.Silkscreen
-    @(149.5000 mm, 121.2000 mm): Pad 1 [/PWM_A_CoilY] of TP7 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1300 mm)
-    Rule: Pad to Silkscreen; warning
-    @(151.4700 mm, 120.0600 mm): Segment of TP7 on F.Silkscreen
-    @(149.5000 mm, 121.2000 mm): Pad 1 [/PWM_A_CoilY] of TP7 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1250 mm)
-    Rule: Pad to Silkscreen; warning
-    @(151.4700 mm, 122.3400 mm): Segment of TP7 on F.Silkscreen
-    @(149.5000 mm, 121.2000 mm): Pad 1 [/PWM_A_CoilY] of TP7 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1250 mm)
-    Rule: Pad to Silkscreen; warning
-    @(147.5300 mm, 115.7600 mm): Segment of TP8 on F.Silkscreen
-    @(149.5000 mm, 116.9000 mm): Pad 1 [/PWM_B_CoilY] of TP8 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1300 mm)
-    Rule: Pad to Silkscreen; warning
-    @(147.5300 mm, 118.0400 mm): Segment of TP8 on F.Silkscreen
-    @(149.5000 mm, 116.9000 mm): Pad 1 [/PWM_B_CoilY] of TP8 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1300 mm)
-    Rule: Pad to Silkscreen; warning
-    @(151.4700 mm, 115.7600 mm): Segment of TP8 on F.Silkscreen
-    @(149.5000 mm, 116.9000 mm): Pad 1 [/PWM_B_CoilY] of TP8 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1250 mm)
-    Rule: Pad to Silkscreen; warning
-    @(151.4700 mm, 118.0400 mm): Segment of TP8 on F.Silkscreen
-    @(149.5000 mm, 116.9000 mm): Pad 1 [/PWM_B_CoilY] of TP8 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1000 mm)
-    Rule: Pad to Silkscreen; warning
-    @(168.8000 mm, 111.2000 mm): Segment of U502 on F.Silkscreen
-    @(168.4000 mm, 110.7000 mm): Pad 2 [/DRV_EN_CoilZ] of U502 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1000 mm)
-    Rule: Pad to Silkscreen; warning
-    @(168.8000 mm, 111.2000 mm): Segment of U502 on F.Silkscreen
-    @(168.4000 mm, 111.6500 mm): Pad 3 [GND] of U502 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1000 mm)
-    Rule: Pad to Silkscreen; warning
-    @(168.8000 mm, 112.2500 mm): Segment of U502 on F.Silkscreen
-    @(168.4000 mm, 111.6500 mm): Pad 3 [GND] of U502 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1000 mm)
-    Rule: Pad to Silkscreen; warning
-    @(168.8000 mm, 110.2500 mm): Segment of U502 on F.Silkscreen
-    @(168.4000 mm, 109.7500 mm): Pad 1 [/RUN_EN] of U502 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1000 mm)
-    Rule: Pad to Silkscreen; warning
-    @(168.8000 mm, 110.2500 mm): Segment of U502 on F.Silkscreen
-    @(168.4000 mm, 110.7000 mm): Pad 2 [/DRV_EN_CoilZ] of U502 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1000 mm)
-    Rule: Pad to Silkscreen; warning
-    @(170.6000 mm, 111.2000 mm): Segment of U502 on F.Silkscreen
-    @(171.0000 mm, 109.7500 mm): Pad 5 [+3V3] of U502 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1000 mm)
-    Rule: Pad to Silkscreen; warning
-    @(170.6000 mm, 111.2000 mm): Segment of U502 on F.Silkscreen
-    @(171.0000 mm, 111.6500 mm): Pad 4 [/HBridge_CoilZ/~{SLEEP}] of U502 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1250 mm)
-    Rule: Pad to Silkscreen; warning
-    @(170.6000 mm, 112.2500 mm): Segment of U502 on F.Silkscreen
-    @(169.3975 mm, 112.9000 mm): Pad 1 [/HBridge_CoilZ/~{SLEEP}] of R502 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1000 mm)
-    Rule: Pad to Silkscreen; warning
-    @(170.6000 mm, 112.2500 mm): Segment of U502 on F.Silkscreen
-    @(171.0000 mm, 111.6500 mm): Pad 4 [/HBridge_CoilZ/~{SLEEP}] of U502 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1300 mm)
-    Rule: Pad to Silkscreen; warning
-    @(182.4600 mm, 120.0300 mm): Segment of TP9 on F.Silkscreen
-    @(183.6000 mm, 122.0000 mm): Pad 1 [/PWM_A_CoilZ] of TP9 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1250 mm)
-    Rule: Pad to Silkscreen; warning
-    @(182.4600 mm, 123.9700 mm): Segment of TP9 on F.Silkscreen
-    @(183.6000 mm, 122.0000 mm): Pad 1 [/PWM_A_CoilZ] of TP9 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1250 mm)
-    Rule: Pad to Silkscreen; warning
-    @(184.7400 mm, 120.0300 mm): Segment of TP9 on F.Silkscreen
-    @(183.6000 mm, 122.0000 mm): Pad 1 [/PWM_A_CoilZ] of TP9 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1300 mm)
-    Rule: Pad to Silkscreen; warning
-    @(184.7400 mm, 123.9700 mm): Segment of TP9 on F.Silkscreen
-    @(183.6000 mm, 122.0000 mm): Pad 1 [/PWM_A_CoilZ] of TP9 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1250 mm)
-    Rule: Pad to Silkscreen; warning
-    @(147.5300 mm, 128.6600 mm): Segment of TP15 on F.Silkscreen
-    @(149.5000 mm, 129.8000 mm): Pad 1 [GND] of TP15 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.0950 mm)
-    Rule: Pad to Silkscreen; warning
-    @(157.7000 mm, 119.8700 mm): Segment of C507 on F.Silkscreen
-    @(157.7000 mm, 117.8400 mm): PTH pad 1 [+48V] of C507
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1250 mm)
-    Rule: Pad to Silkscreen; warning
-    @(147.5300 mm, 125.8600 mm): Segment of TP3 on F.Silkscreen
-    @(149.5000 mm, 127.0000 mm): Pad 1 [/ISENSE_CoilZ] of TP3 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1300 mm)
-    Rule: Pad to Silkscreen; warning
-    @(147.5300 mm, 128.1400 mm): Segment of TP3 on F.Silkscreen
-    @(149.5000 mm, 127.0000 mm): Pad 1 [/ISENSE_CoilZ] of TP3 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1300 mm)
-    Rule: Pad to Silkscreen; warning
-    @(151.4700 mm, 125.8600 mm): Segment of TP3 on F.Silkscreen
-    @(149.5000 mm, 127.0000 mm): Pad 1 [/ISENSE_CoilZ] of TP3 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1250 mm)
-    Rule: Pad to Silkscreen; warning
-    @(151.4700 mm, 128.1400 mm): Segment of TP3 on F.Silkscreen
-    @(149.5000 mm, 127.0000 mm): Pad 1 [/ISENSE_CoilZ] of TP3 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1460 mm)
-    Rule: Pad to Silkscreen; warning
-    @(165.5000 mm, 122.4500 mm): Circle of U501 on F.Silkscreen
-    @(165.8300 mm, 122.1500 mm): Pad 1 [Net-(U501-VCP)] of U501 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1100 mm)
-    Rule: Pad to Silkscreen; warning
-    @(159.7500 mm, 123.4000 mm): Segment of U801 on F.Silkscreen
-    @(161.6200 mm, 122.1900 mm): Pad 7 [+3V3] of U801 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1100 mm)
-    Rule: Pad to Silkscreen; warning
-    @(159.7500 mm, 123.4000 mm): Segment of U801 on F.Silkscreen
-    @(160.3500 mm, 122.1900 mm): Pad 8 [/CurrentSense_CoilZ/SENSE_P] of U801 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1100 mm)
-    Rule: Pad to Silkscreen; warning
-    @(159.7500 mm, 123.4000 mm): Segment of U801 on F.Silkscreen
-    @(164.1500 mm, 122.1900 mm): Pad 5 [/ISENSE_CoilZ] of U801 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1100 mm)
-    Rule: Pad to Silkscreen; warning
-    @(159.7500 mm, 123.4000 mm): Segment of U801 on F.Silkscreen
-    @(162.8800 mm, 122.1900 mm): Pad 6 [+3V3] of U801 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1100 mm)
-    Rule: Pad to Silkscreen; warning
-    @(159.7500 mm, 126.4000 mm): Segment of U801 on F.Silkscreen
-    @(160.3500 mm, 127.6100 mm): Pad 1 [/CurrentSense_CoilZ/SENSE_N] of U801 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1100 mm)
-    Rule: Pad to Silkscreen; warning
-    @(159.7500 mm, 126.4000 mm): Segment of U801 on F.Silkscreen
-    @(161.6200 mm, 127.6100 mm): Pad 2 [GND] of U801 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1100 mm)
-    Rule: Pad to Silkscreen; warning
-    @(159.7500 mm, 126.4000 mm): Segment of U801 on F.Silkscreen
-    @(162.8800 mm, 127.6100 mm): Pad 3 [GND] of U801 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1100 mm)
-    Rule: Pad to Silkscreen; warning
-    @(159.7500 mm, 126.4000 mm): Segment of U801 on F.Silkscreen
-    @(164.1500 mm, 127.6100 mm): Pad 4 [GND] of U801 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1101 mm)
-    Rule: Pad to Silkscreen; warning
-    @(162.1900 mm, 128.9500 mm): Segment of R801 on F.Silkscreen
-    @(160.8100 mm, 129.9700 mm): Pad 1 [/CurrentSense_CoilZ/Icoil2] of R801 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1050 mm)
-    Rule: Pad to Silkscreen; warning
-    @(162.1900 mm, 128.9500 mm): Segment of R801 on F.Silkscreen
-    @(166.4900 mm, 129.4000 mm): Pad 3 [/CurrentSense_CoilZ/SENSE_P] of R801 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1050 mm)
-    Rule: Pad to Silkscreen; warning
-    @(162.1900 mm, 132.2500 mm): Segment of R801 on F.Silkscreen
-    @(161.1100 mm, 131.8000 mm): Pad 2 [/CurrentSense_CoilZ/SENSE_N] of R801 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1101 mm)
-    Rule: Pad to Silkscreen; warning
-    @(162.1900 mm, 132.2500 mm): Segment of R801 on F.Silkscreen
-    @(166.7900 mm, 131.2300 mm): Pad 4 [/CurrentSense_CoilZ/Icoil1] of R801 on F.Cu
-[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.0150 mm)
-    Rule: Pad to Silkscreen; warning
-    @(160.6000 mm, 129.0000 mm): Circle of R801 on F.Silkscreen
-    @(160.8100 mm, 129.9700 mm): Pad 1 [/CurrentSense_CoilZ/Icoil2] of R801 on F.Cu
+    @(150.4700 mm, 88.8600 mm): Segment of TP14 on F.Silkscreen
+    @(148.5000 mm, 90.0000 mm): Pad 1 [GND] of TP14 on F.Cu
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
     @(100.3000 mm, 147.8976 mm): Polygon of D1202 on B.Silkscreen
