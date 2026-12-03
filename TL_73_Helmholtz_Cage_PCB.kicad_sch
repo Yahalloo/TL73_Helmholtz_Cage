@@ -1062,7 +1062,7 @@
 						(type background)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 5.08 0 180)
 					(length 5.08)
 					(name "1"
@@ -1724,8 +1724,12 @@
 		)
 		(symbol "power:GND"
 			(power global)
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
 				(offset 0)
+				(hide yes)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -1786,7 +1790,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "power-flag"
+			(property "ki_keywords" "global power"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1815,8 +1819,7 @@
 				(pin power_in line
 					(at 0 0 270)
 					(length 0)
-					(hide yes)
-					(name "GND"
+					(name ""
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4223,6 +4226,16 @@
 				(justify left)
 			)
 		)
+		(pin "~{RST}" output
+			(at 35.56 64.77 180)
+			(uuid "96a9ed23-5cb3-45cf-9cd6-902e4a927e74")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 		(pin "PA1" input
 			(at 35.56 46.99 180)
 			(uuid "0cb9c5bc-522d-43f3-ab1a-140757702db3")
@@ -6131,5 +6144,77 @@
 			(justify left bottom)
 		)
 		(uuid "c205c203-3d8c-41b3-b4ae-a7cf42685350")
+	)
+	(no_connect
+		(at 35.56 39.37)
+		(uuid "83aee3fa-bd2c-4ef7-9400-97224f040551")
+	)
+	(no_connect
+		(at 35.56 41.91)
+		(uuid "4b441b78-0677-464f-8acc-8ba7bd3e5cc9")
+	)
+	(no_connect
+		(at 35.56 44.45)
+		(uuid "81fd9e25-8af6-450d-a49d-0e16be61d8b3")
+	)
+	(no_connect
+		(at 35.56 52.07)
+		(uuid "40151c4a-9974-4ba3-ac30-f4fd538608ad")
+	)
+	(no_connect
+		(at 35.56 54.61)
+		(uuid "22f78071-1d8d-4c44-be90-35683ff45531")
+	)
+	(no_connect
+		(at 35.56 59.69)
+		(uuid "2806f15d-d0a6-49b6-b42c-b60dd5357b5b")
+	)
+	(no_connect
+		(at 35.56 62.23)
+		(uuid "b2e11d73-6304-4adb-a5bf-e03c8a8438d0")
+	)
+	(no_connect
+		(at 35.56 90.17)
+		(uuid "a03cb463-8cbc-4057-91b2-c45b6f2fe2ad")
+	)
+	(no_connect
+		(at 35.56 92.71)
+		(uuid "28883cae-56cb-4c07-a3e7-3282fd67eafc")
+	)
+	(no_connect
+		(at 35.56 102.87)
+		(uuid "79883e83-ab3b-464d-9113-5becceba25ad")
+	)
+	(no_connect
+		(at 35.56 105.41)
+		(uuid "84ea357f-7715-447d-b9ae-eeadd6e81bed")
+	)
+	(no_connect
+		(at 35.56 107.95)
+		(uuid "5ebdfdb1-8f8f-469e-8506-71edf5437993")
+	)
+	(no_connect
+		(at 35.56 128.27)
+		(uuid "1fd76b29-2011-4c16-8deb-60a814322cbb")
+	)
+	(no_connect
+		(at 35.56 130.81)
+		(uuid "5951c343-ff35-4306-b9f0-aec0c673d03a")
+	)
+	(no_connect
+		(at 35.56 133.35)
+		(uuid "f7eaf71b-2753-4e50-ba7c-f7dd3485b2df")
+	)
+	(no_connect
+		(at 35.56 135.89)
+		(uuid "dd771965-e8cd-48ee-b2ce-8580502d6cdc")
+	)
+	(no_connect
+		(at 35.56 138.43)
+		(uuid "2e776f90-d82e-4dfd-8d88-da439975ba23")
+	)
+	(no_connect
+		(at 35.56 64.77)
+		(uuid "afdec648-9268-46f3-9861-f8337c5d1902")
 	)
 )
