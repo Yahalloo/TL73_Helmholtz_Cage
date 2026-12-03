@@ -97,6 +97,27 @@ Snubber (RC across the coil terminals): R near sqrt(L/C) = 63 Ohm, C = 3 to 4 ti
 - Earlier values kept for the record: 97 V peak and "68 Ohm + 1.5 nF recommended at every coil" (first run, lossless model).
 - Figure: fig12_Z_ringing_audit_damping_and_snubber_48V.png. Numbers: results_ringing_audit_PCB_V2.0.json.
 
+## Snubber on the PCB footprints, and damping ratio (added 3 December 2026, deck sim_F4)
+
+Where the snubber goes: across the coil terminals at the cage end of the cable (on the terminals or a small tag board at the coil), not on the driver board. The ringing is between the lead inductance and the winding capacitance at the coil; the board is on the driver side of that inductance.
+
+Sweep on the board footprints only: R = 10 / 33 / 68 / 150 Ohm, C = 470 pF / 2.2 nF / 10 nF / 47 nF, footprint across the output only or all three footprints, small / nominal / large parasitics (120 runs). Worst overshoot at the coil terminals (small / nominal / large), loss per axis with nominal parasitics:
+
+| Fitted on the board | Across the output only | Loss | All three footprints | Loss |
+|---|---|---|---|---|
+| Nothing | 12.5 / 26.6 / 28.0 V | none | | |
+| 33 Ohm + 470 pF (value drawn on the board) | 11.9 / 26.4 / 28.0 V | 0.01 W | 11.4 / 26.2 / 27.9 V | 0.02 W |
+| 68 Ohm + 2.2 nF | 11.4 / 26.2 / 27.9 V | 0.12 W | 10.3 / 25.8 / 27.8 V | 0.22 W |
+| 10 Ohm + 2.2 nF | 9.8 / 25.5 / 27.8 V | 0.05 W | 6.4 / 23.6 / 27.3 V | 0.08 W |
+| 33 Ohm + 10 nF | 9.9 / 25.6 / 27.7 V | 0.60 W | 6.5 / 23.9 / 27.2 V | 1.04 W |
+| 10 Ohm + 10 nF | 3.4 / 20.3 / 26.0 V | 0.46 W | 3.1 / 5.9 / 20.8 V | 0.66 W |
+| 10 Ohm + 47 nF | 2.2 / 6.3 / 21.0 V | 2.82 W | 2.9 / 9.4 / 18.7 V | 4.53 W |
+| For comparison: 68 Ohm + 2.2 nF at the coil | 7.3 / 13.5 / 19.3 V | 0.15 W | | |
+
+- With 33 Ohm or more nothing on the board helps (at most 3.7 V less, nominal). Only 10 Ohm with 10 nF or more has an effect; it loads the driver edge rather than damping the loop (4.8 A pulse per edge, 0.5 to 4.5 W per axis) and still leaves about 20 V with large parasitics. Not recommended. The board footprints stay unfitted.
+- Damping ratio from the log decrement of the simulated ringing: first model 0.002 or less (Q 220 to over 1000); low damping 0.05 (Q 9.2); nominal 0.16 (Q 3.1); high about 0.5 or more (no second peak); small parasitics 0.13; large 0.20; with 68 Ohm + 2.2 nF at the coil about 0.5 or more (nominal), 0.44 (large). The hand value R / (2 sqrt(L/C)) = 31 / 126 = 0.24 is too high, because the 30 Ohm is in series with the 400 pF winding capacitance only.
+- Bench: zeta = d / sqrt(4 pi^2 + d^2) with d = ln(A1 / A2) of two successive peaks on the same side.
+- Figure: fig13_Z_snubber_on_PCB_footprints_sweep_48V.png. Numbers: results_pcb_snubber_sweep_and_damping_PCB_V2.0.json. Scripts: mk_pcb_snub_sweep.py, pcb_snub_res.py, pcb_snub_fig.py, ring_damping.py.
 ## Numbers that differ between sources
 
 | Item | Values found | Used |
@@ -107,6 +128,7 @@ Snubber (RC across the coil terminals): R near sqrt(L/C) = 63 Ohm, C = 3 to 4 ti
 | Field at the design current | 100 uT net (design document); 120 / 113 / 138 uT produced by the pair (coil constant 48.57 / 45.75 / 42.09 uT/A, checked from the geometry, times 2.47 / 2.46 / 3.27 A). Same operating point: 100 uT net plus ambient cancellation and the 10 % margin | both, named as net and coil field |
 | Coil voltage at the 100 uT current | 22.7 / 24.0 / 33.8 V cold (9.20 / 9.76 / 10.33 Ohm), 24.5 / 25.9 / 36.4 V warm; bridge voltage needed 26.0 / 27.5 / 38.5 V on V2.0 (Z needed 39.9 V on V1.0); "8 Ohm" in the project notes is the earlier coil design | warm values |
 | Rail rise on stop, 100 uT | 51.3 V by hand (design-document L, no losses); 51.6 V by hand (recalculated L); 50.6 V simulated | 50.6 V |
+| Damping ratio of the ringing (nominal) | 0.24 by hand; 0.16 from the simulated decay | 0.16 |
 | Driver thermistor shutdown | 120 C (schematic); 100 C (30 V report, Appendix A4) | 120 C |
 
 ## Files
