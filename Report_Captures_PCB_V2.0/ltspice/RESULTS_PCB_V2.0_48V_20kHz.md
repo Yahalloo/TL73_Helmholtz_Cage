@@ -118,6 +118,28 @@ Sweep on the board footprints only: R = 10 / 33 / 68 / 150 Ohm, C = 470 pF / 2.2
 - Damping ratio from the log decrement of the simulated ringing: first model 0.002 or less (Q 220 to over 1000); low damping 0.05 (Q 9.2); nominal 0.16 (Q 3.1); high about 0.5 or more (no second peak); small parasitics 0.13; large 0.20; with 68 Ohm + 2.2 nF at the coil about 0.5 or more (nominal), 0.44 (large). The hand value R / (2 sqrt(L/C)) = 31 / 126 = 0.24 is too high, because the 30 Ohm is in series with the 400 pF winding capacitance only.
 - Bench: zeta = d / sqrt(4 pi^2 + d^2) with d = ln(A1 / A2) of two successive peaks on the same side.
 - Figure: fig13_Z_snubber_on_PCB_footprints_sweep_48V.png. Numbers: results_pcb_snubber_sweep_and_damping_PCB_V2.0.json. Scripts: mk_pcb_snub_sweep.py, pcb_snub_res.py, pcb_snub_fig.py, ring_damping.py.
+## VM damper, driver pin limits and order check (added 3 December 2026, deck sim_G)
+
+VM damper R304 + C306 (3.3 Ohm + 10 nF, same on Y and Z), Z axis 3.27 A steps, 110 ns edges:
+
+| Case | Swing of VM at the pins at an edge | Within 50 mV after | Loss in R |
+|---|---|---|---|
+| no damper | 0.88 V | 0.56 us | 0 |
+| 3.3 Ohm + 10 nF (as fitted) | 0.89 V | 0.36 us | 0.2 mW |
+| 1 Ohm + 100 nF | 0.62 V | 0.19 us | 0.9 mW |
+
+Verdict: harmless, small benefit, keep as fitted. Not asked for by the DRV8262 datasheet.
+
+Driver OUT pins in the ten sim_F1 cases: lowest -0.77 V, highest 0.09 V below VM, 0 ns beyond +/-1 V
+(limit -1 V to VM + 1 V continuous). Generic body-diode model, no package or track inductance.
+
+Board checks on 3 December: ERC 0 / 0; DRC 0 errors, 0 unconnected, parity 0, 209 silkscreen and library warnings.
+Snubber footprint values changed from 33 Ohm + 470 pF to 68 Ohm + 2.2 nF (1206, not fitted).
+Production files in jlcpcb/ regenerated from the V2.0 board. See section 7 of the report for the order check.
+
+Scripts: scripts/vm_damper_res.py, scripts/driver_pin_limits.py. Results: results_VM_damper_PCB_V2.0.json,
+results_driver_pin_limits_PCB_V2.0.json. Figure: fig14_VM_damper_48V.png.
+
 ## Numbers that differ between sources
 
 | Item | Values found | Used |

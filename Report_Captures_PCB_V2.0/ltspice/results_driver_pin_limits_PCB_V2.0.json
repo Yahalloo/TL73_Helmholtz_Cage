@@ -1,0 +1,162 @@
+{
+ "lossless": {
+  "A": {
+   "max_above_VM": -0.09434890747070312,
+   "min_below_GND": -0.7683852314949036,
+   "ns_above_VM_plus_1": 0.0,
+   "ns_below_minus_1": 0.0
+  },
+  "B": {
+   "max_above_VM": -47.695723578333855,
+   "min_below_GND": 0.09408140927553177,
+   "ns_above_VM_plus_1": 0.0,
+   "ns_below_minus_1": 0.0
+  },
+  "VM_min": 47.84130096435547,
+  "VM_max": 48.09490966796875
+ },
+ "low damping": {
+  "A": {
+   "max_above_VM": -0.1163330078125,
+   "min_below_GND": -0.7676671147346497,
+   "ns_above_VM_plus_1": 0.0,
+   "ns_below_minus_1": 0.0
+  },
+  "B": {
+   "max_above_VM": -47.725090608000755,
+   "min_below_GND": 0.09900221228599548,
+   "ns_above_VM_plus_1": 0.0,
+   "ns_below_minus_1": 0.0
+  },
+  "VM_min": 47.85881042480469,
+  "VM_max": 48.09492874145508
+ },
+ "nominal": {
+  "A": {
+   "max_above_VM": -0.12036514282226562,
+   "min_below_GND": -0.7625606656074524,
+   "ns_above_VM_plus_1": 0.0,
+   "ns_below_minus_1": 0.0
+  },
+  "B": {
+   "max_above_VM": -47.72846320271492,
+   "min_below_GND": 0.10211736708879471,
+   "ns_above_VM_plus_1": 0.0,
+   "ns_below_minus_1": 0.0
+  },
+  "VM_min": 47.86026382446289,
+  "VM_max": 48.09492874145508
+ },
+ "high damping": {
+  "A": {
+   "max_above_VM": -0.12108230590820312,
+   "min_below_GND": -0.755310595035553,
+   "ns_above_VM_plus_1": 0.0,
+   "ns_below_minus_1": 0.0
+  },
+  "B": {
+   "max_above_VM": -47.735731333494186,
+   "min_below_GND": 0.10856695473194122,
+   "ns_above_VM_plus_1": 0.0,
+   "ns_below_minus_1": 0.0
+  },
+  "VM_min": 47.863426208496094,
+  "VM_max": 48.094932556152344
+ },
+ "edge 220 ns": {
+  "A": {
+   "max_above_VM": -0.12264633178710938,
+   "min_below_GND": -0.755361020565033,
+   "ns_above_VM_plus_1": 0.0,
+   "ns_below_minus_1": 0.0
+  },
+  "B": {
+   "max_above_VM": -47.74185797572136,
+   "min_below_GND": 0.1123630553483963,
+   "ns_above_VM_plus_1": 0.0,
+   "ns_below_minus_1": 0.0
+  },
+  "VM_min": 47.86894607543945,
+  "VM_max": 48.0948600769043
+ },
+ "edge 55 ns": {
+  "A": {
+   "max_above_VM": -0.11440277099609375,
+   "min_below_GND": -0.7679474353790283,
+   "ns_above_VM_plus_1": 0.0,
+   "ns_below_minus_1": 0.0
+  },
+  "B": {
+   "max_above_VM": -47.71090802550316,
+   "min_below_GND": 0.09465677291154861,
+   "ns_above_VM_plus_1": 0.0,
+   "ns_below_minus_1": 0.0
+  },
+  "VM_min": 47.84886169433594,
+  "VM_max": 48.094970703125
+ },
+ "small parasitics": {
+  "A": {
+   "max_above_VM": -0.12262725830078125,
+   "min_below_GND": -0.7558041214942932,
+   "ns_above_VM_plus_1": 0.0,
+   "ns_below_minus_1": 0.0
+  },
+  "B": {
+   "max_above_VM": -47.74179744720459,
+   "min_below_GND": 0.11415613442659378,
+   "ns_above_VM_plus_1": 0.0,
+   "ns_below_minus_1": 0.0
+  },
+  "VM_min": 47.868927001953125,
+  "VM_max": 48.09493637084961
+ },
+ "large parasitics": {
+  "A": {
+   "max_above_VM": -0.11293792724609375,
+   "min_below_GND": -0.7667078971862793,
+   "ns_above_VM_plus_1": 0.0,
+   "ns_below_minus_1": 0.0
+  },
+  "B": {
+   "max_above_VM": -47.709079310297966,
+   "min_below_GND": 0.0923093855381012,
+   "ns_above_VM_plus_1": 0.0,
+   "ns_below_minus_1": 0.0
+  },
+  "VM_min": 47.84940719604492,
+  "VM_max": 48.094940185546875
+ },
+ "long lead small C": {
+  "A": {
+   "max_above_VM": -0.12134552001953125,
+   "min_below_GND": -0.7578874826431274,
+   "ns_above_VM_plus_1": 0.0,
+   "ns_below_minus_1": 0.0
+  },
+  "B": {
+   "max_above_VM": -47.74124225974083,
+   "min_below_GND": 0.11349131911993027,
+   "ns_above_VM_plus_1": 0.0,
+   "ns_below_minus_1": 0.0
+  },
+  "VM_min": 47.868770599365234,
+  "VM_max": 48.09493637084961
+ },
+ "short lead large C": {
+  "A": {
+   "max_above_VM": -0.1187286376953125,
+   "min_below_GND": -0.7636545896530151,
+   "ns_above_VM_plus_1": 0.0,
+   "ns_below_minus_1": 0.0
+  },
+  "B": {
+   "max_above_VM": -47.7069231569767,
+   "min_below_GND": 0.08487240225076675,
+   "ns_above_VM_plus_1": 0.0,
+   "ns_below_minus_1": 0.0
+  },
+  "VM_min": 47.844032287597656,
+  "VM_max": 48.094905853271484
+ }
+}
