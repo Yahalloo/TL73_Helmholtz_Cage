@@ -567,8 +567,46 @@ def run(context):
         def f_board():
             if not os.path.exists(PCB_STEP):
                 raise Exception("missing " + PCB_STEP)
-            so = import_step(PCB_STEP, "TL73_Shield_PCB_V2.0", 0, 0, z_shield)
+            so = import_step(PCB_STEP, "TL73_Shield_PCB_V2.0", 0, 0, 0)
             occs["board"] = so
+            # KiCad writes the STEP in its own page coordinates, so find the bare board (a 1.6 mm thick body about 99 x 99 mm)
+            # and move the whole import so that the board centre is at the origin and its underside is on the standoffs.
+            found = []
+            def find_pcb(o, depth=0):
+                for b in o.bRepBodies:
+                    bb = bbox_mm(b)
+                    if abs((bb[3] - bb[0]) - 2 * BOARD_HALF) < 1.0 and abs((bb[4] - bb[1]) - 2 * BOARD_HALF) < 1.0 and 1.2 < (bb[5] - bb[2]) < 2.0:
+                        found.append((b, bb))
+                if depth < 3:
+                    for c in o.childOccurrences:
+                        find_pcb(c, depth + 1)
+            find_pcb(so)
+            if not found:
+                raise Exception("bare board body not found in the STEP import")
+            pcb_body, bb = found[0]
+            sx, sy, sz = -(bb[0] + bb[3]) / 2, -(bb[1] + bb[4]) / 2, z_shield - bb[2]
+            t = so.transform
+            t.translation = adsk.core.Vector3D.create(sx * mm, sy * mm, sz * mm)
+            so.transform = t
+            try:
+                if design.snapshots.hasPendingSnapshot:
+                    design.snapshots.add()
+            except Exception:
+                pass
+            log.append("    board STEP moved by x %+.2f y %+.2f z %+.2f mm (board centre to the origin, underside to %.1f mm)" % (sx, sy, sz, z_shield))
+            # the four mounting holes of the board must sit on the four standoffs
+            cyl = []
+            for fc in pcb_body.faces:
+                g = fc.geometry
+                if g.surfaceType == adsk.core.SurfaceTypes.CylinderSurfaceType and 1.4 < g.radius / mm < 1.9:
+                    cyl.append((g.origin.x / mm, g.origin.y / mm))
+            worst = 0.0
+            for hx, hy in ((-46.0, 45.5), (46.0, 45.5), (-46.0, -22.5), (46.0, -22.5)):
+                dmin = min([math.hypot(cx - hx, cy - hy) for cx, cy in cyl] or [999.0])
+                worst = max(worst, dmin)
+            log.append("    board mounting holes against the standoffs: worst offset %.3f mm (%d hole faces found)" % (worst, len(cyl)))
+            if worst > 0.2:
+                raise Exception("board mounting holes are %.2f mm off the standoffs" % worst)
             fixed = [0]
             report = []
             def walk(comp, ctx, depth=0):
@@ -588,6 +626,11 @@ def run(context):
                             fixed[0] += 1
                         except Exception:
                             log.append("model fix failed for " + o.name)
+                    if nm.startswith("CAP-TH"):
+                        try:
+                            o.isLightBulbOn = False
+                        except Exception:
+                            pass
                     if nm.startswith(("ANT-TH", "CAP-TH", "BUZ-TH", "PWRM-TH", "CONN-TH", "JST", "HTSSOP", "PinSocket")):
                         report.append(o)
                     elif depth < 3 and not hit:
@@ -633,34 +676,6 @@ def run(context):
             log.append("    lead length needed: stop switch to J204 about %.0f mm, LEDs to J203 / J207 / J208 about %.0f mm, fan to J206 about %.0f mm (add slack)" % (
                 math.hypot(STOP_XY[0] + 12.9, STOP_XY[1] - 0.6) + 45, math.hypot(LEDS[1][1] - 42.5, LED_Y - 16.0) + 40, math.hypot(-66 + 7.5, FAN_Y - 26.0) + 30))
         step("sizes and clearances", f_dims)
-
-        def f_interference():
-            ents = adsk.core.ObjectCollection.create()
-            names = []
-            for b in (plate, console):
-                ents.add(b); names.append(b.name)
-            for k in ("board", "nucleo"):
-                if k in occs:
-                    ents.add(occs[k]); names.append(occs[k].name)
-            inp = design.createInterferenceInput(ents)
-            try:
-                inp.areCoincidentFacesIncluded = False
-            except Exception:
-                pass
-            res = design.analyzeInterference(inp)
-            n = 0
-            for i in range(res.count):
-                r = res.item(i)
-                try:
-                    a, b2 = r.entityOne, r.entityTwo
-                    an = getattr(a, "name", "?"); bn = getattr(b2, "name", "?")
-                    if an in (plate.name, console.name) or bn in (plate.name, console.name):
-                        n += 1
-                        log.append("    INTERFERENCE %s with %s, %.3f cm3" % (an, bn, r.interferenceBody.volume))
-                except Exception:
-                    pass
-            return "%d results in total, %d involve a printed part (checked: %s)" % (res.count, n, ", ".join(names))
-        step("interference check, printed parts against the board and Nucleo", f_interference)
 
         # ================= exports =================
         def f_export():
@@ -717,6 +732,35 @@ def run(context):
             shot("m3_final", (38, -52, 38), ctr)
             return "13 pictures in " + VIEW_DIR
         step("pictures", f_views)
+
+        # ================= interference (last: it is slow) =================
+        def f_interference():
+            ents = adsk.core.ObjectCollection.create()
+            names = []
+            for b in (plate, console):
+                ents.add(b); names.append(b.name)
+            for k in ("board", "nucleo"):
+                if k in occs:
+                    ents.add(occs[k]); names.append(occs[k].name)
+            inp = design.createInterferenceInput(ents)
+            try:
+                inp.areCoincidentFacesIncluded = False
+            except Exception:
+                pass
+            res = design.analyzeInterference(inp)
+            n = 0
+            for i in range(res.count):
+                r = res.item(i)
+                try:
+                    a, b2 = r.entityOne, r.entityTwo
+                    an = getattr(a, "name", "?"); bn = getattr(b2, "name", "?")
+                    if an in (plate.name, console.name) or bn in (plate.name, console.name):
+                        n += 1
+                        log.append("    INTERFERENCE %s with %s, %.3f cm3" % (an, bn, r.interferenceBody.volume))
+                except Exception:
+                    pass
+            return "%d results in total, %d involve a printed part (checked: %s)" % (res.count, n, ", ".join(names))
+        step("interference check, printed parts against the board and Nucleo", f_interference)
     except Exception:
         log.append("FAILED: " + traceback.format_exc())
     try:
@@ -725,5 +769,3 @@ def run(context):
             fh.write("\n\nsummary: %d steps ok, %d failed\n" % (sum(1 for l in log if l.startswith("ok ")), sum(1 for l in log if l.startswith("FAIL"))))
     except Exception:
         pass
-
-run(None)

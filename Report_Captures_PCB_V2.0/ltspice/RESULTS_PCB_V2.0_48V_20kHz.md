@@ -57,8 +57,45 @@ Rev B Z axis at 3.27 A: V1.0 at 34 V reached 2.81 A (118 uT, needed 39.9 V, 114 
 ## Other cases
 
 - Current limit, 6.49 A into 2 Ohm: 4.04 / 4.92 W, 129 / 148 C. No thermal margin in still air.
-- Ringing at the Z coil terminals (estimated parasitics, no HF loss in the model): no snubber +96.9 / -45.2 V peaks at 5.0 MHz; PCB snubbers (33 Ohm + 470 pF) no change; coil snubber 68 Ohm + 1.5 nF: +61.5 / -20.2 V, settled in about 0.5 us, 91 mW. Driver pins stay within the rails. V1.0 at 34 V had +3.3 / -7.6 V of ringing.
+- Ringing at the Z coil terminals: superseded by the "Ringing audit" section below. The numbers that follow in this line are the first run, an undamped upper bound and not a prediction (estimated parasitics, no HF loss in the model): no snubber +96.9 / -45.2 V peaks at 5.0 MHz; PCB snubbers (33 Ohm + 470 pF) no change; coil snubber 68 Ohm + 1.5 nF: +61.5 / -20.2 V, settled in about 0.5 us, 91 mW. Driver pins stay within the rails. V1.0 at 34 V had +3.3 / -7.6 V of ringing.
 - Stop, rail rise (4 x 330 uF, supply cannot sink, cold coils): Z alone 49.2 V; X+Y+Z at 100 uT currents 50.6 V (53.5 V from 51 V); largest currents 54.2 V (57.6 V from 51 V); Z at the 6.49 A limit 53.7 V; all three at 6.49 A from 51 V: 62.3 V with the TVS taking 5.1 A, 0.40 J (above 60 V operating, below 70 V absolute maximum).
+
+## Ringing audit and snubber design (added 3 December 2026, decks sim_F1 / F2 / F3)
+
+The 97 V peak of the first run was questioned and the model was audited.
+
+- What was wrong: the ringing loop (2 uH of leads, 500 pF at the coil end, 5.0 MHz, sqrt(L/C) = 63 Ohm) had only 2 mOhm of loss, so Q was about 500. A lossless LC hit by an edge of about half its period rings to nearly twice the step and never decays, and each edge added to the remains of the last one.
+- Probe point: across the coil terminals. One terminal to ground: -24 to +81 V in the first model. Driver pins: -0.8 to 47.8 V in every case (clamped by the body diodes).
+- Edge: datasheet 110 ns; model 108 ns rising, 52 ns falling (the falling edge is pessimistic). DRV8873S model: 490 / 230 ns. Overshoot with nominal damping: 4.8 V at 220 ns, 11.8 V at 110 ns, 25.0 V at 55 ns.
+- PCB V1.0 at the same probe, same lossless model, 34 V: peak 35.6 V, ringing 2.4 V (rising) and 6 V (falling), Q of several hundred.
+- Corrected model: loss in series with the winding capacitance (nominal 30 Ohm, low 10, high 100: skin and proximity loss of the turns that carry the HF current) and AC resistance of each lead (0.4 Ohm nominal, 0.2 / 0.8). Order-of-magnitude estimates.
+
+| Case (no snubber) | Peak, rising edge | Overshoot rising / falling | Settled within 5 % |
+|---|---|---|---|
+| First model, no HF loss | 96.9 V (long run), 87.6 V (short run) | 39.5 / 31.3 V, no decay | never |
+| Low damping | 63.0 V | 15.4 / 34.8 V | 1.6 us |
+| Nominal damping | 59.4 V | 11.8 / 26.6 V | 0.5 us |
+| High damping | 54.3 V | 6.6 / 14.4 V | 0.14 us |
+| Nominal, small parasitics (0.5 uH, 150 pF) | 52.7 V | 5.1 / 12.5 V | 0.24 us |
+| Nominal, large parasitics (2 uH, 1000 pF) | 71.1 V | 23.5 / 28.0 V | 0.9 us |
+
+Realistic expectation: 55 to 70 V peak across the coil terminals, gone within about 1 us. Nothing is at risk (driver pins do not see it; cable, jacks and wire enamel are rated far higher).
+
+Snubber (RC across the coil terminals): R near sqrt(L/C) = 63 Ohm, C = 3 to 4 times the parasitic C. Swept R = 33 to 150 Ohm and C = 1 to 4.7 nF for small / nominal / large parasitics (105 runs). The optimum is flat: 56 to 100 Ohm with 2.2 to 3.3 nF. Chosen: 68 Ohm + 2.2 nF.
+
+| Quantity | No snubber | 68 Ohm + 2.2 nF at the coil |
+|---|---|---|
+| Overshoot rising / falling, nominal | 11.8 / 26.6 V | 13.5 V worst of the two edges |
+| Settled within 5 %, nominal | 0.52 us | 0.26 us |
+| Worst overshoot, small / nominal / large parasitics | 12.5 / 26.6 / 28.0 V | 7.3 / 13.5 / 19.3 V |
+| Loss at 48 V, 20 kHz | none | 148 mW (C V^2 f = 101 mW); about 170 mW at 51 V; double for unipolar |
+
+- Parts: 68 Ohm 0.5 W 1206 (Yageo RC1206FR-7W68RL, LCSC C137210); 2.2 nF 100 V C0G 1206 (KEMET C1206C222J1GACTU, LCSC C2170897) or 200 V (KEMET C1206X222J2GEC7210, LCSC C2297336). LCSC numbers from a web search, stock not checked.
+- Place: at the coil terminals. The same parts on the PCB footprints change the overshoot at the coil by less than 1 V and burn 122 mW (one footprint) to 221 mW (all three).
+- Recommendation: back to "footprints unfitted, fit only if a scope shows ringing". If needed: 68 Ohm + 2.2 nF across the coil terminals.
+- Bench trim: measure the ring frequency f1; add a known C until the frequency halves (parasitic C = added C / 3); R = 1 / (2 pi f1 C); snubber C = 3 to 4 times the parasitic C.
+- Earlier values kept for the record: 97 V peak and "68 Ohm + 1.5 nF recommended at every coil" (first run, lossless model).
+- Figure: fig12_Z_ringing_audit_damping_and_snubber_48V.png. Numbers: results_ringing_audit_PCB_V2.0.json.
 
 ## Numbers that differ between sources
 
@@ -67,6 +104,8 @@ Rev B Z axis at 3.27 A: V1.0 at 34 V reached 2.81 A (118 uT, needed 39.9 V, 114 
 | Pair inductance X / Y / Z | 17.5 / 18.8 / 20.1 mH (design document Table 8); 18.9 / 20.3 / 21.6 mH recalculated with mutual coupling; 21.0 mH for Z in the 30 V and 34 V runs | 18.9 / 20.3 / 21.6 mH |
 | Z coil resistance | 8 Ohm (30 V and 34 V reports); 10.33 Ohm cold, 11.1 Ohm warm (design document, table prints 11.14) | 11.1 Ohm warm |
 | Design current | 3.12 A (schematic notes, earlier reports); 2.47 / 2.46 / 3.27 A for 100 uT net | 2.47 / 2.46 / 3.27 A |
+| Field at the design current | 100 uT net (design document); 120 / 113 / 138 uT produced by the pair (coil constant 48.57 / 45.75 / 42.09 uT/A, checked from the geometry, times 2.47 / 2.46 / 3.27 A). Same operating point: 100 uT net plus ambient cancellation and the 10 % margin | both, named as net and coil field |
+| Coil voltage at the 100 uT current | 22.7 / 24.0 / 33.8 V cold (9.20 / 9.76 / 10.33 Ohm), 24.5 / 25.9 / 36.4 V warm; bridge voltage needed 26.0 / 27.5 / 38.5 V on V2.0 (Z needed 39.9 V on V1.0); "8 Ohm" in the project notes is the earlier coil design | warm values |
 | Rail rise on stop, 100 uT | 51.3 V by hand (design-document L, no losses); 51.6 V by hand (recalculated L); 50.6 V simulated | 50.6 V |
 | Driver thermistor shutdown | 120 C (schematic); 100 C (30 V report, Appendix A4) | 120 C |
 
