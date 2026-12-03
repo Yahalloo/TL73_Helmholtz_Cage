@@ -32186,7 +32186,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "470pF"
+		(property "Value" "2.2nF"
 			(at 0 -1.85 0)
 			(layer "B.Fab")
 			(uuid "00475d25-1366-45a6-bfcf-efd2983f2be8")
@@ -32210,7 +32210,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "Optional RC snubber capacitor, not fitted: coil Y+ output to GND. Ceramic capacitor (MLCC), 470 pF, 100 V, C0G/NP0, ±5 %, 1206, Yageo CC1206JRNPO0BN471. Loss in the resistor is C x V^2 x f: 0.02 W at 48 V and 20 kHz PWM"
+		(property "Description" "Optional RC snubber capacitor, not fitted: coil Y+ output to GND. Ceramic capacitor (MLCC), 2.2 nF, 100 V, C0G/NP0, ±5 %, 1206, KEMET C1206C222J1GACTU. DNP: fit 68R + 2.2nF across the coil terminals instead, see report 2.8. Loss in the resistor is C x V^2 x f: 0.10 W at 48 V and 20 kHz PWM"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -32235,7 +32235,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "C113880"
+		(property "LCSC" "C2170897"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -33400,7 +33400,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "470pF"
+		(property "Value" "2.2nF"
 			(at 0 -1.85 0)
 			(layer "B.Fab")
 			(uuid "d3039a98-268d-4e2f-a71b-5099c0770c35")
@@ -33424,7 +33424,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "Optional RC snubber capacitor, not fitted: coil X- output to GND. Ceramic capacitor (MLCC), 470 pF, 100 V, C0G/NP0, ±5 %, 1206, Yageo CC1206JRNPO0BN471. Loss in the resistor is C x V^2 x f: 0.02 W at 48 V and 20 kHz PWM"
+		(property "Description" "Optional RC snubber capacitor, not fitted: coil X- output to GND. Ceramic capacitor (MLCC), 2.2 nF, 100 V, C0G/NP0, ±5 %, 1206, KEMET C1206C222J1GACTU. DNP: fit 68R + 2.2nF across the coil terminals instead, see report 2.8. Loss in the resistor is C x V^2 x f: 0.10 W at 48 V and 20 kHz PWM"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -33449,7 +33449,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "C113880"
+		(property "LCSC" "C2170897"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -33583,7 +33583,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "33R"
+		(property "Value" "68R"
 			(at 0 -1.83 90)
 			(layer "B.Fab")
 			(uuid "03f6ec53-e5a4-4df4-901d-48e2a7fd5424")
@@ -33607,7 +33607,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "Optional RC snubber resistor, not fitted: across coil Z. Thick-film surge chip resistor, 33 Ω, ±1 %, 0.5 W, 1206, Yageo SR1206FR-7W33RL. Starting value, tune on the bench"
+		(property "Description" "Optional RC snubber resistor, not fitted: across coil Z. Thick-film chip resistor, 68 Ω, ±1 %, 0.5 W, 1206, Yageo RC1206FR-7W68RL. DNP: a snubber on the board does not damp ringing at the coil. Fit 68R + 2.2nF across the coil terminals instead, see report 2.8"
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
@@ -33632,7 +33632,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "C873953"
+		(property "LCSC" "C137210"
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
@@ -33765,7 +33765,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "33R"
+		(property "Value" "68R"
 			(at 0 -1.83 180)
 			(layer "B.Fab")
 			(uuid "42dfd0d8-1f13-46a7-a129-0c79f7bc58c3")
@@ -33789,7 +33789,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "Optional RC snubber resistor, not fitted: coil Y- output to GND. Thick-film surge chip resistor, 33 Ω, ±1 %, 0.5 W, 1206, Yageo SR1206FR-7W33RL. Starting value, tune on the bench"
+		(property "Description" "Optional RC snubber resistor, not fitted: coil Y- output to GND. Thick-film chip resistor, 68 Ω, ±1 %, 0.5 W, 1206, Yageo RC1206FR-7W68RL. DNP: a snubber on the board does not damp ringing at the coil. Fit 68R + 2.2nF across the coil terminals instead, see report 2.8"
 			(at 0 0 180)
 			(layer "B.Fab")
 			(hide yes)
@@ -33814,7 +33814,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "C873953"
+		(property "LCSC" "C137210"
 			(at 0 0 180)
 			(layer "B.Fab")
 			(hide yes)
@@ -33947,7 +33947,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "33R"
+		(property "Value" "68R"
 			(at 0 -1.83 180)
 			(layer "B.Fab")
 			(uuid "163a00f7-69a3-423a-a317-5cfa6edaf102")
@@ -33971,7 +33971,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "Optional RC snubber resistor, not fitted: coil Y+ output to GND. Thick-film surge chip resistor, 33 Ω, ±1 %, 0.5 W, 1206, Yageo SR1206FR-7W33RL. Starting value, tune on the bench"
+		(property "Description" "Optional RC snubber resistor, not fitted: coil Y+ output to GND. Thick-film chip resistor, 68 Ω, ±1 %, 0.5 W, 1206, Yageo RC1206FR-7W68RL. DNP: a snubber on the board does not damp ringing at the coil. Fit 68R + 2.2nF across the coil terminals instead, see report 2.8"
 			(at 0 0 180)
 			(layer "B.Fab")
 			(hide yes)
@@ -33996,7 +33996,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "C873953"
+		(property "LCSC" "C137210"
 			(at 0 0 180)
 			(layer "B.Fab")
 			(hide yes)
@@ -35095,7 +35095,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "470pF"
+		(property "Value" "2.2nF"
 			(at 0 -1.85 0)
 			(layer "B.Fab")
 			(uuid "dad8eacf-15f5-46fb-9fb6-e854ef1421b8")
@@ -35119,7 +35119,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "Optional RC snubber capacitor, not fitted: coil Y- output to GND. Ceramic capacitor (MLCC), 470 pF, 100 V, C0G/NP0, ±5 %, 1206, Yageo CC1206JRNPO0BN471. Loss in the resistor is C x V^2 x f: 0.02 W at 48 V and 20 kHz PWM"
+		(property "Description" "Optional RC snubber capacitor, not fitted: coil Y- output to GND. Ceramic capacitor (MLCC), 2.2 nF, 100 V, C0G/NP0, ±5 %, 1206, KEMET C1206C222J1GACTU. DNP: fit 68R + 2.2nF across the coil terminals instead, see report 2.8. Loss in the resistor is C x V^2 x f: 0.10 W at 48 V and 20 kHz PWM"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -35144,7 +35144,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "C113880"
+		(property "LCSC" "C2170897"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -35278,7 +35278,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "470pF"
+		(property "Value" "2.2nF"
 			(at 0 -1.85 0)
 			(layer "B.Fab")
 			(uuid "c7cbf2a8-3afc-43df-9566-6bee0ca02c8c")
@@ -35302,7 +35302,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "Optional RC snubber capacitor, not fitted: coil X+ output to GND. Ceramic capacitor (MLCC), 470 pF, 100 V, C0G/NP0, ±5 %, 1206, Yageo CC1206JRNPO0BN471. Loss in the resistor is C x V^2 x f: 0.02 W at 48 V and 20 kHz PWM"
+		(property "Description" "Optional RC snubber capacitor, not fitted: coil X+ output to GND. Ceramic capacitor (MLCC), 2.2 nF, 100 V, C0G/NP0, ±5 %, 1206, KEMET C1206C222J1GACTU. DNP: fit 68R + 2.2nF across the coil terminals instead, see report 2.8. Loss in the resistor is C x V^2 x f: 0.10 W at 48 V and 20 kHz PWM"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -35327,7 +35327,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "C113880"
+		(property "LCSC" "C2170897"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -35461,7 +35461,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "470pF"
+		(property "Value" "2.2nF"
 			(at 0 -1.85 90)
 			(layer "B.Fab")
 			(uuid "1189dc92-b2ba-4538-9de5-f3b31cfc172d")
@@ -35485,7 +35485,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "Optional RC snubber capacitor, not fitted: across coil X. Ceramic capacitor (MLCC), 470 pF, 100 V, C0G/NP0, ±5 %, 1206, Yageo CC1206JRNPO0BN471. Loss in the resistor is C x V^2 x f: 0.02 W at 48 V and 20 kHz PWM"
+		(property "Description" "Optional RC snubber capacitor, not fitted: across coil X. Ceramic capacitor (MLCC), 2.2 nF, 100 V, C0G/NP0, ±5 %, 1206, KEMET C1206C222J1GACTU. DNP: fit 68R + 2.2nF across the coil terminals instead, see report 2.8. Loss in the resistor is C x V^2 x f: 0.10 W at 48 V and 20 kHz PWM"
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
@@ -35510,7 +35510,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "C113880"
+		(property "LCSC" "C2170897"
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
@@ -36675,7 +36675,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "33R"
+		(property "Value" "68R"
 			(at 0 -1.83 180)
 			(layer "B.Fab")
 			(uuid "7c0d39ba-b14b-45e2-bed1-0df5311ce8a7")
@@ -36699,7 +36699,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "Optional RC snubber resistor, not fitted: coil Z+ output to GND. Thick-film surge chip resistor, 33 Ω, ±1 %, 0.5 W, 1206, Yageo SR1206FR-7W33RL. Starting value, tune on the bench"
+		(property "Description" "Optional RC snubber resistor, not fitted: coil Z+ output to GND. Thick-film chip resistor, 68 Ω, ±1 %, 0.5 W, 1206, Yageo RC1206FR-7W68RL. DNP: a snubber on the board does not damp ringing at the coil. Fit 68R + 2.2nF across the coil terminals instead, see report 2.8"
 			(at 0 0 180)
 			(layer "B.Fab")
 			(hide yes)
@@ -36724,7 +36724,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "C873953"
+		(property "LCSC" "C137210"
 			(at 0 0 180)
 			(layer "B.Fab")
 			(hide yes)
@@ -36857,7 +36857,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "470pF"
+		(property "Value" "2.2nF"
 			(at 0 -1.85 0)
 			(layer "B.Fab")
 			(uuid "06abcd1e-a8a5-4acd-b4c0-a7212d0427b5")
@@ -36881,7 +36881,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "Optional RC snubber capacitor, not fitted: coil Z+ output to GND. Ceramic capacitor (MLCC), 470 pF, 100 V, C0G/NP0, ±5 %, 1206, Yageo CC1206JRNPO0BN471. Loss in the resistor is C x V^2 x f: 0.02 W at 48 V and 20 kHz PWM"
+		(property "Description" "Optional RC snubber capacitor, not fitted: coil Z+ output to GND. Ceramic capacitor (MLCC), 2.2 nF, 100 V, C0G/NP0, ±5 %, 1206, KEMET C1206C222J1GACTU. DNP: fit 68R + 2.2nF across the coil terminals instead, see report 2.8. Loss in the resistor is C x V^2 x f: 0.10 W at 48 V and 20 kHz PWM"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -36906,7 +36906,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "C113880"
+		(property "LCSC" "C2170897"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -37040,7 +37040,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "33R"
+		(property "Value" "68R"
 			(at 0 -1.83 180)
 			(layer "B.Fab")
 			(uuid "31d3ddb7-a717-4b23-bd3b-ab07e4c14202")
@@ -37064,7 +37064,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "Optional RC snubber resistor, not fitted: coil X- output to GND. Thick-film surge chip resistor, 33 Ω, ±1 %, 0.5 W, 1206, Yageo SR1206FR-7W33RL. Starting value, tune on the bench"
+		(property "Description" "Optional RC snubber resistor, not fitted: coil X- output to GND. Thick-film chip resistor, 68 Ω, ±1 %, 0.5 W, 1206, Yageo RC1206FR-7W68RL. DNP: a snubber on the board does not damp ringing at the coil. Fit 68R + 2.2nF across the coil terminals instead, see report 2.8"
 			(at 0 0 180)
 			(layer "B.Fab")
 			(hide yes)
@@ -37089,7 +37089,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "C873953"
+		(property "LCSC" "C137210"
 			(at 0 0 180)
 			(layer "B.Fab")
 			(hide yes)
@@ -37222,7 +37222,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "33R"
+		(property "Value" "68R"
 			(at 0 -1.83 90)
 			(layer "B.Fab")
 			(uuid "5aca8dac-5d61-4a95-bd65-ca1c6d286fed")
@@ -37246,7 +37246,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "Optional RC snubber resistor, not fitted: across coil X. Thick-film surge chip resistor, 33 Ω, ±1 %, 0.5 W, 1206, Yageo SR1206FR-7W33RL. Starting value, tune on the bench"
+		(property "Description" "Optional RC snubber resistor, not fitted: across coil X. Thick-film chip resistor, 68 Ω, ±1 %, 0.5 W, 1206, Yageo RC1206FR-7W68RL. DNP: a snubber on the board does not damp ringing at the coil. Fit 68R + 2.2nF across the coil terminals instead, see report 2.8"
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
@@ -37271,7 +37271,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "C873953"
+		(property "LCSC" "C137210"
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
@@ -37404,7 +37404,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "33R"
+		(property "Value" "68R"
 			(at 0 -1.83 180)
 			(layer "B.Fab")
 			(uuid "acf1f3b1-a431-4483-baa2-e18090f0c533")
@@ -37428,7 +37428,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "Optional RC snubber resistor, not fitted: coil Z- output to GND. Thick-film surge chip resistor, 33 Ω, ±1 %, 0.5 W, 1206, Yageo SR1206FR-7W33RL. Starting value, tune on the bench"
+		(property "Description" "Optional RC snubber resistor, not fitted: coil Z- output to GND. Thick-film chip resistor, 68 Ω, ±1 %, 0.5 W, 1206, Yageo RC1206FR-7W68RL. DNP: a snubber on the board does not damp ringing at the coil. Fit 68R + 2.2nF across the coil terminals instead, see report 2.8"
 			(at 0 0 180)
 			(layer "B.Fab")
 			(hide yes)
@@ -37453,7 +37453,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "C873953"
+		(property "LCSC" "C137210"
 			(at 0 0 180)
 			(layer "B.Fab")
 			(hide yes)
@@ -37586,7 +37586,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "33R"
+		(property "Value" "68R"
 			(at 0 -1.83 180)
 			(layer "B.Fab")
 			(uuid "5c68a3d5-b500-44b9-a3f6-6d9101f846df")
@@ -37610,7 +37610,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "Optional RC snubber resistor, not fitted: coil X+ output to GND. Thick-film surge chip resistor, 33 Ω, ±1 %, 0.5 W, 1206, Yageo SR1206FR-7W33RL. Starting value, tune on the bench"
+		(property "Description" "Optional RC snubber resistor, not fitted: coil X+ output to GND. Thick-film chip resistor, 68 Ω, ±1 %, 0.5 W, 1206, Yageo RC1206FR-7W68RL. DNP: a snubber on the board does not damp ringing at the coil. Fit 68R + 2.2nF across the coil terminals instead, see report 2.8"
 			(at 0 0 180)
 			(layer "B.Fab")
 			(hide yes)
@@ -37635,7 +37635,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "C873953"
+		(property "LCSC" "C137210"
 			(at 0 0 180)
 			(layer "B.Fab")
 			(hide yes)
@@ -37768,7 +37768,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "33R"
+		(property "Value" "68R"
 			(at 0 -1.83 90)
 			(layer "B.Fab")
 			(uuid "a28cf5c2-c40a-4d59-a5ea-b564a6d08a06")
@@ -37792,7 +37792,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "Optional RC snubber resistor, not fitted: across coil Y. Thick-film surge chip resistor, 33 Ω, ±1 %, 0.5 W, 1206, Yageo SR1206FR-7W33RL. Starting value, tune on the bench"
+		(property "Description" "Optional RC snubber resistor, not fitted: across coil Y. Thick-film chip resistor, 68 Ω, ±1 %, 0.5 W, 1206, Yageo RC1206FR-7W68RL. DNP: a snubber on the board does not damp ringing at the coil. Fit 68R + 2.2nF across the coil terminals instead, see report 2.8"
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
@@ -37817,7 +37817,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "C873953"
+		(property "LCSC" "C137210"
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
@@ -37950,7 +37950,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "470pF"
+		(property "Value" "2.2nF"
 			(at 0 -1.85 0)
 			(layer "B.Fab")
 			(uuid "3f4dde2a-f6d4-47c4-9147-6a233f1b7f51")
@@ -37974,7 +37974,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "Optional RC snubber capacitor, not fitted: coil Z- output to GND. Ceramic capacitor (MLCC), 470 pF, 100 V, C0G/NP0, ±5 %, 1206, Yageo CC1206JRNPO0BN471. Loss in the resistor is C x V^2 x f: 0.02 W at 48 V and 20 kHz PWM"
+		(property "Description" "Optional RC snubber capacitor, not fitted: coil Z- output to GND. Ceramic capacitor (MLCC), 2.2 nF, 100 V, C0G/NP0, ±5 %, 1206, KEMET C1206C222J1GACTU. DNP: fit 68R + 2.2nF across the coil terminals instead, see report 2.8. Loss in the resistor is C x V^2 x f: 0.10 W at 48 V and 20 kHz PWM"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -37999,7 +37999,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "C113880"
+		(property "LCSC" "C2170897"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -38455,7 +38455,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "470pF"
+		(property "Value" "2.2nF"
 			(at 0 -1.85 90)
 			(layer "B.Fab")
 			(uuid "faf792d1-331b-49ac-bdd9-4bc852a3da7d")
@@ -38479,7 +38479,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "Optional RC snubber capacitor, not fitted: across coil Y. Ceramic capacitor (MLCC), 470 pF, 100 V, C0G/NP0, ±5 %, 1206, Yageo CC1206JRNPO0BN471. Loss in the resistor is C x V^2 x f: 0.02 W at 48 V and 20 kHz PWM"
+		(property "Description" "Optional RC snubber capacitor, not fitted: across coil Y. Ceramic capacitor (MLCC), 2.2 nF, 100 V, C0G/NP0, ±5 %, 1206, KEMET C1206C222J1GACTU. DNP: fit 68R + 2.2nF across the coil terminals instead, see report 2.8. Loss in the resistor is C x V^2 x f: 0.10 W at 48 V and 20 kHz PWM"
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
@@ -38504,7 +38504,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "C113880"
+		(property "LCSC" "C2170897"
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
@@ -38638,7 +38638,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "470pF"
+		(property "Value" "2.2nF"
 			(at 0 -1.85 90)
 			(layer "B.Fab")
 			(uuid "ae66ab20-44e8-4478-9576-d005e697ac2e")
@@ -38662,7 +38662,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "Optional RC snubber capacitor, not fitted: across coil Z. Ceramic capacitor (MLCC), 470 pF, 100 V, C0G/NP0, ±5 %, 1206, Yageo CC1206JRNPO0BN471. Loss in the resistor is C x V^2 x f: 0.02 W at 48 V and 20 kHz PWM"
+		(property "Description" "Optional RC snubber capacitor, not fitted: across coil Z. Ceramic capacitor (MLCC), 2.2 nF, 100 V, C0G/NP0, ±5 %, 1206, KEMET C1206C222J1GACTU. DNP: fit 68R + 2.2nF across the coil terminals instead, see report 2.8. Loss in the resistor is C x V^2 x f: 0.10 W at 48 V and 20 kHz PWM"
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
@@ -38687,7 +38687,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "C113880"
+		(property "LCSC" "C2170897"
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
