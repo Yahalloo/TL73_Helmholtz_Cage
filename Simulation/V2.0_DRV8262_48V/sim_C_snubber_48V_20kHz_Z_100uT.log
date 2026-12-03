@@ -1,0 +1,103 @@
+LTspice 24.1.4 for Windows
+Circuit: sim_C_snubber_48V_20kHz_Z_100uT.net
+Start Time: Thu Dec  3 02:12:13 2026
+solver = Normal
+Maximum thread count: 22
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration failed to find .op point.  (Use ".option noopiter" to skip.)
+Starting Gmin stepping
+Gmin = 10
+Gmin = 1.07374
+Gmin = 0.115292
+Gmin = 0.0123794
+Gmin = 0.00132923
+Gmin = 0.000142725
+Gmin = 1.5325e-05
+Gmin = 1.6455e-06
+Gmin = 1.76685e-07
+Gmin = 1.89714e-08
+Gmin = 2.03704e-09
+Gmin = 2.18725e-10
+Gmin = 2.34854e-11
+Gmin = 2.52173e-12
+Gmin = 2.70769e-13
+Gmin = 0
+Gmin stepping succeeded in finding the operating point.
+
+.step cfg=0
+.step cfg=1
+.step cfg=2
+Total elapsed time: 102.032 seconds.
+
+Files loaded:
+sim_C_snubber_48V_20kHz_Z_100uT.net
+%LOCALAPPDATA%\LTspice\lib\cmp\standard.mos
+
+
+Measurement: Iavg
+  step	AVG(I(Lcoil))	FROM	TO
+     1	3.26878422753	0.0005	0.001
+     2	3.26876960597	0.0005	0.001
+     3	3.26862694508	0.0005	0.001
+
+Measurement: Iripple
+  step	PP(I(Lcoil))	FROM	TO
+     1	0.0201146602631	0.0005	0.001
+     2	0.0201172828674	0.0005	0.001
+     3	0.0200753211975	0.0005	0.001
+
+Measurement: Vcoil_max
+  step	MAX(V(X,Z))	FROM	TO
+     1	97.9830131531	0.0005	0.001
+     2	96.9448547363	0.0005	0.001
+     3	61.4581928253	0.0005	0.001
+
+Measurement: Vcoil_min
+  step	MIN(V(X,Z))	FROM	TO
+     1	-46.6114778519	0.0005	0.001
+     2	-45.9058904648	0.0005	0.001
+     3	-20.2006139755	0.0005	0.001
+
+Measurement: Vbus_pp
+  step	PP(V(VBUS))	FROM	TO
+     1	0.260917663574	0.0005	0.001
+     2	0.275169372559	0.0005	0.001
+     3	0.255447387695	0.0005	0.001
+
+Measurement: Pdrv
+  step	AVG(V(VBUS)-V(A))*Id(M1)+V(A)*Id(M2)+(V(VBUS)-V(B))*Id(M3)+V(B)*Id(M4)	FROM	TO
+     1	1.17907123914	0.0005	0.001
+     2	1.18283525605	0.0005	0.001
+     3	1.20174013832	0.0005	0.001
+
+Measurement: Psnub_diff
+  step	AVG(I(RsD)*I(RsD)*{RsD})	FROM	TO
+     1	3.71192325344e-14	0.0005	0.001
+     2	0.00595330951348	0.0005	0.001
+     3	3.59174560334e-14	0.0005	0.001
+
+Measurement: Psnub_cm
+  step	AVG((I(RcmP)*I(RcmP)+I(RcmN)*I(RcmN))*{RsCM})	FROM	TO
+     1	3.75722533963e-14	0.0005	0.001
+     2	0.00595693603822	0.0005	0.001
+     3	3.61404978179e-14	0.0005	0.001
+
+Measurement: Psnub_vm
+  step	AVG(I(R304)*I(R304)*{RsV})	FROM	TO
+     1	3.62646106908e-05	0.0005	0.001
+     2	3.47558397535e-05	0.0005	0.001
+     3	5.14708478667e-06	0.0005	0.001
+
+Measurement: Psnub_coil
+  step	AVG(I(RsE)*I(RsE)*{RsE})	FROM	TO
+     1	3.53988681013e-11	0.0005	0.001
+     2	3.41323971024e-11	0.0005	0.001
+     3	0.0771434040827	0.0005	0.001
+
+Measurement: Tj
+  step	{Tamb+RthJA*(Pdrv+Pq)}
+     1	65.2773815089
+     2	65.3609426843
+     3	65.7806310707

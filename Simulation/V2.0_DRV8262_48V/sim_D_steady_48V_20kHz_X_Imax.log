@@ -1,0 +1,72 @@
+LTspice 24.1.4 for Windows
+Circuit: sim_D_steady_48V_20kHz_X_Imax.net
+Start Time: Thu Dec  3 02:13:55 2026
+solver = Normal
+Maximum thread count: 22
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration for .op point succeeded.
+.step mode=0
+.step mode=1
+Total elapsed time: 68.593 seconds.
+
+Files loaded:
+sim_D_steady_48V_20kHz_X_Imax.net
+%LOCALAPPDATA%\LTspice\lib\cmp\standard.mos
+
+
+Measurement: Iavg
+  step	AVG(I(Lcoil))	FROM	TO
+     1	4.55171089655	0.0005	0.001
+     2	4.31711054487	0.0005	0.001
+
+Measurement: Iripple
+  step	PP(I(Lcoil))	FROM	TO
+     1	0.00611019134521	0.0005	0.001
+     2	0.00581741333008	0.0005	0.001
+
+Measurement: Vcoil_max
+  step	MAX(V(X,Z))	FROM	TO
+     1	91.3775138855	0.0005	0.001
+     2	108.240913391	0.0005	0.001
+
+Measurement: Vcoil_min
+  step	MIN(V(X,Z))	FROM	TO
+     1	-48.3788127899	0.0005	0.001
+     2	-68.143737793	0.0005	0.001
+
+Measurement: Vbus_pp
+  step	PP(V(VBUS))	FROM	TO
+     1	0.28536605835	0.0005	0.001
+     2	0.310256958008	0.0005	0.001
+
+Measurement: Pdrv
+  step	AVG(V(VBUS)-V(A))*Id(M1)+V(A)*Id(M2)+(V(VBUS)-V(B))*Id(M3)+V(B)*Id(M4)	FROM	TO
+     1	2.12760775017	0.0005	0.001
+     2	2.46916427506	0.0005	0.001
+
+Measurement: Psnub_diff
+  step	AVG(I(RsD)*I(RsD)*{RsD})	FROM	TO
+     1	4.00176507337e-14	0.0005	0.001
+     2	1.07940115433e-13	0.0005	0.001
+
+Measurement: Psnub_cm
+  step	AVG((I(RcmP)*I(RcmP)+I(RcmN)*I(RcmN))*{RsCM})	FROM	TO
+     1	4.04087892566e-14	0.0005	0.001
+     2	1.05833892701e-13	0.0005	0.001
+
+Measurement: Psnub_vm
+  step	AVG(I(R304)*I(R304)*{RsV})	FROM	TO
+     1	2.90847186868e-05	0.0005	0.001
+     2	5.53813323949e-05	0.0005	0.001
+
+Measurement: Psnub_coil
+  step	AVG(I(RsE)*I(RsE)*{RsE})	FROM	TO
+     1	1.75376309354e-11	0.0005	0.001
+     2	3.42711523234e-11	0.0005	0.001
+
+Measurement: Tj
+  step	{Tamb+RthJA*(Pdrv+Pq)}
+     1	86.3348920537
+     2	93.9174469063

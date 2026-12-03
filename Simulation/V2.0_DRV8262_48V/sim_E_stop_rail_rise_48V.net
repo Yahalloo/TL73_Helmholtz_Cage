@@ -1,0 +1,71 @@
+* TL-73 PCB V2.0  sim E: supply rail rise when the stop switch opens (all three DRV8262 bridges go Hi-Z)
+* The coil currents coast through the bridge body diodes into the 48 V rail. Worst case assumed:
+*  - the bench supply cannot sink current (series diode Dsup), no other load on the rail
+*  - coils at their 20 C resistance (least energy lost in the copper)
+*  - bulk capacitance 4 x 330 uF (C307, C407, C507, C1201), ESR 0.15 ohm each
+*  - TVS D1201 5.0SMDJ51A: stand-off 51 V, breakdown 56.7 V min / 59.7 V typ, clamp 82.4 V at 60.7 A
+* case 1: Z coil alone at its 100 uT current, 48 V
+* case 2: X, Y, Z at their 100 uT currents (2.47 / 2.46 / 3.27 A), 48 V
+* case 3: as case 2 with the supply at 51 V
+* case 4: X, Y, Z at the largest current the bridge can force into cold coils at 96 % duty (4.97 / 4.69 / 4.43 A), 48 V
+* case 5: as case 4 with the supply at 51 V (5.28 / 4.98 / 4.71 A)
+* case 6: as case 5 with the TVS at its minimum breakdown, 56.7 V
+* case 7: fault, Z output regulating at the 6.49 A current limit into a 2 ohm load that still has the full Z inductance, 48 V
+* case 8: upper bound, all three outputs at 6.49 A into 2 ohm with full inductance, 51 V (cannot happen with healthy coils)
+* Inductances are the series pair with mutual coupling, recalculated from the Rev B geometry: 18.9 / 20.3 / 21.6 mH
+.step param case list 1 2 3 4 5 6 7 8
+.param Rxv=table(case,1,9.20,2,9.20,3,9.20,4,9.20,5,9.20,6,9.20,7,9.20,8,2)
+.param Ryv=table(case,1,9.76,2,9.76,3,9.76,4,9.76,5,9.76,6,9.76,7,9.76,8,2)
+.param Rzv=table(case,1,10.33,2,10.33,3,10.33,4,10.33,5,10.33,6,10.33,7,2,8,2)
+.param Vs=table(case,1,48,2,48,3,51,4,48,5,51,6,51,7,48,8,51)
+.param Ix=table(case,1,1u,2,2.47,3,2.47,4,4.97,5,5.28,6,5.28,7,1u,8,6.49)
+.param Iy=table(case,1,1u,2,2.46,3,2.46,4,4.69,5,4.98,6,4.98,7,1u,8,6.49)
+.param Iz=table(case,1,3.27,2,3.27,3,3.27,4,4.43,5,4.71,6,4.71,7,6.49,8,6.49)
+.param Vbr=table(case,1,59.7,2,59.7,3,59.7,4,59.7,5,59.7,6,56.7,7,59.7,8,59.7)
+Vsup vs 0 {Vs}
+Dsup vs vs1 DSUP
+Rsup vs1 vbus 50m
+* bulk capacitors
+C307 vbus c1 330u ic={Vs}
+R307 c1 0 0.15
+C407 vbus c2 330u ic={Vs}
+R407 c2 0 0.15
+C507 vbus c3 330u ic={Vs}
+R507 c3 0 0.15
+C1201 vbus c4 330u ic={Vs}
+R1201 c4 0 0.15
+* TVS D1201 (reverse biased across the rail): ideal breakdown at Vbr plus 0.37 ohm
+Dtvs tvk 0 DTVS
+Vtvs vbus tva {0}
+Rtvs tva tvb 0.37
+Vbrk tvb tvk {Vbr}
+* X axis: body diode from GND, coil, body diode to the rail
+D1x 0 x1 DB
+Lx x1 x2 18.9m ic={Ix}
+Rx x2 x3 {Rxv}
+Rsx x3 x4 12m
+D2x x4 vbus DB
+* Y axis
+D1y 0 y1 DB
+Ly y1 y2 20.3m ic={Iy}
+Ry y2 y3 {Ryv}
+Rsy y3 y4 12m
+D2y y4 vbus DB
+* Z axis
+D1z 0 z1 DB
+Lz z1 z2 21.6m ic={Iz}
+Rz z2 z3 {Rzv}
+Rsz z3 z4 12m
+D2z z4 vbus DB
+.model DB D(Is=2e-9 N=1.1 Rs=15m Cjo=600p)
+.model DSUP D(Is=1e-8 N=1.05 Rs=5m)
+.model DTVS D(Is=1e-12 N=1 Rs=1m)
+.tran 0 8m 0 1u uic
+.meas TRAN Vbus_max MAX V(vbus)
+.meas TRAN Vbus_end FIND V(vbus) AT 7.9m
+.meas TRAN Itvs_max MAX I(Rtvs)
+.meas TRAN Etvs INTEG V(vbus)*I(Rtvs)
+.meas TRAN Eback INTEG V(vbus)*(I(Lx)+I(Ly)+I(Lz))
+.meas TRAN t_z_zero WHEN I(Lz)=10m FALL=1
+.meas TRAN t_x_zero WHEN I(Lx)=10m FALL=1
+.end
