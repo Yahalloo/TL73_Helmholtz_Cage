@@ -1381,7 +1381,7 @@
 				)
 			)
 		)
-		(property "Rating" "50V X7R"
+		(property "Rating" "100V X7R"
 			(at 158.75 106.44 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1392,7 +1392,7 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C24452"
+		(property "LCSC" "C696916"
 			(at 154.94 104.14 0)
 			(hide yes)
 			(show_name no)
