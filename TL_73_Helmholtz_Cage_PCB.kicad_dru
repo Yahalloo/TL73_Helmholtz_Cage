@@ -31,16 +31,30 @@
 	(constraint clearance (min 0.127mm))
 )
 
-(rule "Track width, inner layer"
+# Inner layers are 2 oz (70 um) copper on this board. JLCPCB minimum track and
+# spacing for 2 oz is 0.16 mm (0.15 mm on one of their pages; the stricter value is used).
+(rule "Track width, inner layer (2oz copper)"
 	(layer inner)
 	(condition "A.Type == 'track'")
-	(constraint track_width (min 0.09mm))
+	(constraint track_width (min 0.16mm))
 )
 
-(rule "Track spacing, inner layer"
+(rule "Copper spacing, inner layer (2oz copper)"
 	(layer inner)
-	(condition "A.Type == 'track' && B.Type == A.Type")
-	(constraint clearance (min 0.09mm))
+	(condition "A.Net != B.Net")
+	(constraint clearance (min 0.16mm))
+)
+
+(rule "Inner layer copper to via hole"
+	(layer inner)
+	(condition "A.Type == 'via' && A.Net != B.Net")
+	(constraint hole_clearance (min 0.2mm))
+)
+
+(rule "Inner layer copper to PTH pad hole"
+	(layer inner)
+	(condition "A.Type == 'pad' && A.isPlated() && A.Net != B.Net")
+	(constraint hole_clearance (min 0.3mm))
 )
 
 (rule "Silkscreen text"

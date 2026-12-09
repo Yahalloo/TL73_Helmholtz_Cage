@@ -1883,175 +1883,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "EasyEDA:TMB09A05"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "BUZZER"
-				(at 0 7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "TMB09A05"
-				(at 0 -7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "EasyEDA:BUZ-TH_BD9.0-P5.00-D0.6-L-FD"
-				(at 0 -10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.lcsc.com/datasheet/C49246939.pdf"
-				(at 0 -12.7 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer" "XHXDZ(兴华鑫)"
-				(at 0 -15.24 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MPN" "TMB09A05"
-				(at 0 -17.78 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC Part" "C49246939"
-				(at 0 -20.32 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "TMB09A05_0_1"
-				(polyline
-					(pts
-						(xy 0 1.78) (xy 0 -3.3) (xy 2.54 -3.3) (xy 5.08 -5.84) (xy 5.08 5.84) (xy 2.54 3.3) (xy 0 3.3)
-						(xy 0 1.78)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.76 2.29) (xy 1.78 2.29)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 2.79) (xy 1.27 1.78)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 2.54 0)
-					(length 5.08)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -2.54 0)
-					(length 5.08)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "EasyEDA:AO3400A"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -2661,6 +2492,175 @@
 				(pin passive line
 					(at 5.08 0 180)
 					(length 3.81)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "EasyEDA:TMB09A05"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "BUZZER"
+				(at 0 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TMB09A05"
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "EasyEDA:BUZ-TH_BD9.0-P5.00-D0.6-L-FD"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.lcsc.com/datasheet/C49246939.pdf"
+				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "XHXDZ(兴华鑫)"
+				(at 0 -15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "TMB09A05"
+				(at 0 -17.78 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC Part" "C49246939"
+				(at 0 -20.32 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TMB09A05_0_1"
+				(polyline
+					(pts
+						(xy 0 1.78) (xy 0 -3.3) (xy 2.54 -3.3) (xy 5.08 -5.84) (xy 5.08 5.84) (xy 2.54 3.3) (xy 0 3.3)
+						(xy 0 1.78)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.76 2.29) (xy 1.78 2.29)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 2.79) (xy 1.27 1.78)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 5.08)
 					(name "2"
 						(effects
 							(font
@@ -3329,7 +3329,7 @@
 	)
 	(rectangle
 		(start 171.45 71.12)
-		(end 250.19 127)
+		(end 250.19 121.92)
 		(stroke
 			(width 0)
 			(type dash)
@@ -3341,7 +3341,7 @@
 	)
 	(rectangle
 		(start 41.91 71.12)
-		(end 168.91 127)
+		(end 168.91 121.92)
 		(stroke
 			(width 0)
 			(type dash)
@@ -3351,13 +3351,46 @@
 		)
 		(uuid "d679395b-786a-4c0c-ad13-3479f91b499e")
 	)
-	(text "Panel Drivers"
+	(text_box "\n\nFan: J206 (JST XH 2-pin), 1 = E5V (fan red), 2 = switched return (fan black). Sunon MF40100V1, 5 V, 136 mA.\nFAN_EN = PB6 (TIM4_CH1): high = fan on, PWM possible. D203: flyback diode. D201: clamps the 5 V rail.\nBuzzer: BZ201 TMB09A05, 5 V active buzzer, about 30 mA, pin 1 = +. D204: flyback diode.\nBUZZER = PA12 (CN10-12, TIM16_CH1): high = sound. Beep patterns are timed in firmware."
 		(exclude_from_sim no)
-		(at 14.224 18.034 0)
+		(at 41.91 124.46 0)
+		(size 208.28 15.24)
+		(margins 1.27 1.27 1.27 1.27)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
 		(effects
 			(font
-				(size 3 3)
-				(thickness 0.6)
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "3c11bf2c-155d-4b5b-bd39-9b541c3b1126")
+	)
+	(text "NOTES"
+		(exclude_from_sim no)
+		(at 43.18 125.476 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+				(thickness 0.3048)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "99da5aea-0821-4abd-a6bb-c5e03b4c02d8")
+	)
+	(text "Panel Drivers"
+		(exclude_from_sim no)
+		(at 13.97 19.05 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(thickness 0.508)
 				(bold yes)
 			)
 			(justify left)
@@ -3377,17 +3410,6 @@
 		)
 		(uuid "2c528329-5926-496b-b9ee-b3ed2ad0f7ef")
 	)
-	(text "BZ201: TMB09A05, 5 V active buzzer, about 30 mA. Pin 1 = +.\nBUZZER = PB3 (TIM2_CH2, also SWO): high = sound.\nBeep patterns are timed in firmware. D204: flyback diode."
-		(exclude_from_sim no)
-		(at 173.99 120.65 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left top)
-		)
-		(uuid "33549573-e6e4-414f-8013-e056ff5f3418")
-	)
 	(text "FAN DRIVER"
 		(exclude_from_sim no)
 		(at 44.45 74.93 0)
@@ -3400,17 +3422,6 @@
 			(justify left)
 		)
 		(uuid "cf62dd8c-4027-4406-a58f-544ba78f6aa1")
-	)
-	(text "J206: JST XH, 2 pin. 1 = E5V (fan red), 2 = switched return (fan black).\nFan: Sunon MF40100V1, 5 V, 136 mA. FAN_EN = PB6 (TIM4_CH1): high = fan on, PWM possible.\nD203 carries the motor current at switch-off, D201 clamps the 5 V rail."
-		(exclude_from_sim no)
-		(at 44.45 120.65 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left top)
-		)
-		(uuid "db6f9c9c-7bbc-46da-a381-10dcc331c8f5")
 	)
 	(junction
 		(at 214.63 93.98)

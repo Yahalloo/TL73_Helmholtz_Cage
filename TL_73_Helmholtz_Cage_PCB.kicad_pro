@@ -247,7 +247,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "V2.0"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -819,6 +819,10 @@
       "Nucleo_G474RE"
     ],
     [
+      "40fc9f2b-fbf6-44a0-a232-eaa46ab64621",
+      "Power_TestPoints"
+    ],
+    [
       "dcdfd9d8-a9f5-4430-a96e-6e68f170d674",
       "HBridge_CoilX"
     ],
@@ -843,6 +847,10 @@
       "CurrentSense_CoilZ"
     ],
     [
+      "8849db54-3fc8-473e-8cbb-04716cd495b5",
+      "External_Connectors"
+    ],
+    [
       "6c2f18c8-62eb-4719-98a1-27b0a6c718ec",
       "TempSense_CoilX"
     ],
@@ -855,24 +863,8 @@
       "TempSense_CoilZ"
     ],
     [
-      "8849db54-3fc8-473e-8cbb-04716cd495b5",
-      "External_Connectors"
-    ],
-    [
-      "5896f0a2-ff28-4722-9863-97baa642a737",
-      "Magnetometer"
-    ],
-    [
       "5463738a-9fa4-4f16-a3de-0a4f9ff552f6",
       "DriverTempSense_X"
-    ],
-    [
-      "40fc9f2b-fbf6-44a0-a232-eaa46ab64621",
-      "Power_TestPoints"
-    ],
-    [
-      "fca239fd-3240-414d-b3da-ca7c3fa44f7d",
-      "Panel_IO"
     ],
     [
       "413af613-34fb-4e32-9e7f-c5e73253150f",
@@ -881,6 +873,14 @@
     [
       "1f5d4ec5-dd7b-4f93-9bd3-f78d2a8b5995",
       "DriverTempSense_Z"
+    ],
+    [
+      "5896f0a2-ff28-4722-9863-97baa642a737",
+      "Magnetometer"
+    ],
+    [
+      "fca239fd-3240-414d-b3da-ca7c3fa44f7d",
+      "Panel_IO"
     ],
     [
       "e823a879-06fc-4578-883e-684616d0bde8",

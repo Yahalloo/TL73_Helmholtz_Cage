@@ -864,28 +864,6 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "COIL TEMP SENSE (per axis)\n10k to 3.3 V, 10k NTC (B = 3988 K) to GND: 1.65 V at 25 °C\nRntc = 10k x Vadc / (3.3 - Vadc)"
-		(exclude_from_sim no)
-		(at 17.272 181.864 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "770ed9de-0817-446d-8f57-b06b68e62bf9")
-	)
-	(text "10k NTC (B57861S0103) sits on the coil and plugs in here.\nHeader: JST XH 2-pin; cable housing XH2.54-2Y."
-		(exclude_from_sim no)
-		(at 107.95 120.65 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "ca77787b-9a84-4891-af68-1bb82064c6de")
-	)
 	(junction
 		(at 154.94 97.79)
 		(diameter 0)
@@ -1009,6 +987,52 @@
 		)
 		(uuid "c88ccfb0-2552-407f-bbc6-afda2d6fe0be")
 	)
+	(text "Coil Temperature Sense (NTC)"
+		(exclude_from_sim no)
+		(at 13.97 19.05 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(thickness 0.508)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "35bed0af-1ae7-4e75-bd05-7b7d02fd7222")
+	)
+	(text_box "\n\n10k to 3.3 V, 10k NTC (B = 3988 K) to GND: 1.65 V at 25 °C.\nRntc = 10k x Vadc / (3.3 - Vadc)\nNTC: B57861S0103 on the coil, plugs in at this header.\nHeader: JST XH 2-pin, cable housing XH2.54-2Y."
+		(exclude_from_sim no)
+		(at 13.97 180.34 0)
+		(size 76.2 15.24)
+		(margins 1.27 1.27 1.27 1.27)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "769f697f-1c1d-4765-a82f-cf06ddee599f")
+	)
+	(text "NOTES"
+		(exclude_from_sim no)
+		(at 15.24 181.356 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+				(thickness 0.3048)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "25e134d4-6f3c-4b41-8522-841ee49f49eb")
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 140.97 90.17 180)
@@ -1064,7 +1088,7 @@
 				)
 			)
 		)
-		(property "Description" "Thin-film chip resistor, 10 kΩ, ±0.1 %, 0.1 W, 75 V, 25 ppm/°C, 0603, Yageo RT0603BRD0710KL"
+		(property "Description" "Thick-film chip resistor, 10 kΩ, ±1 %, 0.1 W, 75 V, 100 ppm/°C, 0603, UNI-ROYAL 0603WAF1002T5E"
 			(at 140.97 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -1075,7 +1099,7 @@
 				)
 			)
 		)
-		(property "Rating" "0.1%"
+		(property "Rating" "1%"
 			(at 143.51 92.47 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1086,7 +1110,7 @@
 				(justify right)
 			)
 		)
-		(property "LCSC" "C95204"
+		(property "LCSC" "C25804"
 			(at 140.97 90.17 0)
 			(hide yes)
 			(show_name no)
