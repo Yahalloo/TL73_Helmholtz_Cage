@@ -1,0 +1,5 @@
+ASFLAGS_ADDITIONAL = -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 $(MW_FLOATING_POINT_ABI_ARGS) -mthumb -mlittle-endian -mthumb-interwork
+TARGET_LOAD_CMD = 
+TARGET_LOAD_CMD_ARGS = 
+TARGET_PKG_INSTALLDIR = C:/PROGRA~1/MATLAB/R2026b/toolbox/stm32b/STM32T~1/STM32G~1
+STACK_SIZE = 64

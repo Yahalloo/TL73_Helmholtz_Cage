@@ -1,0 +1,7 @@
+config load "C:\Users\Samuel\Documents\MATLAB\ELEC491_PCB_Test\CubeMX\pcb_test_y.ioc"
+project setCustomFWPath "C:\Users\Samuel\STM32Cube\Repository\STM32Cube_FW_G4_V1.6.1"
+
+config save "C:\Users\Samuel\Documents\MATLAB\ELEC491_PCB_Test\CubeMX\pcb_test_y.ioc"
+project generate 
+
+exit wait

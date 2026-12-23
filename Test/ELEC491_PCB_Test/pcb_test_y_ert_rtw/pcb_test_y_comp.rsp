@@ -1,0 +1,20 @@
+-IC:/Users/Samuel/Documents/MATLAB/ELEC491_PCB_Test
+-IC:/Users/Samuel/Documents/MATLAB/ELEC491_PCB_Test/pcb_test_y_ert_rtw
+-I"C:/Program Files/MATLAB/R2026b/extern/include"
+-I"C:/Program Files/MATLAB/R2026b/simulink/include"
+-I"C:/Program Files/MATLAB/R2026b/rtw/c/src"
+-I"C:/Program Files/MATLAB/R2026b/rtw/c/src/ext_mode/common"
+-I"C:/Program Files/MATLAB/R2026b/rtw/c/ert"
+-I"C:/Program Files/MATLAB/R2026b/toolbox/target/shared/armcortexmbase/scheduler/include"
+-I"C:/Program Files/MATLAB/R2026b/toolbox/target/shared/armcortexmbase/xcp/include"
+-I"C:/Program Files/MATLAB/R2026b/rtw/c/src/ext_mode/serial"
+-I"C:/Program Files/MATLAB/R2026b/toolbox/stm32b/stm32shared/include"
+-I"C:/Program Files/MATLAB/R2026b/toolbox/target/shared/svd/common/include"
+-IC:/ProgramData/MATLAB/R2026b/cmsis/3P.instrset/cmsis.instrset/common/CMSIS/Core/Include
+-IC:/ProgramData/MATLAB/R2026b/cmsis/3P.instrset/cmsis_dsp.instrset/common/Include
+-IC:/ProgramData/MATLAB/R2026b/cmsis/3P.instrset/cmsis_dsp.instrset/common/Include/dsp
+-IC:/Users/Samuel/Documents/MATLAB/ELEC491_PCB_Test/CubeMX/Drivers/STM32G4xx_HAL_Driver/Inc
+-IC:/Users/Samuel/Documents/MATLAB/ELEC491_PCB_Test/CubeMX/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
+-IC:/Users/Samuel/Documents/MATLAB/ELEC491_PCB_Test/CubeMX/Drivers/CMSIS/Device/ST/STM32G4xx/Include
+-IC:/Users/Samuel/Documents/MATLAB/ELEC491_PCB_Test/CubeMX/Drivers/CMSIS/Include
+-IC:/Users/Samuel/Documents/MATLAB/ELEC491_PCB_Test/CubeMX/Core/Inc
