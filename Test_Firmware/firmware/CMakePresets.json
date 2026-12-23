@@ -1,0 +1,12 @@
+{
+  "version": 3,
+  "configurePresets": [
+    {
+      "name": "nucleo",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build",
+      "toolchainFile": "${sourceDir}/arm-none-eabi.cmake"
+    }
+  ],
+  "buildPresets": [{ "name": "nucleo", "configurePreset": "nucleo" }]
+}
